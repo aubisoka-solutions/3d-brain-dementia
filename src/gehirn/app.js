@@ -5,7 +5,8 @@ import { ladePaket, streuePunkte } from '../kern/paket.js';
 import { gewebe, glas, schnitt, punkteMaterial, MAX_HERDE } from '../kern/gewebe.js';
 import { Buehne } from '../kern/buehne.js';
 import { Zeitleiste, spurWert } from '../kern/zeit.js';
-import { el, icon, knopf, fuelle, abschnitte, ueberschrift, quellenBlock, vergleich, rahmen, fenster } from '../kern/ui.js';
+import { el, icon, knopf, fuelle, abschnitte, ueberschrift, mitFussnoten, vergleich, rahmen, fenster } from '../kern/ui.js';
+import { fussnoten } from '../kern/fussnoten.js';
 import { Sprecher, tonLeiste } from '../kern/ton.js';
 import { SPRACHE, SPRACHEN, t, woerterbuch, ueberlagere, wechsle } from '../kern/sprache.js';
 import { marke } from '../kern/marke.js';
@@ -35,6 +36,9 @@ const ALLE_FORMEN = [...INHALT.formen, ...FORSCHUNG.eintraege.map((e) => ({ ...e
 const ALLE_GRUPPEN = [...INHALT.gruppen, FORSCHUNG.gruppe];
 const FORM = Object.fromEntries(ALLE_FORMEN.map((f) => [f.id, f]));
 const BEREICH = Object.fromEntries(INHALT.regionen.map((r) => [r.id, r]));
+// Alle Quellen des Werkzeugs: Kürzel im Zeitraffer und in der Führung finden hier ihre volle Angabe
+const ALLE_QUELLEN = [...ALLE_FORMEN, ...INHALT.regionen].flatMap((e) => e.quellen || []).concat(STAND_2026.quellen);
+let F = null;   // Fußnoten der gerade gezeigten Ansicht
 const ohneStrich = (s) => (typeof s === 'string' ? s.replace(/\s[—–]\s/g, ', ') : s);
 const rein = (o) => (Array.isArray(o) ? o.map(rein) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, rein(v)])) : ohneStrich(o));
 
@@ -438,7 +442,7 @@ function zeigeBlatt() {
   }
   const r = rein(BEREICH[Z.bereich]);
   fuelle(c, kopfZeile(r.name, r.kurz, () => { Z.bereich = null; Z.teil = null; eEtikett.hidden = true; setzeModus('aussen'); zeichne(0); zeigeBlatt(); }, 'Alle Bereiche'),
-    ...abschnitte(r.text, 'bereich'), quellenBlock(r.quellen));
+    ...abschnitte(r.text, 'bereich', { F: (F = fussnoten(r.quellen, ALLE_QUELLEN, 'fn')) }), F.verzeichnis());
 }
 
 function kopfZeile(titel, unter, zurueck, zurueckText) {
@@ -452,25 +456,25 @@ function zeigeForm() {
   ePhaseKarte = v ? el('section.phase-karte') : null;
   const zeigt = !v && (GRUPPE_ZEIGT[Z.form] || f.zeigt);
   eTon = tonLeiste(ton, tonReihe(Z.form), () => lies(tonReihe(Z.form), 0));
+  F = fussnoten(f.quellen, ALLE_QUELLEN, 'fn');
   fuelle(eBlattInhalt, 
     kopfZeile(f.name, f.kurz, () => { zeit.stopp(); Z.form = null; Z.teil = null; zeit.wurzel.hidden = true; eEtikett.hidden = true; eLegende.hidden = true; Z.gefaesse = false; setzeModus('aussen'); zeichne(0); zeigeBlatt(); }, 'Alle Formen'),
     eTon,
     ePhaseKarte,
-    v ? el('p.hinweis', {}, icon('info'), el('span', { text: v.hinweis })) : null,
+    v ? el('p.hinweis', {}, icon('info'), el('span', {}, F.text(v.hinweis))) : null,
     v && v.plaques ? el('p.hinweis', {}, icon('info'), el('span', { text: 'Symbolbild: Die gelben Punkte stehen für Amyloid-Plaques. In Wirklichkeit sind sie nur unter dem Mikroskop zu sehen.' })) : null,
     zeigt ? el('button.kn.kn-breit', { type: 'button', onclick: () => waehleForm(zeigt) }, icon('play'), el('span', { text: 'Zeitraffer ansehen: ' + FORM[zeigt].name })) : null,
     f.vergleich ? vergleich(f.vergleich) : null,
-    ...abschnitte(f.text, f.art || 'krankheit', { eintrag: Z.form, knopf: (k) => abHier(Z.form, k) }),
-    f.zahlen ? el('section.abs', { 'data-feld': 'zahlen', 'data-eintrag': Z.form }, el('h3', {}, icon('stapel'), el('span', { text: 'In Zahlen' }), abHier(Z.form, 'zahlen')), el('p', { text: f.zahlen })) : null,
+    ...abschnitte(f.text, f.art || 'krankheit', { eintrag: Z.form, knopf: (k) => abHier(Z.form, k), F }),
+    f.zahlen ? el('section.abs', { 'data-feld': 'zahlen', 'data-eintrag': Z.form }, el('h3', {}, icon('stapel'), el('span', { text: 'In Zahlen' }), abHier(Z.form, 'zahlen')), mitFussnoten(F, f.zahlen)) : null,
     ['alzheimer', 'gruppe_neuro', 'mischform'].includes(Z.form) ? standBlock() : null,
-    quellenBlock(f.quellen));
+    F.verzeichnis());
   zeigePhase();
   malTon();
 }
 
 function standBlock() {
-  return el('section.abs.abs-stand', {}, el('h3', {}, icon('lampe'), STAND_2026.titel), el('ul', {}, STAND_2026.punkte.map((p) => el('li', { text: p }))),
-    el('ul.klein', {}, STAND_2026.quellen.map((q) => el('li', {}, el('a', { href: q.u, target: '_blank', rel: 'noopener noreferrer', text: q.t }), el('span.quelle-von', { text: ' · ' + q.von })))),
+  return el('section.abs.abs-stand', {}, el('h3', {}, icon('lampe'), STAND_2026.titel), mitFussnoten(F, STAND_2026.punkte, STAND_2026.quellen),
     el('button.kn.kn-breit.kn-forschung', { type: 'button', onclick: () => waehleForm('forschung') }, icon('lampe'), el('span', { text: 'Forschung: früher, heute, morgen' })));
 }
 
@@ -484,12 +488,14 @@ function zeigePhase() {
   const betreuung = quelle ? quelle.text.betreuung : p.ausBetreuung ? rein(FORM[p.ausBetreuung]).text.betreuung : p.betreuung;
   eTonPhase = quelle ? tonLeiste(ton, phaseReihe(p.aus), () => lies(phaseReihe(p.aus), 0), 'Stadium vorlesen') : null;
   ePhaseKarte.className = 'phase-karte ton-' + (p.ton || 1);
-  fuelle(ePhaseKarte, 
+  // Quellen der Phase: die des Stadiums oder der Form, aus der Text und Listen stammen; sonst die der gewählten Form
+  const grund = (quelle || (p.ausErkennen && FORM[p.ausErkennen]) || FORM[Z.form] || {}).quellen;
+  fuelle(ePhaseKarte,
     el('div.phase-kopf', {}, icon('uhr'), el('span', { text: 'Jetzt im Verlauf' })),
-    el('h3', { text: p.name }), eTonPhase, el('p', { text }),
-    quelle ? el('p', { text: quelle.text.wie }) : null,
-    erkennen ? el('div.phase-spalte', {}, el('h4', {}, icon('auge'), 'Woran du es merkst'), el('ul', {}, erkennen.map((z) => el('li', { text: z })))) : null,
-    betreuung ? el('div.phase-spalte', {}, el('h4', {}, icon('hand'), 'Was jetzt hilft'), el('ul', {}, betreuung.map((z) => el('li', { text: z })))) : null);
+    el('h3', { text: p.name }), eTonPhase, mitFussnoten(F, text, grund),
+    quelle ? mitFussnoten(F, quelle.text.wie, grund) : null,
+    erkennen ? el('div.phase-spalte', {}, el('h4', {}, icon('auge'), 'Woran du es merkst'), mitFussnoten(F, erkennen, grund)) : null,
+    betreuung ? el('div.phase-spalte', {}, el('h4', {}, icon('hand'), 'Was jetzt hilft'), mitFussnoten(F, betreuung, grund)) : null);
 }
 
 // ---------- Führung ----------
@@ -517,14 +523,18 @@ function geheSchritt(i) {
 }
 function zeigeSchritt() {
   const s = FUEHRUNG[Z.schritt], n = FUEHRUNG.length;
+  // Grundlage eines Schritts: der Eintrag, den er im Modell zeigt (Form oder Bereich), sonst die Quellen aller Bereiche
+  const grund = (Z.form && FORM[Z.form] && FORM[Z.form].quellen) || (Z.bereich && BEREICH[Z.bereich].quellen) || INHALT.regionen.flatMap((r) => r.quellen || []);
+  F = fussnoten(grund, ALLE_QUELLEN, 'fn');
   fuelle(eBlattInhalt, 
     el('div.schritt-kopf', {}, el('span.schritt-zahl', { text: `Schritt ${Z.schritt + 1} von ${n}` }), el('div.schritt-balken', {}, el('i', { style: `width:${((Z.schritt + 1) / n) * 100}%` }))),
-    el('h2', { text: s.titel }), ...s.text.map((t) => el('p', { text: t })),
-    s.merke ? el('p.merke', {}, icon('lampe'), el('span', { text: s.merke })) : null,
+    el('h2', { text: s.titel }), ...s.text.map((t) => mitFussnoten(F, t)),
+    s.merke ? el('p.merke', {}, icon('lampe'), mitFussnoten(F, s.merke)) : null,
     el('div.schritt-knoepfe', {},
       el('button.kn', { type: 'button', disabled: Z.schritt === 0, onclick: () => geheSchritt(Z.schritt - 1) }, icon('links'), el('span', { text: 'Zurück' })),
       Z.schritt < n - 1 ? el('button.kn.kn-voll', { type: 'button', onclick: () => geheSchritt(Z.schritt + 1) }, el('span', { text: 'Weiter' }), icon('rechts'))
-        : el('button.kn.kn-voll', { type: 'button', onclick: () => setzeReiter('formen') }, el('span', { text: 'Selbst erkunden' }), icon('rechts'))));
+        : el('button.kn.kn-voll', { type: 'button', onclick: () => setzeReiter('formen') }, el('span', { text: 'Selbst erkunden' }), icon('rechts'))),
+    F.verzeichnis());
 }
 zeit.beiZeitEnde = null;
 const altSetze = zeit.setze.bind(zeit);

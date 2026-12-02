@@ -103,7 +103,19 @@ export function abschnitte(text, art, opt = {}) {
   return ['was', 'wie', 'warum', 'erkennen', 'betreuung'].filter((k) => text[k]).map((k) =>
     el('section.abs' + (k === 'betreuung' ? '.abs-betreuung' : ''), { 'data-feld': k, 'data-eintrag': opt.eintrag },
       el('h3', {}, icon(SYMBOL[k]), el('span', { text: u[k] }), opt.knopf ? opt.knopf(k) : null),
-      Array.isArray(text[k]) ? el('ul', {}, text[k].map((z) => el('li', { text: z }))) : el('p', { text: text[k] })));
+      opt.F ? mitFussnoten(opt.F, text[k])
+        : Array.isArray(text[k]) ? el('ul', {}, text[k].map((z) => el('li', { text: z }))) : el('p', { text: text[k] })));
+}
+
+/** Absatz oder Liste mit Fußnoten (F aus kern/fussnoten.js). Hat der Abschnitt kein eigenes Quellenkürzel, bekommt er am Ende
+ *  eine Fußnote auf die Quellen des Eintrags: Jede Aussage soll auf eine Quelle zeigen. */
+export function mitFussnoten(F, inhalt, grundlage) {
+  const e = Array.isArray(inhalt) ? el('ul', {}, inhalt.map((z) => el('li', {}, F.text(z)))) : el('p', {}, F.text(inhalt));
+  if (!e.querySelector('sup.fn')) {
+    const g = F.grundlage(grundlage);
+    if (g) (e.tagName === 'UL' && e.lastElementChild ? e.lastElementChild : e).append(g);
+  }
+  return e;
 }
 
 export function quellenBlock(quellen) {

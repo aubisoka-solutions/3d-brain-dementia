@@ -94,7 +94,7 @@ And before there was the "Pflegecockpit" in Germany, we had already built a tool
 
 - This tool is for education. It does not replace medical advice.
 - The content follows German and international sources, among them the information sheets of the German
-  Alzheimer Society (DAlzG), the MSD Manual and the Alzheimer's Association. Every entry lists its sources.
+  Alzheimer Society (DAlzG), the MSD Manual and the Alzheimer's Association. Every statement points to its source with a footnote; the full list is in [SOURCES.md](SOURCES.md).
 - Some facts apply to Germany only (figures, approvals, the German guideline). They are marked in the text.
 - State of medicine and research: December 2026.
 - The English texts are a translation of the German originals. If you find a mistake, please tell us.

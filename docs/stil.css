@@ -175,6 +175,7 @@ button{font:inherit;color:inherit}
 .blatt-inhalt>h2{font-size:1.25rem;font-weight:600;margin-bottom:8px}
 .merke{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;border-radius:14px;background:color-mix(in srgb,var(--messing) 13%,var(--flaeche));font-weight:600}
 .merke .ic{color:var(--messing);margin-top:1px}
+.merke p{margin:0}
 .schritt-knoepfe{display:flex;gap:8px;margin-top:14px}
 
 /* Fenster */
@@ -208,6 +209,18 @@ button{font:inherit;color:inherit}
 #app.hat-marke .buehne-tipp{bottom:64px}
 #app.hat-marke .legende{bottom:62px}
 .kn-sprache .kn-text{font-size:.84rem;font-weight:700;letter-spacing:.03em}
+
+/* Fußnoten: hochgestellte Nummern im Text, Verzeichnis unter dem Eintrag */
+sup.fn{font-size:.8em;line-height:0;white-space:nowrap;vertical-align:.45em}
+sup.fn a{color:var(--akzent);text-decoration:none;font-weight:800;padding:0 1px}
+sup.fn a:hover,sup.fn a:focus-visible{text-decoration:underline}
+.fn-komma{color:var(--leise)}
+.fn-block h3{font-size:.95rem}
+.fn-liste{margin:0;padding-left:1.7em;font-size:.84rem;line-height:1.45;color:var(--leise)}
+.fn-liste li{margin:.35em 0;padding:2px 4px;border-radius:6px;transition:background .3s}
+.fn-liste li.fn-ziel{background:color-mix(in srgb,var(--akzent) 16%,transparent)}
+.fn-von{color:var(--tinte);font-weight:600}
+.fn-url{display:block;font-size:.76rem;opacity:.75;overflow-wrap:anywhere}
 
 /* Vorlesen */
 .ton{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0 12px}

@@ -112,6 +112,8 @@ export const WORT_EN = {
   'Bitte nenne den Urheber, im Werkzeug oder in deinem Quellenverzeichnis: Stephan Förster, Aubisoka.': 'Please name the author, on the tool or in your list of sources: Stephan Förster, Aubisoka.',
   'Anpassungen gegen ein faires Honorar, zum Beispiel weitere Sprachen, eigene Inhalte oder dein Design:': 'Customisations for a fair fee, for example further languages, your own content or your design:',
   'Lizenz': 'Licence',
+  'Quellen und Fußnoten': 'Sources and footnotes',
+  'Quelle': 'Source',
   'Texte, Ton und 3D-Modell: Creative Commons Namensnennung, Weitergabe unter gleichen Bedingungen 4.0 (CC BY-SA 4.0). Programmcode: MIT-Lizenz. Die Logos gehören Aubisoka und sind nicht Teil der freien Lizenz.': 'Texts, audio and 3D model: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Program code: MIT License. The logos belong to Aubisoka and are not part of the free licence.',
   'Quelltext und Download:': 'Source code and download:',
   'Die Stimme ist eine KI-Stimme, erzeugt aus der Stimme von Stephan Förster. Das Werkzeug ersetzt keine ärztliche Beratung.': 'The voice is an AI voice generated from the voice of Stephan Förster. This tool does not replace medical advice.',
@@ -121,6 +123,7 @@ export const WORT_EN = {
  *  Die letzten drei Regeln lassen schon englische, zusammengesetzte Texte unverändert durch (für den Prüflauf). */
 export const REGELN_EN = [
   [/^Schritt (\d+) von (\d+)$/, 'Step $1 of $2'],
+  [/^Quelle (\d+)$/, 'Source $1'],
   [/^Zeitraffer ansehen: (.*)$/, 'Watch the time-lapse: $1'],
   [/^(\d+) J\. vorher$/, '$1 yrs before'],
   [/^(\d+) Mon\. vorher$/, '$1 mo. before'],

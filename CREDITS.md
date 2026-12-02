@@ -38,8 +38,9 @@ an AI voice. Spoken text and written text are the same. Source notes in parenthe
 
 ## Sources of the content
 
-Each entry in the tool lists its sources. The main ones:
+Every statement in the tool points to its source with a footnote. The complete list, grouped by entry, is in [SOURCES.md](SOURCES.md). The main sources:
 
+- Schneider et al., Neurology 69: 2197-2204, 2007 (as shown in figure 3 of the German Alzheimer Society booklet „Demenz – das Wichtigste“)
 - Deutsche Alzheimer Gesellschaft (German Alzheimer Society): information sheets on the neurobiology of
   Alzheimer's disease, frontotemporal dementia and dementia with Lewy bodies
 - MSD Manual: vascular dementia, Wernicke-Korsakoff syndrome
@@ -47,7 +48,8 @@ Each entry in the tool lists its sources. The main ones:
 - German S3 guideline on dementia (DGPPN and DGN), update of March 2026
 - European Medicines Agency: information on lecanemab
 - Hochschule Coburg (Coburg University of Applied Sciences) and Alzheimer Forschung Initiative: research on
-  peptides against tau
+  peptides against tau, among them Malhis et al.: Potent Tau Aggregation Inhibitor D-Peptides Selected against Tau-Repeat 2
+  Using Mirror Image Phage Display, 2021, https://pubmed.ncbi.nlm.nih.gov/34375027/
 
 The time axes of the time-lapses are example courses within the ranges given by these sources. Every person and
 every course is different.

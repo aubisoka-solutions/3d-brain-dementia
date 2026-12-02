@@ -95,7 +95,7 @@ Und noch bevor es das Pflegecockpit gab, haben wir ein eigenes Werkzeug gebaut: 
 
 - Das Werkzeug dient der Aufklärung. Es ersetzt keine ärztliche Beratung.
 - Die Inhalte folgen deutschen und internationalen Quellen, darunter die Infoblätter der Deutschen Alzheimer
-  Gesellschaft, das MSD Manual und die Alzheimer's Association. Bei jedem Eintrag stehen seine Quellen.
+  Gesellschaft, das MSD Manual und die Alzheimer's Association. Jede Aussage zeigt mit einer Fußnote auf ihre Quelle, das vollständige Verzeichnis steht in [SOURCES.md](SOURCES.md).
 - Einige Angaben gelten nur für Deutschland (Zahlen, Zulassungen, die ärztliche Leitlinie). Im englischen Text
   sind sie als solche gekennzeichnet.
 - Stand der Medizin und der Forschung: Dezember 2026.
