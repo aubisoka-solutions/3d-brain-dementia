@@ -1,0 +1,74 @@
+{
+  "_hinweis": "New entry of 2 December 2026 (not part of the older reviewed texts). Every statement is found in one of the sources below, read on 2 December 2026.",
+  "gruppe": "Research and treatment",
+  "eintraege": [
+    {
+      "id": "forschung",
+      "name": "Research: yesterday, today, tomorrow",
+      "kurz": "why amyloid alone was not enough and what Coburg is working on",
+      "art": "forschung",
+      "regionen": [
+        "hippocampus",
+        "schlaefenlappen"
+      ],
+      "mit": [
+        "rindeGesamt"
+      ],
+      "zeigt": "alzheimer",
+      "text": {
+        "was": "For a long time, the view was: whoever removes the amyloid plaques stops the disease. Over many years, active substances against beta-amyloid were developed and tested in studies. They achieved hardly any concrete treatment successes (Alzheimer Forschung Initiative). The 2013 explanatory film by the Alzheimer Forschung Initiative records this state of knowledge: according to the film, treatment approaches to break down the plaques had failed several times in clinical studies. For a long time, only the symptoms could be treated (Hochschule Coburg).",
+        "wie": "Two antibodies against amyloid have been approved in the EU since 2025: lecanemab and donanemab. They break down deposits and are an option only in the early stage. In the studies, progression slowed by about 30 per cent (DGPPN und DGN). The effect is not as clear as hoped, the medicines are expensive, have side effects and have to be given very early (Hochschule Coburg). In Germany, the Federal Joint Committee (G-BA) saw no added benefit for lecanemab in February 2026. None of the medicines can cure the disease.",
+        "warum": "Because amyloid alone did not bring the solution, attention is turning to the second protein: tau. Its abnormal changes match the progression of the disease better (Alzheimer Forschung Initiative). At Hochschule Coburg, the research group of Professor Susanne Aileen Funke is looking for small protein-based active substances, known as peptides, that attach to tau and prevent it from clumping. They were found using phage display. Phages are viruses that infect only bacteria. In the laboratory, each phage carries a different piece of protein on its coat, and the ones that stick to tau are fished out. So the phages are the search tool, not the medicine. Two peptides dock onto the decisive sites of the tau protein. In the test tube and in first cell cultures, they inhibit the toxic clumping (Hochschule Coburg, May 2024).",
+        "erkennen": [
+          "There are no trials in humans with the Coburg peptides yet. No published results more recent than those of 2024 are available (search carried out: December 2026)",
+          "This is applied basic research, still a long way from a medicine. If it does become one, the researcher estimates that this will take another ten to fifteen years",
+          "Planned next: tests on mice with Alzheimer's changes, and partners for further development",
+          "What works in the test tube does not have to happen in the same way in a human brain",
+          "Tau is coming into focus elsewhere too: in 2026, data were presented on an active substance that reduces the production of tau. The main goal of the study was missed, while individual measurements turned out favourably. Only a large study can show whether this holds up"
+        ],
+        "betreuung": [
+          "Do not raise false hopes: so far there is no medicine that cures the disease",
+          "Relatives often ask about new medicines. The antibodies are an option only in the early stage and only for some of the people affected. The decision belongs with a specialist doctor",
+          "What helps today is known: an empathetic approach, physical activity, music and reminiscence work. This works at every stage"
+        ]
+      },
+      "quellen": [
+        {
+          "t": "Aufbruchstimmung in der Alzheimer-Forschung (17.05.2024) (in German)",
+          "u": "https://www.hs-coburg.de/news/aufbruchstimmung-in-der-alzheimer-forschung/",
+          "von": "Hochschule Coburg"
+        },
+        {
+          "t": "Das Tau-Protein als therapeutisches Ziel (Projektdatenbank) (in German)",
+          "u": "https://www.alzheimer-forschung.de/forschung/forschungsprojekte/projektdatenbank/projekt/das-tau-protein-als-therapeutisches-ziel/",
+          "von": "Alzheimer Forschung Initiative e.V."
+        },
+        {
+          "t": "Selection of tau monomer specific peptides as a potential therapeutic approach (Forschungsprojekt) (in German)",
+          "u": "https://forschung.hs-coburg.de/de/forschungsprojekt/498-alzheimer",
+          "von": "Hochschule Coburg"
+        },
+        {
+          "t": "Potent Tau Aggregation Inhibitor D-Peptides Selected against Tau-Repeat 2 Using Mirror Image Phage Display (2021)",
+          "u": "https://pubmed.ncbi.nlm.nih.gov/34375027/",
+          "von": "Malhis et al., Hochschule Coburg"
+        },
+        {
+          "t": "Demenzen: Aktualisierte S3-Leitlinie ordnet neue Antikörpertherapien ein (09.03.2026) (in German)",
+          "u": "https://www.dgppn.de/presse/pressemitteilungen/pressemitteilungen-2026/demenzen-aktualisierte-s3-leitlinie-ordnet-neue-antikoerpertherapien-ein.html",
+          "von": "DGPPN und DGN"
+        },
+        {
+          "t": "Alzheimer: Eine dreidimensionale Entdeckungsreise (Film, 2013) (in German)",
+          "u": "https://www.youtube.com/watch?v=paquj8hSdpc",
+          "von": "Alzheimer Forschung Initiative e.V."
+        },
+        {
+          "t": "Alzheimer's drug targets tau protein in promising clinical trial (25.11.2026)",
+          "u": "https://medicalxpress.com/news/2026-11-alzheimer-drug-tau-protein-clinical.html",
+          "von": "The Conversation, über Medical Xpress"
+        }
+      ]
+    }
+  ]
+}

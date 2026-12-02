@@ -1,0 +1,594 @@
+// Gehirn 3D: Demenzformen und ihr Verlauf im Zeitraffer (Modul 9).
+// Fachtexte: wortgleich aus inhalt.alt.json (geprüfte Kurstexte). Zeitraffer: verlauf.js. Modell: web/modell_gehirn.js.
+import * as THREE from 'three';
+import { ladePaket, streuePunkte } from '../kern/paket.js';
+import { gewebe, glas, schnitt, punkteMaterial, MAX_HERDE } from '../kern/gewebe.js';
+import { Buehne } from '../kern/buehne.js';
+import { Zeitleiste, spurWert } from '../kern/zeit.js';
+import { el, icon, knopf, fuelle, abschnitte, ueberschrift, quellenBlock, vergleich, rahmen, fenster } from '../kern/ui.js';
+import { Sprecher, tonLeiste } from '../kern/ton.js';
+import { SPRACHE, SPRACHEN, t, woerterbuch, ueberlagere, wechsle } from '../kern/sprache.js';
+import { marke } from '../kern/marke.js';
+import INHALT_DE from './inhalt.alt.json';
+import INHALT_EN from './inhalt.en.json';
+import FORSCHUNG_DE from './forschung.json';
+import FORSCHUNG_EN from './forschung.en.json';
+import * as DE from './verlauf.js';
+import { ZIELE, ZU_BEREICH, BLICK, LANDKARTE, RINDE_ALLE, STADIUM_SPRUNG, GRUPPE_ZEIGT } from './verlauf.js';
+import { FUEHRUNG as FUEHRUNG_DE } from './fuehrung.js';
+import { EN } from './verlauf.en.js';
+import { WORT_EN, REGELN_EN } from './ui.en.js';
+
+// Sprache: Fachtexte als eigene Datei je Sprache. Verlauf und Führung als Überlagerung (gleiche Zahlen und Bilder, andere Worte).
+woerterbuch('en', WORT_EN, REGELN_EN);
+const englisch = SPRACHE === 'en';
+const INHALT = englisch ? INHALT_EN : INHALT_DE;
+const FORSCHUNG = englisch ? FORSCHUNG_EN : FORSCHUNG_DE;
+const VERLAUF = englisch ? ueberlagere(DE.VERLAUF, EN.VERLAUF) : DE.VERLAUF;
+const NAMEN = englisch ? ueberlagere(DE.NAMEN, EN.NAMEN) : DE.NAMEN;
+const STAND_2026 = englisch ? ueberlagere(DE.STAND_2026, EN.STAND_2026) : DE.STAND_2026;
+const FILME = englisch ? ueberlagere(DE.FILME, EN.FILME) : DE.FILME;
+const FUEHRUNG = englisch ? ueberlagere(FUEHRUNG_DE, EN.FUEHRUNG) : FUEHRUNG_DE;
+
+// Kurstexte plus der Forschungs-Eintrag vom 02.12.2026 (eigene Datei forschung.json mit eigenen Quellen)
+const ALLE_FORMEN = [...INHALT.formen, ...FORSCHUNG.eintraege.map((e) => ({ ...e, gruppe: FORSCHUNG.gruppe }))];
+const ALLE_GRUPPEN = [...INHALT.gruppen, FORSCHUNG.gruppe];
+const FORM = Object.fromEntries(ALLE_FORMEN.map((f) => [f.id, f]));
+const BEREICH = Object.fromEntries(INHALT.regionen.map((r) => [r.id, r]));
+const ohneStrich = (s) => (typeof s === 'string' ? s.replace(/\s[—–]\s/g, ', ') : s);
+const rein = (o) => (Array.isArray(o) ? o.map(rein) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, rein(v)])) : ohneStrich(o));
+
+const Z = { reiter: 'formen', form: null, bereich: null, modus: 'aussen', autoModus: true, landkarte: false, gefaesse: false, schritt: -1, phase: null };
+
+// ---------- Gerüst ----------
+const wurzel = document.getElementById('app');
+const eBuehne = el('div.buehne');
+const eEtikett = el('div.etikett', { hidden: true });
+const eTipp = el('div.buehne-tipp', {}, icon('finger'), 'Drehen: ein Finger. Zoomen und verschieben: zwei Finger. Antippen: Bereich wählen.');
+const eLaden = el('div.laden', {}, el('img.laden-bild', { src: 'standbild.webp', alt: '' }), el('div.laden-zeile', {}, el('div.laden-ring'), 'Das Modell wird aufgebaut'));
+const eModus = el('div.seg.modus', { role: 'group', 'aria-label': 'Ansicht' });
+const eWerkzeug = el('div.werkzeug');
+const eBlatt = el('section.blatt');
+const eBlattInhalt = el('div.blatt-inhalt', { tabindex: '0' });
+const eReiter = el('div.seg.reiter', { role: 'tablist' });
+const eToast = el('div.toast', { hidden: true, 'aria-live': 'polite' });
+const eLegende = el('div.legende', { hidden: true });
+let thema = 'tag';
+const setzeThema = (th) => { thema = th; document.documentElement.dataset.thema = th; fuelle(kThema, icon(th === 'tag' ? 'mond' : 'sonne')); kThema.setAttribute('aria-label', t(th === 'tag' ? 'Nachtansicht' : 'Tagansicht')); };
+const kThema = knopf('rund', 'Nachtansicht', 'mond', null, () => setzeThema(thema === 'tag' ? 'nacht' : 'tag'));
+const host = rahmen(setzeThema);
+// Marke und Sprachknopf gibt es nur, wenn die Seite sie anmeldet (offene Fassung, Website, App)
+const MARKE = marke();
+const kSprache = SPRACHEN.length > 1 ? knopf('rund kn-sprache', 'Sprache wechseln', null, SPRACHE === 'de' ? 'EN' : 'DE', () => wechsle(SPRACHE === 'de' ? 'en' : 'de')) : null;
+if (MARKE.laden) eLaden.append(MARKE.laden);
+wurzel.classList.toggle('hat-marke', !!MARKE.ecke);
+document.title = t('Gehirn und Demenzformen');
+
+// ---------- Vorlesen ----------
+const TON_FELDER = ['was', 'wie', 'warum', 'erkennen', 'betreuung', 'zahlen'];
+let eTon = null, eTonPhase = null, tonHeimat = null;
+const ton = new Sprecher(englisch ? 'ge' : 'g', () => malTon());
+const tonReihe = (id) => TON_FELDER.map((feld) => ({ eintrag: id, feld, titel: ueberschrift(FORM[id].art || 'krankheit', feld) }));
+const phaseReihe = (id) => ['was', 'wie', 'erkennen', 'betreuung'].map((feld) => ({ eintrag: id, feld, phase: true }));
+function lies(reihe, ab) { tonHeimat = Z.form; ton.spiele(reihe, ab); }
+function abHier(id, feld) {
+  if (!ton.kann || !ton.gibt(id, feld)) return null;
+  return el('button.abs-ton', { type: 'button', 'aria-label': 'Ab hier vorlesen', title: 'Ab hier vorlesen',
+    onclick: () => { const r = tonReihe(id).filter((x) => ton.gibt(x.eintrag, x.feld)); lies(r, r.findIndex((x) => x.feld === feld)); } }, icon('laut'));
+}
+function malTon() {
+  if (eTon && eTon.isConnected) eTon.mal();
+  if (eTonPhase && eTonPhase.isConnected) eTonPhase.mal();
+  const j = ton.jetzt, c = eBlattInhalt;
+  const leiste = eTon && eTon.isConnected && eTon.classList.contains('ton-an') ? eTon.offsetHeight : 0; // die Leiste bleibt oben stehen
+  c.querySelectorAll('[data-feld]').forEach((s) => {
+    const an = !!j && !j.phase && s.dataset.eintrag === j.eintrag && s.dataset.feld === j.feld;
+    if (an && !s.classList.contains('spricht')) c.scrollTo({ top: c.scrollTop + s.getBoundingClientRect().top - c.getBoundingClientRect().top - leiste - 16, behavior: 'smooth' });
+    s.classList.toggle('spricht', an);
+  });
+}
+
+const zeit = new Zeitleiste((m, phase, vonHand) => beiZeit(m, phase, vonHand));
+zeit.wurzel.hidden = true;
+wurzel.append(
+  el('header.kopf', {}, el('h1', {}, 'Gehirn und Demenzformen'),
+    el('div.kopf-knoepfe', {}, knopf('rund', 'So geht’s', 'frage', null, zeigeHilfe), knopf('rund', 'Quellen', 'buch', null, zeigeQuellen), kSprache, kThema)),
+  el('div.buehne-rahmen', {}, eBuehne, eModus, eWerkzeug, eEtikett, eLegende, eTipp, eToast, MARKE.ecke, eLaden),
+  zeit.wurzel,
+  eBlatt);
+eBlatt.append(el('div.blatt-kopf', {}, eReiter, knopf('rund blatt-gross', 'Text größer oder kleiner', 'hoch', null, blattGroesse)), eBlattInhalt);
+
+function toast(text) {
+  eToast.textContent = t(text); eToast.hidden = false;
+  clearTimeout(toast.t); toast.t = setTimeout(() => { eToast.hidden = true; }, 2600);
+}
+function blattGroesse() {
+  const stufen = ['klein', 'mittel', 'gross'];
+  const jetzt = eBlatt.dataset.groesse || 'mittel';
+  setzeBlatt(stufen[(stufen.indexOf(jetzt) + 1) % 3]);
+}
+function setzeBlatt(g) {
+  eBlatt.dataset.groesse = g; wurzel.dataset.blatt = g;
+  const k = eBlatt.querySelector('.blatt-gross');
+  fuelle(k, icon(g === 'gross' ? 'runter' : 'hoch'));
+}
+
+// ---------- Modell und Bühne ----------
+let B, P, M = {}, MAT = {}, punkte = {}, EBENE, REG = {};
+/** Ersatz für Bühne, Modell und Materialien, wenn das Gerät kein 3D kann: nimmt jeden Zugriff und jeden Aufruf an und tut nichts.
+ *  So bleiben Listen, Texte und Führung bedienbar, statt beim ersten Klick mit einem Fehler stehenzubleiben. */
+const NICHTS = new Proxy(() => {}, { // Pfeilfunktion als Kern: sie hat keine feste Eigenschaft „prototype“, die ownKeys melden müsste
+  get: (ziel, name) => (name === Symbol.toPrimitive ? () => 0 : NICHTS),
+  apply: () => NICHTS, set: () => true, has: () => false, ownKeys: () => [],
+});
+
+function baue() {
+  P = ladePaket('gehirn');
+  const fein = !/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+  B = new Buehne(eBuehne, { radius: 1.1, radiusHoch: 0.8, start: [1, 0.18, 0.55], beschreibung: 'Gehirn als 3D-Modell. Mit dem Finger drehen, mit zwei Fingern zoomen und verschieben.' });
+  MAT = {
+    rinde_l: gewebe({ farbe: '#d4a595', tal: '#5a2422', fein }), rinde_r: gewebe({ farbe: '#d4a595', tal: '#5a2422', fein }),
+    mark_l: gewebe({ farbe: '#f0e4d6', tal: '#8d7166', lack: 0.12, krank: '#cfc6bb', schwund: 0, fein }),
+    mark_r: gewebe({ farbe: '#f0e4d6', tal: '#8d7166', lack: 0.12, krank: '#cfc6bb', schwund: 0, fein }),
+    kammern: gewebe({ farbe: '#86bcd9', tal: '#4d7f9c', rauheit: 0.25, lack: 0.6, schwund: 0, korn: 0.2, fein }),
+    tief: gewebe({ farbe: '#d6a591', tal: '#6b3a36', schwund: 0.012, fein }),
+    kleinhirn: gewebe({ farbe: '#cf9584', tal: '#52211f', schwund: 0.012, fein }),
+    stamm: gewebe({ farbe: '#e3c6ae', tal: '#6f4d43', schwund: 0.008, fein }),
+    arterien: gewebe({ farbe: '#b92e28', rauheit: 0.32, lack: 0.6, aoKraft: 0, schwund: 0, glut: '#ff5a3c', korn: 0, fein }),
+  };
+  const TON_TIEF = { hippocampus: '#d39a4e', mandelkern: '#b87578', thalamus: '#c9a898', mamillar: '#a9685d', streifen: '#b58d9a', balken: '#f1e7da', fornix: '#eadbc7', hypothalamus: '#c98e7b', sehbahn: '#e8d9b6' };
+  for (const [name, t] of Object.entries(P.teile)) {
+    const m = new THREE.Mesh(t.geometrie, MAT[name]);
+    m.name = name;
+    M[name] = m; REG[name] = t.regionen || [];
+    B.wurzel.add(m);
+    if (name !== 'arterien') B.tippbar.push(m);
+  }
+  REG.tief.forEach((r, i) => MAT.tief.userData.u.uTon.value[i].set(TON_TIEF[r] || '#d6a591'));
+  MAT.tief.userData.u.uTonAn.value = 0.9;
+  RINDE_ALLE.forEach((r) => {
+    const kurs = ZU_BEREICH[r], f = LANDKARTE[kurs] || LANDKARTE[r] || '#cccccc', i = REG.rinde_l.indexOf(r);
+    MAT.rinde_l.userData.u.uTon.value[i].set(f); MAT.rinde_r.userData.u.uTon.value[i].set(f);
+  });
+  // Hirnkammern um ihre eigene Mitte wachsen lassen
+  const kg = M.kammern.geometry; kg.computeBoundingBox();
+  const km = kg.boundingBox.getCenter(new THREE.Vector3());
+  kg.translate(-km.x, -km.y, -km.z); M.kammern.position.copy(km);
+  // Eiweiß-Punkte (Symbolbild) auf beiden Hälften
+  for (const s of ['l', 'r']) {
+    const pm = punkteMaterial('#d9a02e', 17);
+    pm.uniforms.uSchaden.value = MAT['rinde_' + s].userData.u.uSchaden.value;
+    pm.uniforms.uSchwund.value = MAT['rinde_' + s].userData.u.uSchwund.value;
+    pm.uniforms.uPixel.value = B.pixel;
+    REG.rinde_l.forEach((r, i) => { pm.uniforms.uVerzug.value[i] = r === 'schlaefe_innen' ? 0.3 : 0.04; });
+    const p = new THREE.Points(streuePunkte(M['rinde_' + s].geometry, 1100, 0.66, s === 'l' ? 11 : 29), pm);
+    p.visible = false; p.renderOrder = 3;
+    punkte[s] = p; B.wurzel.add(p);
+  }
+  EBENE = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0.004);
+  B.bei('tipp', beiTipp).bei('bild', beiBild).bei('bewegt', () => { eTipp.hidden = true; })
+    .bei('pixel', punktGroesse).bei('groesse', punktGroesse);
+  punktGroesse();
+  setzeModus('aussen');
+  B.dreheSanft(true);
+  eLaden.remove();
+}
+
+/** Die Eiweiß-Punkte sollen im Verhältnis zum Gehirn gleich groß bleiben, egal wie hoch die Bühne ist. */
+function punktGroesse() {
+  const w = B.pixel * Math.max(0.35, Math.min(1.6, eBuehne.clientHeight / 430));
+  punkte.l.material.uniforms.uPixel.value = punkte.r.material.uniforms.uPixel.value = w;
+}
+
+function beiBild(dt, t) {
+  const puls = 0.5 + 0.5 * Math.sin(t * 3.2);
+  for (const m of Object.values(MAT)) m.userData.u.uPuls.value = puls;
+  if (etikettOrt && !eEtikett.hidden) {
+    const s = B.aufSchirm(etikettOrt);
+    eEtikett.style.transform = `translate(${Math.round(Math.max(8, Math.min(eBuehne.clientWidth - 8, s.x)))}px, ${Math.round(Math.max(64, s.y))}px) translate(-50%, -130%)`;
+  }
+}
+
+/** Zerlegt einen Zielnamen ('l:broca', 'tief:hippocampus', 'kleinhirn', 'rinde' …) in [Material, Index]-Paare. */
+function ziele(schluessel) {
+  const [a, b] = schluessel.includes(':') ? schluessel.split(':') : [null, schluessel];
+  if (a === 'l' || a === 'r') return [[MAT['rinde_' + a], REG.rinde_l.indexOf(b)]];
+  if (a) return [[MAT[a], REG[a].indexOf(b)]];
+  if (b === 'rinde') return RINDE_ALLE.flatMap((r) => ziele(r));
+  if (b === 'kleinhirn') return [[MAT.kleinhirn, 0]];
+  if (b === 'mark') return [[MAT.mark_l, 0], [MAT.mark_r, 0]];
+  const i = REG.rinde_l.indexOf(b);
+  return i < 0 ? [] : [[MAT.rinde_l, i], [MAT.rinde_r, i]];
+}
+function leere(feld) { for (const m of Object.values(MAT)) m.userData.u[feld].value.fill(0); }
+function trage(feld, schluessel, wert) {
+  for (const [m, i] of ziele(schluessel)) if (i >= 0) { const a = m.userData.u[feld].value; a[i] = Math.max(a[i], wert); }
+}
+
+function setzeModus(modus, vonHand) {
+  Z.modus = modus;
+  if (vonHand) Z.autoModus = false;
+  const v = Z.form && VERLAUF[Z.form];
+  for (const s of ['l', 'r']) { glas(MAT['rinde_' + s], modus === 'durchsicht'); schnitt(MAT['rinde_' + s], modus === 'schnitt' ? EBENE : null); }
+  for (const n of ['mark_l', 'mark_r', 'kammern', 'tief', 'kleinhirn', 'stamm', 'arterien']) schnitt(MAT[n], modus === 'schnitt' ? EBENE : null);
+  // Im Schnitt liegen Flächen frei, die sonst im Dunkeln sitzen: die eingerechnete Schattierung dort zurücknehmen
+  for (const n of ['tief', 'kleinhirn', 'stamm', 'kammern']) MAT[n].userData.u.uAoKraft.value = modus === 'schnitt' ? 0.3 : 1;
+  M.rinde_l.visible = modus !== 'schnitt';
+  M.mark_l.visible = modus === 'durchsicht' && !!(v && v.zeigeMark);
+  M.mark_r.visible = modus === 'schnitt' || (modus === 'durchsicht' && !!(v && v.zeigeMark));
+  M.tief.visible = M.kammern.visible = modus !== 'aussen';
+  M.rinde_l.renderOrder = M.rinde_r.renderOrder = modus === 'durchsicht' ? 2 : 0;
+  M.arterien.visible = Z.gefaesse;
+  punkte.l.visible = !!(v && v.plaques) && modus !== 'schnitt';
+  punkte.r.visible = !!(v && v.plaques);
+  [...eModus.children].forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.modus === modus)));
+  B.bild();
+}
+
+// ---------- Zeichnen des Zustands ----------
+let herdOrte = new Map(), etikettOrt = null;
+function herdOrt(h) {
+  const schl = [h.teil, h.bereich || '', h.saat || 1].join('|');
+  if (herdOrte.has(schl)) return herdOrte.get(schl);
+  const g = M[h.teil].geometry, pos = g.attributes.position, ao = g.attributes.aAo, reg = g.attributes.aReg;
+  const ri = h.bereich ? REG[h.teil].indexOf(h.bereich) : -1;
+  const kand = [];
+  for (let i = 0; i < pos.count; i += 3) {
+    if (ri >= 0 && reg.getX(i) !== ri) continue;
+    if (ao.getX(i) < (h.teil.startsWith('mark') ? 0.75 : 0.6)) continue;
+    kand.push(i);
+  }
+  let s = (h.saat || 1) * 2654435761 >>> 0;
+  const i = kand.length ? kand[s % kand.length] : 0;
+  const ort = new THREE.Vector3().fromBufferAttribute(pos, i);
+  herdOrte.set(schl, ort);
+  return ort;
+}
+
+function zeichne(m) {
+  const v = Z.form && VERLAUF[Z.form];
+  leere('uSchaden');
+  for (const mat of Object.values(MAT)) mat.userData.u.uHerdAn.value.fill(0);
+  let kammer = 0, stand = 0;
+  if (v) {
+    if (v.spur.rinde) trage('uSchaden', 'rinde', spurWert(v.spur.rinde, m));
+    for (const [k, s] of Object.entries(v.spur)) {
+      const w = spurWert(s, m);
+      if (k === 'kammern') kammer = w; else if (k === 'plaques') stand = w; else if (k !== 'rinde') trage('uSchaden', k, w);
+    }
+    (v.herde || []).slice(0, MAX_HERDE).forEach((h, i) => {
+      const an = Math.max(0, Math.min(1, (m - h.ab) / (h.weich || 0.5))) * (h.matt || 1);
+      const o = herdOrt(h);
+      for (const n of ['rinde_l', 'rinde_r', 'mark_l', 'mark_r']) {
+        const u = MAT[n].userData.u;
+        u.uHerd.value[i].set(o.x, o.y, o.z, h.radius); u.uHerdAn.value[i] = an;
+      }
+    });
+  }
+  M.kammern.scale.setScalar(1 + 0.3 * kammer);
+  punkte.l.material.uniforms.uStand.value = punkte.r.material.uniforms.uStand.value = stand;
+  zeichneGlut(m);
+  B.bild();
+}
+
+function zeichneGlut(m) {
+  leere('uGlut');
+  const v = Z.form && VERLAUF[Z.form];
+  let an = false;
+  const leuchte = (k, w) => { trage('uGlut', k, w); an = true; };
+  if (Z.bereich) (ZIELE[Z.bereich] || [Z.bereich]).forEach((k) => leuchte(k, 1));
+  else if (Z.teil) leuchte(Z.teil, 1);
+  if (v && v.aderGlut) for (const a of v.aderGlut) if (m >= a.von && m <= a.bis) leuchte('arterien:' + a.gebiet, 1);
+  if (Z.form && !v) { // Einträge ohne Zeitraffer: betroffene Bereiche leuchten
+    const f = FORM[Z.form];
+    (f.regionen || []).forEach((r) => (ZIELE[r] || []).forEach((k) => leuchte(k, 1)));
+    (f.mit || []).forEach((r) => (ZIELE[r] || []).forEach((k) => leuchte(k, 0.45)));
+  }
+  if (an) B.laeuft.add('puls'); else B.laeuft.delete('puls');
+}
+
+function zeigeLegende() {
+  const v = Z.form && VERLAUF[Z.form];
+  if (!v) { eLegende.hidden = true; return; }
+  const zeile = (klasse, text) => el('span.leg', {}, el('i.' + klasse), text);
+  fuelle(eLegende, zeile('leg-krank', 'betroffen, schrumpft'), v.plaques ? zeile('leg-plaque', 'Amyloid (Symbol)') : null,
+    v.herde ? zeile('leg-herd', 'abgestorbener Herd') : null, Z.gefaesse ? zeile('leg-ader', 'Arterien') : null);
+  eLegende.hidden = false;
+}
+function phasenEtikett(phase) {
+  if (Z.teil) return;
+  const a = phase && phase.zeige && P.kopf.anker[phase.zeige.anker];
+  if (a) setzeEtikett(phase.zeige.text, new THREE.Vector3(...a.mitte)); else setzeEtikett('', null);
+}
+function beiZeit(m, phase, vonHand) {
+  const v = VERLAUF[Z.form];
+  if (!v) return;
+  if (Z.autoModus && phase && phase.modus && phase.modus !== Z.modus && !vonHand) {
+    setzeModus(phase.modus);
+    toast(phase.modus === 'durchsicht' ? 'Ansicht: Durchsicht, der Blick ins Innere' : 'Ansicht: von außen');
+  }
+  zeichne(m);
+  if (phase !== Z.phase) { Z.phase = phase; zeigePhase(); phasenEtikett(phase); }
+}
+
+// ---------- Auswahl ----------
+function waehleForm(id, opt = {}) {
+  if (STADIUM_SPRUNG[id]) { const [f, m] = STADIUM_SPRUNG[id]; return waehleForm(f, { monat: m, quelle: id }); }
+  zeit.stopp(); eTipp.hidden = true;
+  Z.form = id; Z.bereich = null; Z.teil = null; Z.phase = null; Z.autoModus = true;
+  eEtikett.hidden = true;
+  const zeigt = VERLAUF[id] ? id : GRUPPE_ZEIGT[id];
+  const v = VERLAUF[id];
+  const f = FORM[id];
+  Z.gefaesse = !!((v && v.gefaesse) || f.gefaesse);
+  setzeLandkarte(false);
+  B.dreheSanft(false);
+  if (v) {
+    zeit.wurzel.hidden = false;
+    zeit.lade(v);
+    setzeModus(opt.monat != null ? (v.phasen.find((p) => opt.monat >= p.von && opt.monat < p.bis) || {}).modus || v.modus : v.modus);
+    if (opt.monat != null) zeit.setze(opt.monat, true);
+    B.ansicht(v.blick, 1.1);
+  } else {
+    zeit.wurzel.hidden = true;
+    setzeModus(f.regionen.some((r) => ['hippocampus', 'zwischenhirn', 'marklager'].includes(r)) ? 'durchsicht' : 'aussen');
+    zeichne(0);
+    B.ansicht([1, 0.2, 0.5], 1.1);
+  }
+  zeigeBlatt(); zeigeLegende();
+  host.fertigMelden();
+}
+
+function waehleBereich(id, punkt) {
+  zeit.stopp(); eTipp.hidden = true;
+  Z.bereich = id; Z.teil = null;
+  if (Z.reiter !== 'bereiche') { Z.reiter = 'bereiche'; Z.form = null; zeit.wurzel.hidden = true; setzeLandkarte(false); }
+  const b = BLICK[id];
+  B.dreheSanft(false);
+  if (b) { setzeModus(b.modus); B.ansicht(b.r, 1.0); }
+  zeichne(0);
+  const anker = P.kopf.anker[(ZIELE[id] || [])[0]];
+  setzeEtikett(BEREICH[id].name, punkt || (anker ? new THREE.Vector3(...anker.mitte) : null));
+  zeigeBlatt();
+  host.fertigMelden();
+}
+
+function setzeEtikett(text, punkt) {
+  eEtikett.textContent = t(text);
+  eEtikett.hidden = !punkt;
+  etikettOrt = punkt;
+  B.bild();
+}
+
+function beiTipp(t) {
+  eTipp.hidden = true;
+  if (!t && Z.modus === 'durchsicht') return;
+  let treffer = t;
+  if (Z.modus === 'durchsicht' && t && t.mesh.name.startsWith('rinde')) { // im Glas zuerst das Innere treffen
+    M.rinde_l.userData.tippAus = M.rinde_r.userData.tippAus = true;
+    const innen = B.treffer(letzterTipp.x, letzterTipp.y);
+    M.rinde_l.userData.tippAus = M.rinde_r.userData.tippAus = false;
+    if (innen) treffer = innen;
+  }
+  if (!treffer) { Z.teil = null; setzeEtikett('', null); if (!Z.form) { Z.bereich = null; zeichne(0); zeigeBlatt(); } else zeichneGlut(zeit.m); return; }
+  const n = treffer.mesh.name;
+  const r = REG[n][treffer.region];
+  const schl = n.startsWith('rinde') ? r : n.startsWith('mark') ? 'mark' : n === 'kleinhirn' ? 'kleinhirn' : n + ':' + r;
+  const seite = n === 'rinde_l' ? 'l:' : '';
+  const name = NAMEN[seite + schl] || NAMEN[schl] || schl;
+  if (Z.form) { // im Zeitraffer nur benennen, die Form bleibt gewählt
+    Z.teil = n.startsWith('rinde') ? (n === 'rinde_l' ? 'l:' : 'r:') + r : schl;
+    setzeEtikett(name, treffer.punkt); zeichneGlut(zeit.m); return;
+  }
+  const kurs = ZU_BEREICH[schl];
+  if (kurs) { waehleBereich(kurs, treffer.punkt); setzeEtikett(name, treffer.punkt); }
+  else { Z.bereich = null; Z.teil = n.startsWith('rinde') ? (n === 'rinde_l' ? 'l:' : 'r:') + r : schl; setzeEtikett(name, treffer.punkt); zeichneGlut(0); zeigeBlatt(); }
+}
+let letzterTipp = { x: 0, y: 0 };
+eBuehne.addEventListener('pointerup', (e) => { letzterTipp = { x: e.clientX, y: e.clientY }; }, true);
+
+function setzeLandkarte(an) {
+  Z.landkarte = an;
+  for (const s of ['l', 'r']) MAT['rinde_' + s].userData.u.uTonAn.value = an ? 0.9 : 0;
+  const k = eWerkzeug.querySelector('[data-w="farben"]');
+  if (k) k.setAttribute('aria-pressed', String(an));
+  if (B) B.bild();
+}
+
+// ---------- Blatt (Listen und Texte) ----------
+function reiterKnopf(id, text, symbol) {
+  return el('button.seg-kn', { type: 'button', role: 'tab', 'data-reiter': id, onclick: () => setzeReiter(id) }, icon(symbol), el('span', { text }));
+}
+function setzeReiter(id) {
+  zeit.stopp(); eTipp.hidden = true; eLegende.hidden = true;
+  Z.reiter = id; Z.form = null; Z.bereich = null; Z.teil = null; Z.schritt = -1;
+  zeit.wurzel.hidden = true; eEtikett.hidden = true; Z.gefaesse = false;
+  setzeLandkarte(id === 'bereiche');
+  setzeModus('aussen');
+  zeichne(0);
+  if (id !== 'fuehrung') B.ansicht([1, 0.18, 0.55], 0.9);
+  if (id === 'fuehrung') geheSchritt(0); else zeigeBlatt();
+}
+
+function eintrag(titel, unter, beiKlick, marke) {
+  return el('button.eintrag', { type: 'button', onclick: beiKlick }, marke ? el('span.eintrag-marke', { style: `background:${marke}` }) : null,
+    el('span.eintrag-text', {}, el('b', { text: titel }), unter ? el('span', { text: unter }) : null), icon('rechts'));
+}
+
+function zeigeBlatt() {
+  if (ton.jetzt && !(Z.reiter === 'formen' && Z.form && Z.form === tonHeimat)) ton.stopp();
+  [...eReiter.children].forEach((k) => k.setAttribute('aria-selected', String(k.dataset.reiter === Z.reiter)));
+  const c = eBlattInhalt;
+  c.scrollTop = 0;
+  if (Z.reiter === 'fuehrung') return zeigeSchritt();
+  if (Z.reiter === 'formen') {
+    if (!Z.form) {
+      fuelle(c, el('p.vorspann', { text: 'Wähle eine Form. Das Modell zeigt, wo sie beginnt und wie sie sich ausbreitet. Der Zeitraffer läuft über den Monatsbalken.' }),
+        ...ALLE_GRUPPEN.map((g) => el('div.gruppe', {}, el('h2', { text: g }),
+          ALLE_FORMEN.filter((f) => f.gruppe === g).map((f) => eintrag(f.name, ohneStrich(f.kurz), () => waehleForm(f.id))))));
+      return;
+    }
+    return zeigeForm();
+  }
+  // Bereiche
+  if (!Z.bereich) {
+    fuelle(c, el('p.vorspann', { text: Z.teil ? 'Zu diesem Teil gibt es keinen eigenen Kurstext. Tippe einen farbigen Bereich an oder wähle aus der Liste.' : 'Wer macht was im Gehirn? Tippe einen Bereich im Modell an oder wähle ihn hier.' }),
+      el('div.gruppe', {}, INHALT.regionen.map((r) => eintrag(r.name, r.kurz, () => waehleBereich(r.id), LANDKARTE[r.id] || null))));
+    return;
+  }
+  const r = rein(BEREICH[Z.bereich]);
+  fuelle(c, kopfZeile(r.name, r.kurz, () => { Z.bereich = null; Z.teil = null; eEtikett.hidden = true; setzeModus('aussen'); zeichne(0); zeigeBlatt(); }, 'Alle Bereiche'),
+    ...abschnitte(r.text, 'bereich'), quellenBlock(r.quellen));
+}
+
+function kopfZeile(titel, unter, zurueck, zurueckText) {
+  return el('div.detail-kopf', {}, el('button.kn.kn-zurueck', { type: 'button', onclick: zurueck }, icon('links'), el('span', { text: zurueckText })),
+    el('h2', { text: titel }), unter ? el('p.detail-unter', { text: unter }) : null);
+}
+
+let ePhaseKarte = null;
+function zeigeForm() {
+  const f = rein(FORM[Z.form]), v = VERLAUF[Z.form];
+  ePhaseKarte = v ? el('section.phase-karte') : null;
+  const zeigt = !v && (GRUPPE_ZEIGT[Z.form] || f.zeigt);
+  eTon = tonLeiste(ton, tonReihe(Z.form), () => lies(tonReihe(Z.form), 0));
+  fuelle(eBlattInhalt, 
+    kopfZeile(f.name, f.kurz, () => { zeit.stopp(); Z.form = null; Z.teil = null; zeit.wurzel.hidden = true; eEtikett.hidden = true; eLegende.hidden = true; Z.gefaesse = false; setzeModus('aussen'); zeichne(0); zeigeBlatt(); }, 'Alle Formen'),
+    eTon,
+    ePhaseKarte,
+    v ? el('p.hinweis', {}, icon('info'), el('span', { text: v.hinweis })) : null,
+    v && v.plaques ? el('p.hinweis', {}, icon('info'), el('span', { text: 'Symbolbild: Die gelben Punkte stehen für Amyloid-Plaques. In Wirklichkeit sind sie nur unter dem Mikroskop zu sehen.' })) : null,
+    zeigt ? el('button.kn.kn-breit', { type: 'button', onclick: () => waehleForm(zeigt) }, icon('play'), el('span', { text: 'Zeitraffer ansehen: ' + FORM[zeigt].name })) : null,
+    f.vergleich ? vergleich(f.vergleich) : null,
+    ...abschnitte(f.text, f.art || 'krankheit', { eintrag: Z.form, knopf: (k) => abHier(Z.form, k) }),
+    f.zahlen ? el('section.abs', { 'data-feld': 'zahlen', 'data-eintrag': Z.form }, el('h3', {}, icon('stapel'), el('span', { text: 'In Zahlen' }), abHier(Z.form, 'zahlen')), el('p', { text: f.zahlen })) : null,
+    ['alzheimer', 'gruppe_neuro', 'mischform'].includes(Z.form) ? standBlock() : null,
+    quellenBlock(f.quellen));
+  zeigePhase();
+  malTon();
+}
+
+function standBlock() {
+  return el('section.abs.abs-stand', {}, el('h3', {}, icon('lampe'), STAND_2026.titel), el('ul', {}, STAND_2026.punkte.map((p) => el('li', { text: p }))),
+    el('ul.klein', {}, STAND_2026.quellen.map((q) => el('li', {}, el('a', { href: q.u, target: '_blank', rel: 'noopener noreferrer', text: q.t }), el('span.quelle-von', { text: ' · ' + q.von })))),
+    el('button.kn.kn-breit.kn-forschung', { type: 'button', onclick: () => waehleForm('forschung') }, icon('lampe'), el('span', { text: 'Forschung: früher, heute, morgen' })));
+}
+
+function zeigePhase() {
+  const p = Z.phase;
+  if (ton.jetzt && ton.jetzt.phase && ton.jetzt.eintrag !== (p && p.aus)) ton.stopp();
+  if (!ePhaseKarte || !p) return;
+  const quelle = p.aus ? rein(FORM[p.aus]) : null;
+  const text = quelle ? quelle.text.was : p.text;
+  const erkennen = quelle ? quelle.text.erkennen : p.ausErkennen ? rein(FORM[p.ausErkennen]).text.erkennen : p.erkennen;
+  const betreuung = quelle ? quelle.text.betreuung : p.ausBetreuung ? rein(FORM[p.ausBetreuung]).text.betreuung : p.betreuung;
+  eTonPhase = quelle ? tonLeiste(ton, phaseReihe(p.aus), () => lies(phaseReihe(p.aus), 0), 'Stadium vorlesen') : null;
+  ePhaseKarte.className = 'phase-karte ton-' + (p.ton || 1);
+  fuelle(ePhaseKarte, 
+    el('div.phase-kopf', {}, icon('uhr'), el('span', { text: 'Jetzt im Verlauf' })),
+    el('h3', { text: p.name }), eTonPhase, el('p', { text }),
+    quelle ? el('p', { text: quelle.text.wie }) : null,
+    erkennen ? el('div.phase-spalte', {}, el('h4', {}, icon('auge'), 'Woran du es merkst'), el('ul', {}, erkennen.map((z) => el('li', { text: z })))) : null,
+    betreuung ? el('div.phase-spalte', {}, el('h4', {}, icon('hand'), 'Was jetzt hilft'), el('ul', {}, betreuung.map((z) => el('li', { text: z })))) : null);
+}
+
+// ---------- Führung ----------
+const app = {
+  form: (id, monat) => waehleFormStill(id, monat), bereich: (id) => { Z.bereich = id; Z.form = null; zeit.wurzel.hidden = true; const b = BLICK[id]; if (b) { setzeModus(b.modus); B.ansicht(b.r, 1.2); } zeichne(0); },
+  modus: (m) => setzeModus(m), landkarte: (an) => setzeLandkarte(an), blick: (r, d) => B.ansicht(r, d ?? 1.2), drehe: (an) => B.dreheSanft(an),
+  spiele: (von, bis) => { if (von != null) zeit.setze(von, true); zeit.bisMonat = bis; zeit.start(); }, frei: () => { Z.form = null; Z.bereich = null; zeit.wurzel.hidden = true; eLegende.hidden = true; Z.gefaesse = false; zeichne(0); },
+};
+function waehleFormStill(id, monat) {
+  zeit.stopp();
+  const v = VERLAUF[id];
+  Z.form = id; Z.bereich = null; Z.teil = null; Z.phase = null; Z.autoModus = true; Z.gefaesse = !!v.gefaesse;
+  setzeLandkarte(false);
+  zeit.wurzel.hidden = false; zeit.lade(v); setzeModus(v.modus);
+  if (monat != null) zeit.setze(monat, true);
+  B.ansicht(v.blick, 1.2); zeigeLegende();
+}
+function geheSchritt(i) {
+  zeit.stopp(); zeit.bisMonat = null;
+  Z.schritt = Math.max(0, Math.min(FUEHRUNG.length - 1, i));
+  eEtikett.hidden = true; B.dreheSanft(false);
+  FUEHRUNG[Z.schritt].tun(app);
+  zeigeBlatt();
+  if (Z.schritt === FUEHRUNG.length - 1) host.fertigMelden();
+}
+function zeigeSchritt() {
+  const s = FUEHRUNG[Z.schritt], n = FUEHRUNG.length;
+  fuelle(eBlattInhalt, 
+    el('div.schritt-kopf', {}, el('span.schritt-zahl', { text: `Schritt ${Z.schritt + 1} von ${n}` }), el('div.schritt-balken', {}, el('i', { style: `width:${((Z.schritt + 1) / n) * 100}%` }))),
+    el('h2', { text: s.titel }), ...s.text.map((t) => el('p', { text: t })),
+    s.merke ? el('p.merke', {}, icon('lampe'), el('span', { text: s.merke })) : null,
+    el('div.schritt-knoepfe', {},
+      el('button.kn', { type: 'button', disabled: Z.schritt === 0, onclick: () => geheSchritt(Z.schritt - 1) }, icon('links'), el('span', { text: 'Zurück' })),
+      Z.schritt < n - 1 ? el('button.kn.kn-voll', { type: 'button', onclick: () => geheSchritt(Z.schritt + 1) }, el('span', { text: 'Weiter' }), icon('rechts'))
+        : el('button.kn.kn-voll', { type: 'button', onclick: () => setzeReiter('formen') }, el('span', { text: 'Selbst erkunden' }), icon('rechts'))));
+}
+zeit.beiZeitEnde = null;
+const altSetze = zeit.setze.bind(zeit);
+zeit.setze = (m, vonHand) => { altSetze(m, vonHand); if (zeit.spielt && zeit.bisMonat != null && zeit.m >= zeit.bisMonat) { zeit.bisMonat = null; zeit.stopp(); } };
+
+// ---------- Fenster ----------
+function zeigeHilfe() {
+  fenster('So geht’s', [
+    el('ul.hilfe', {},
+      el('li', {}, icon('finger'), el('span', { text: 'Drehen: mit einem Finger (oder der Maus) über das Modell ziehen.' })),
+      el('li', {}, icon('lupe'), el('span', { text: 'Zoomen: zwei Finger auseinander oder zusammen, am Rechner das Mausrad. Du kannst bis ins Innere hineinfahren.' })),
+      el('li', {}, icon('hand'), el('span', { text: 'Verschieben: mit zwei Fingern ziehen, am Rechner mit der rechten Maustaste.' })),
+      el('li', {}, icon('wuerfel'), el('span', { text: 'Außen zeigt die Oberfläche. Durchsicht macht die Rinde gläsern und zeigt Hippocampus, Hirnkammern und Kerne. Schnitt öffnet das Gehirn in der Mitte.' })),
+      el('li', {}, icon('play'), el('span', { text: 'Zeitraffer: Form wählen, dann abspielen oder den Monatsbalken ziehen. Grau und geschrumpft heißt: Hier sind Nervenzellen verloren gegangen.' })),
+      el('li', {}, icon('hut'), el('span', { text: 'Führung: Schritt für Schritt durch Aufbau, Formen und Verlauf.' })),
+      el('li', {}, icon('laut'), el('span', { text: 'Vorlesen: Jede Form hat den Knopf „Vorlesen“. Das Lautsprecher-Zeichen an einer Überschrift startet ab diesem Abschnitt.' }))),
+    el('p.klein', { text: 'Die Zeitachsen sind Beispielverläufe innerhalb der Spannen, die die Quellen nennen. Jeder Mensch und jeder Verlauf ist anders. Das Werkzeug ersetzt keine ärztliche Beratung.' })]);
+}
+function zeigeQuellen() {
+  const alle = new Map();
+  [...ALLE_FORMEN, ...INHALT.regionen].forEach((e) => (e.quellen || []).forEach((q) => alle.set(q.t + '|' + q.von, q)));
+  fenster('Quellen', [
+    el('h3', { text: 'Fachtexte' }),
+    el('ul.klein', {}, [...alle.values()].map((q) => el('li', {}, q.u ? el('a', { href: q.u, target: '_blank', rel: 'noopener noreferrer', text: q.t }) : el('span', { text: q.t }), el('span.quelle-von', { text: ' · ' + q.von })))),
+    el('h3', { text: 'Verlauf und Dauer' }),
+    el('ul.klein', {},
+      el('li', { text: 'Deutsche Alzheimer Gesellschaft: Infoblatt 2 (Neurobiologie, Dezember 2024), Infoblatt 11 (Frontotemporale Demenz), Infoblatt 14 (Lewy-Körperchen-Demenz)' }),
+      el('li', { text: 'Alzheimer’s Association: Brain Tour, Teil 2 (Dauer der Stadien)' }), el('li', { text: 'MSD Manual: Vaskuläre Demenz, Wernicke-Korsakoff-Syndrom' })),
+    el('h3', { text: STAND_2026.titel }),
+    el('ul.klein', {}, STAND_2026.quellen.map((q) => el('li', {}, el('a', { href: q.u, target: '_blank', rel: 'noopener noreferrer', text: q.t }), el('span.quelle-von', { text: ' · ' + q.von })))),
+    el('h3', { text: 'Erklärfilme' }),
+    el('ul.klein', {}, FILME.map((q) => el('li', {}, el('a', { href: q.u, target: '_blank', rel: 'noopener noreferrer', text: q.t }), el('span.quelle-von', { text: ' · ' + q.von }), el('div', { text: q.hinweis })))),
+    el('h3', { text: 'Vorlesen' }),
+    el('p.klein', { text: 'Die Stimme ist eine KI-Stimme, erzeugt mit ElevenLabs aus Stephans eigener Stimme. Vorgelesen wird der geschriebene Text. Quellenangaben in Klammern werden nicht mitgesprochen.' }),
+    el('h3', { text: '3D-Modell' }),
+    el('p.klein', { text: 'Z-Anatomy, the libre 3D atlas of anatomy (CC BY-SA 4.0), abgeleitet von BodyParts3D, © The Database Center for Life Science (CC BY-SA 2.1 Japan). Für dieses Werkzeug vereinfacht und in Bereiche gegliedert. Die Modelldatei steht unter derselben Lizenz, CC BY-SA 4.0.' })]);
+}
+
+// ---------- Start ----------
+[['aussen', 'Außen', 'wuerfel'], ['durchsicht', 'Durchsicht', 'glas'], ['schnitt', 'Schnitt', 'schere']].forEach(([id, text, sym]) =>
+  eModus.append(el('button.seg-kn', { type: 'button', 'data-modus': id, 'aria-pressed': 'false', onclick: () => setzeModus(id, true) }, icon(sym), el('span', { text }))));
+eReiter.append(reiterKnopf('formen', 'Formen', 'liste'), reiterKnopf('bereiche', 'Bereiche', 'karte'), reiterKnopf('fuehrung', 'Führung', 'hut'));
+const kFarben = knopf('rund', 'Bereiche einfärben', 'farben', null, () => setzeLandkarte(!Z.landkarte)); kFarben.dataset.w = 'farben'; kFarben.setAttribute('aria-pressed', 'false');
+const kAdern = knopf('rund', 'Blutgefäße zeigen', 'herz', null, () => { Z.gefaesse = !Z.gefaesse; M.arterien.visible = Z.gefaesse; kAdern.setAttribute('aria-pressed', String(Z.gefaesse)); B.bild(); }); kAdern.setAttribute('aria-pressed', 'false');
+const kMitte = knopf('rund', 'Ansicht zurücksetzen', 'sucher', null, () => { const v = Z.form && VERLAUF[Z.form]; B.ansicht(v ? v.blick : [1, 0.18, 0.55], 0.8); });
+eWerkzeug.append(kFarben, kAdern, kMitte);
+setzeBlatt('mittel');
+setzeThema('tag');
+zeigeBlatt();
+
+requestAnimationFrame(() => setTimeout(() => {
+  try {
+    baue();
+    const altModus = setzeModus;
+    window.GEHIRN3D = { Z, B, M, MAT, zeit, ton, MARKE, zeigeHilfe, zeigeQuellen, DATEN: { INHALT, FORSCHUNG, VERLAUF, NAMEN, STAND_2026, FILME, FUEHRUNG }, waehleForm, waehleBereich, setzeReiter, setzeModus: altModus, geheSchritt };
+    // Stand der Gefäß-Taste mit der Auswahl mitführen
+    const beob = () => kAdern.setAttribute('aria-pressed', String(Z.gefaesse));
+    B.bei('bild', beob);
+    if (new URLSearchParams(location.search).get('form')) waehleForm(new URLSearchParams(location.search).get('form'));
+  } catch (e) {
+    console.warn('Kein 3D auf diesem Gerät:', e && e.message);
+    B = P = M = MAT = punkte = REG = NICHTS; // ab hier laufen alle 3D-Aufrufe ins Leere
+    eModus.hidden = eWerkzeug.hidden = eTipp.hidden = true;
+    fuelle(eLaden.querySelector('.laden-zeile'), icon('warn'), 'Das 3D-Modell lässt sich auf diesem Gerät nicht anzeigen. Die Texte kannst du trotzdem lesen.');
+    eLaden.classList.add('laden-fehler');
+  }
+}, 30));

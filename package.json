@@ -1,0 +1,16 @@
+{
+  "name": "3d-brain-dementia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A free, interactive 3D brain that shows the forms of dementia and how they progress over time.",
+  "license": "(MIT AND CC-BY-SA-4.0)",
+  "author": "Stephan Förster, Aubisoka (https://aubisoka.de)",
+  "scripts": {
+    "build": "python tools/build.py"
+  },
+  "devDependencies": {
+    "three": "^0.187.0",
+    "esbuild": "^0.25.12",
+    "heroicons": "^2.1.5"
+  }
+}

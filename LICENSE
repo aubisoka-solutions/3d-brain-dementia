@@ -1,0 +1,69 @@
+3D Brain: Dementia Explained
+Copyright (c) 2026 Stephan Förster, Aubisoka (https://aubisoka.de)
+
+This repository contains material under different licences. In short: you may use, share and adapt
+everything free of charge, as long as you name the author. Please credit:
+
+    Stephan Förster, Aubisoka (aubisoka.de)
+
+on the tool itself or in your list of sources.
+
+
+1. Program code: MIT License
+----------------------------
+Applies to the source code in src/ and tools/ and to the built script docs/app.js.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+2. Content and 3D model: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+------------------------------------------------------------------------------------------------
+Applies to the texts in German and English, the audio recordings, the images and the screen
+recording, this documentation and the 3D model (docs/modell.js and the files it is built from).
+
+Full text: LICENSES/CC-BY-SA-4.0.txt or https://creativecommons.org/licenses/by-sa/4.0/
+
+The 3D model is derived from "Z-Anatomy, the libre 3D atlas of anatomy" (CC BY-SA 4.0), which is
+derived from "BodyParts3D", (c) The Database Center for Life Science (CC BY-SA 2.1 Japan). If you
+pass on the model or a changed version of it, keep these notices and use the same licence.
+
+
+3. Names and logos
+------------------
+The names and logos "Aubisoka" and "Pflavi" belong to Aubisoka (Stephan Förster). They are NOT covered by
+the licences above. You may show them unchanged as part of this tool, and you may remove them or
+replace them with your own logo (see docs/branding.js). You may not use them in a way that suggests
+that your own offer comes from Aubisoka or is endorsed by Aubisoka.
+
+
+4. Voice
+--------
+The voice-over is a synthetic (AI) voice generated from the voice of the author. The supplied
+recordings are licensed under CC BY-SA 4.0 as part of this work. As stated in section 2(b) of that
+licence, personality and publicity rights are not licensed: this is no permission to imitate or
+clone the voice, or to use it in a way that suggests that the author said or endorses something
+else.
+
+
+5. Third-party components
+-------------------------
+three.js (MIT), Heroicons (MIT), the typefaces Manrope and Sora (SIL Open Font License 1.1, see
+LICENSES/OFL-1.1.txt). See CREDITS.md.
+
+
+6. No medical advice
+--------------------
+This tool is for education. It does not replace medical advice, diagnosis or treatment.

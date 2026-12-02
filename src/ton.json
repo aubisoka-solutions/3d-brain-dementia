@@ -1,0 +1,814 @@
+{
+"stimme": "Stephan (ElevenLabs)",
+"modell": "eleven_multilingual_v2",
+"stuecke": {
+"g:vergleich_formen:was": {
+"id": "0783cca759926e",
+"s": 24.7
+},
+"g:vergleich_formen:wie": {
+"id": "45ca9cdbc0e0f9",
+"s": 33.8
+},
+"g:vergleich_formen:warum": {
+"id": "f7c1826507fe0d",
+"s": 50.8
+},
+"g:vergleich_formen:erkennen": {
+"id": "e3f68610899575",
+"s": 24.5
+},
+"g:vergleich_formen:betreuung": {
+"id": "44b5fd41ef4874",
+"s": 22.4
+},
+"g:vergleich_formen:zahlen": {
+"id": "e17f4f75708763",
+"s": 24.9
+},
+"g:mischform:was": {
+"id": "566bfa22b8782a",
+"s": 28.3
+},
+"g:mischform:wie": {
+"id": "6c9a91ab664ec9",
+"s": 28.3
+},
+"g:mischform:warum": {
+"id": "aefd9da558ab17",
+"s": 52.9
+},
+"g:mischform:erkennen": {
+"id": "972bfe63981117",
+"s": 19.6
+},
+"g:mischform:betreuung": {
+"id": "e01a54cd684cbc",
+"s": 21.9
+},
+"g:mischform:zahlen": {
+"id": "0791396e6ddb6e",
+"s": 25.4
+},
+"g:gruppe_neuro:was": {
+"id": "b664e7748f9910",
+"s": 34.9
+},
+"g:gruppe_neuro:wie": {
+"id": "99699421c0352b",
+"s": 50.6
+},
+"g:gruppe_neuro:warum": {
+"id": "ecd12c44feab21",
+"s": 41.9
+},
+"g:gruppe_neuro:erkennen": {
+"id": "06ff7e37b4ed80",
+"s": 20.3
+},
+"g:gruppe_neuro:betreuung": {
+"id": "ec758dd7a68b94",
+"s": 17.6
+},
+"g:gruppe_neuro:zahlen": {
+"id": "1f14d32889fe45",
+"s": 12.4
+},
+"g:alzheimer:was": {
+"id": "9ca226b212d371",
+"s": 21.1
+},
+"g:alzheimer:wie": {
+"id": "60e4ee9e43fb08",
+"s": 53.4
+},
+"g:alzheimer:warum": {
+"id": "cb27583aa9735c",
+"s": 25.1
+},
+"g:alzheimer:erkennen": {
+"id": "6b8101e703e93e",
+"s": 23.7
+},
+"g:alzheimer:betreuung": {
+"id": "74b8d70bdc8584",
+"s": 19.6
+},
+"g:alzheimer:zahlen": {
+"id": "6f9c153b969425",
+"s": 24.2
+},
+"g:ftd_verhalten:was": {
+"id": "2794b40971d0aa",
+"s": 36.0
+},
+"g:ftd_verhalten:wie": {
+"id": "bd87b9cfb71778",
+"s": 38.1
+},
+"g:ftd_verhalten:warum": {
+"id": "775263cc7b1b9b",
+"s": 43.8
+},
+"g:ftd_verhalten:erkennen": {
+"id": "bd2665b74fd54c",
+"s": 25.6
+},
+"g:ftd_verhalten:betreuung": {
+"id": "c4072b745bcdfa",
+"s": 39.4
+},
+"g:ftd_verhalten:zahlen": {
+"id": "61ca55f01dc6c9",
+"s": 16.8
+},
+"g:ftd_sprache:was": {
+"id": "8d8e7d272951c0",
+"s": 27.0
+},
+"g:ftd_sprache:wie": {
+"id": "b001d448eaac65",
+"s": 27.6
+},
+"g:ftd_sprache:warum": {
+"id": "f4dc807826a4bf",
+"s": 24.7
+},
+"g:ftd_sprache:erkennen": {
+"id": "48375b176a2499",
+"s": 19.9
+},
+"g:ftd_sprache:betreuung": {
+"id": "23e41f0731197f",
+"s": 17.6
+},
+"g:ftd_sprache:zahlen": {
+"id": "438630a1fde3fa",
+"s": 11.8
+},
+"g:lewy:was": {
+"id": "0fc19e83253e6b",
+"s": 22.0
+},
+"g:lewy:wie": {
+"id": "9dcbe0f2659669",
+"s": 22.7
+},
+"g:lewy:warum": {
+"id": "dd38115d563547",
+"s": 25.6
+},
+"g:lewy:erkennen": {
+"id": "0ad37f8cec1635",
+"s": 20.1
+},
+"g:lewy:betreuung": {
+"id": "2be5f16d2d029a",
+"s": 17.7
+},
+"g:lewy:zahlen": {
+"id": "32ea1609687ddb",
+"s": 16.0
+},
+"g:stadium_leicht:was": {
+"id": "1ef926c64f3d1b",
+"s": 23.3
+},
+"g:stadium_leicht:wie": {
+"id": "34a18a588cc50a",
+"s": 37.5
+},
+"g:stadium_leicht:warum": {
+"id": "24a5532ebd4443",
+"s": 28.3
+},
+"g:stadium_leicht:erkennen": {
+"id": "2175f28be90adb",
+"s": 16.0
+},
+"g:stadium_leicht:betreuung": {
+"id": "353c05d63b5624",
+"s": 20.2
+},
+"g:stadium_leicht:zahlen": {
+"id": "0cfab2751562d3",
+"s": 5.6
+},
+"g:stadium_mittel:was": {
+"id": "12dbd229f76877",
+"s": 29.1
+},
+"g:stadium_mittel:wie": {
+"id": "ece02fd13d135e",
+"s": 27.7
+},
+"g:stadium_mittel:warum": {
+"id": "6ce4ede22c1d32",
+"s": 22.0
+},
+"g:stadium_mittel:erkennen": {
+"id": "b28afcafaa58fd",
+"s": 15.8
+},
+"g:stadium_mittel:betreuung": {
+"id": "483d603a9f8848",
+"s": 18.4
+},
+"g:stadium_mittel:zahlen": {
+"id": "0cfab2751562d3",
+"s": 5.6
+},
+"g:stadium_schwer:was": {
+"id": "ce9f6db25172e4",
+"s": 23.3
+},
+"g:stadium_schwer:wie": {
+"id": "03f49f7888dcf4",
+"s": 35.3
+},
+"g:stadium_schwer:warum": {
+"id": "1a95134071b1a1",
+"s": 18.7
+},
+"g:stadium_schwer:erkennen": {
+"id": "f479f78f026793",
+"s": 14.7
+},
+"g:stadium_schwer:betreuung": {
+"id": "7606aae7dda079",
+"s": 19.4
+},
+"g:stadium_schwer:zahlen": {
+"id": "2416cc2a49d603",
+"s": 10.7
+},
+"g:gruppe_vask:was": {
+"id": "aac8bf62f729ab",
+"s": 28.2
+},
+"g:gruppe_vask:wie": {
+"id": "9959d43f24000b",
+"s": 36.0
+},
+"g:gruppe_vask:warum": {
+"id": "ad3f97b2e0c879",
+"s": 22.6
+},
+"g:gruppe_vask:erkennen": {
+"id": "d9de7faf71d533",
+"s": 18.9
+},
+"g:gruppe_vask:betreuung": {
+"id": "400d873ab27585",
+"s": 20.4
+},
+"g:gruppe_vask:zahlen": {
+"id": "63036db61e1c17",
+"s": 9.0
+},
+"g:schlaganfall:was": {
+"id": "32edc87e634d1b",
+"s": 22.2
+},
+"g:schlaganfall:wie": {
+"id": "d849fe9738f20a",
+"s": 20.2
+},
+"g:schlaganfall:warum": {
+"id": "a5ff0a561a888d",
+"s": 21.1
+},
+"g:schlaganfall:erkennen": {
+"id": "b7eccbce479abd",
+"s": 15.6
+},
+"g:schlaganfall:betreuung": {
+"id": "910ef338c632b3",
+"s": 19.3
+},
+"g:schlaganfall:zahlen": {
+"id": "c8e1de359d18b8",
+"s": 10.7
+},
+"g:multiinfarkt:was": {
+"id": "b59f342d387958",
+"s": 21.1
+},
+"g:multiinfarkt:wie": {
+"id": "625a9c09f6bbbb",
+"s": 24.1
+},
+"g:multiinfarkt:warum": {
+"id": "d2e5e0019e0ec1",
+"s": 15.0
+},
+"g:multiinfarkt:erkennen": {
+"id": "3f0d1a9ebc1f72",
+"s": 17.6
+},
+"g:multiinfarkt:betreuung": {
+"id": "2833526612f48e",
+"s": 19.1
+},
+"g:multiinfarkt:zahlen": {
+"id": "c8e1de359d18b8",
+"s": 10.7
+},
+"g:binswanger:was": {
+"id": "b39b606ab0eaf3",
+"s": 21.9
+},
+"g:binswanger:wie": {
+"id": "06daa3a30a146d",
+"s": 23.0
+},
+"g:binswanger:warum": {
+"id": "264101308bb3ba",
+"s": 20.9
+},
+"g:binswanger:erkennen": {
+"id": "ee940d176ef9bd",
+"s": 12.7
+},
+"g:binswanger:betreuung": {
+"id": "89c4f8d7400210",
+"s": 20.7
+},
+"g:binswanger:zahlen": {
+"id": "c8e1de359d18b8",
+"s": 10.7
+},
+"g:gruppe_sek:was": {
+"id": "d2f2db6f2110ec",
+"s": 31.4
+},
+"g:gruppe_sek:wie": {
+"id": "e5093a11f9093b",
+"s": 21.8
+},
+"g:gruppe_sek:warum": {
+"id": "6bde039fefb8c5",
+"s": 20.1
+},
+"g:gruppe_sek:erkennen": {
+"id": "692eef0cc19ae2",
+"s": 19.0
+},
+"g:gruppe_sek:betreuung": {
+"id": "b8ed349816900b",
+"s": 16.5
+},
+"g:gruppe_sek:zahlen": {
+"id": "398fca7e551713",
+"s": 10.7
+},
+"g:korsakow:was": {
+"id": "7fff7c89bd8e63",
+"s": 26.6
+},
+"g:korsakow:wie": {
+"id": "99a72feef6d1f5",
+"s": 34.1
+},
+"g:korsakow:warum": {
+"id": "8c63f31cd3597d",
+"s": 31.5
+},
+"g:korsakow:erkennen": {
+"id": "52f55da8ad94df",
+"s": 15.8
+},
+"g:korsakow:betreuung": {
+"id": "0f17054f3c53e2",
+"s": 23.4
+},
+"g:korsakow:zahlen": {
+"id": "dcde82432fccde",
+"s": 13.8
+},
+"g:forschung:was": {
+"id": "88c82a87c0e361",
+"s": 37.8
+},
+"g:forschung:wie": {
+"id": "819aeb6b5f30ff",
+"s": 38.5
+},
+"g:forschung:warum": {
+"id": "7203ef06f15222",
+"s": 62.8
+},
+"g:forschung:erkennen": {
+"id": "3a1c7ea764cdf4",
+"s": 59.7
+},
+"g:forschung:betreuung": {
+"id": "d722fa26e9a1f4",
+"s": 29.8
+},
+"ge:vergleich_formen:was": {
+"id": "22a01c652e564a",
+"s": 21.5
+},
+"ge:vergleich_formen:wie": {
+"id": "f187ca0964f8b3",
+"s": 33.7
+},
+"ge:vergleich_formen:warum": {
+"id": "43ed9acd08e843",
+"s": 52.8
+},
+"ge:vergleich_formen:erkennen": {
+"id": "e9d9aa3c438b33",
+"s": 27.1
+},
+"ge:vergleich_formen:betreuung": {
+"id": "0fb08359b2c73b",
+"s": 22.4
+},
+"ge:vergleich_formen:zahlen": {
+"id": "fa071ca1b76d99",
+"s": 25.4
+},
+"ge:mischform:was": {
+"id": "5092fb07ab8589",
+"s": 27.4
+},
+"ge:mischform:wie": {
+"id": "b1c2d0c74f15c1",
+"s": 30.2
+},
+"ge:mischform:warum": {
+"id": "255a23cdf0243d",
+"s": 55.4
+},
+"ge:mischform:erkennen": {
+"id": "0a7deef1df7c6b",
+"s": 20.1
+},
+"ge:mischform:betreuung": {
+"id": "53029f354ecfe3",
+"s": 21.4
+},
+"ge:mischform:zahlen": {
+"id": "7e3c8e28ca5ecf",
+"s": 25.1
+},
+"ge:gruppe_neuro:was": {
+"id": "5ed7f56d7d68c0",
+"s": 33.8
+},
+"ge:gruppe_neuro:wie": {
+"id": "131b73732da8d7",
+"s": 45.7
+},
+"ge:gruppe_neuro:warum": {
+"id": "16554bd4ffafa7",
+"s": 38.8
+},
+"ge:gruppe_neuro:erkennen": {
+"id": "61c81db24ed516",
+"s": 20.2
+},
+"ge:gruppe_neuro:betreuung": {
+"id": "fcedc2e2657d26",
+"s": 18.6
+},
+"ge:gruppe_neuro:zahlen": {
+"id": "17b12e32e377fb",
+"s": 11.9
+},
+"ge:alzheimer:was": {
+"id": "77f1c3e3d8fded",
+"s": 21.3
+},
+"ge:alzheimer:wie": {
+"id": "3097103259e6af",
+"s": 54.1
+},
+"ge:alzheimer:warum": {
+"id": "910b7c92244652",
+"s": 25.1
+},
+"ge:alzheimer:erkennen": {
+"id": "f938ac46745528",
+"s": 22.9
+},
+"ge:alzheimer:betreuung": {
+"id": "5675e0f034b69a",
+"s": 19.6
+},
+"ge:alzheimer:zahlen": {
+"id": "94a002c1081c99",
+"s": 26.5
+},
+"ge:ftd_verhalten:was": {
+"id": "87f8762ca726a0",
+"s": 31.9
+},
+"ge:ftd_verhalten:wie": {
+"id": "2e821054a6076b",
+"s": 32.7
+},
+"ge:ftd_verhalten:warum": {
+"id": "5e16686064ff89",
+"s": 45.4
+},
+"ge:ftd_verhalten:erkennen": {
+"id": "dad5b5fb634629",
+"s": 26.9
+},
+"ge:ftd_verhalten:betreuung": {
+"id": "d728eb8e8bf0dc",
+"s": 40.5
+},
+"ge:ftd_verhalten:zahlen": {
+"id": "16d9df9b177f56",
+"s": 18.1
+},
+"ge:ftd_sprache:was": {
+"id": "6c14ceb781ccb4",
+"s": 27.4
+},
+"ge:ftd_sprache:wie": {
+"id": "7c03f8e729fd6f",
+"s": 28.8
+},
+"ge:ftd_sprache:warum": {
+"id": "20845ab7ded64a",
+"s": 22.9
+},
+"ge:ftd_sprache:erkennen": {
+"id": "84cb612e340773",
+"s": 18.4
+},
+"ge:ftd_sprache:betreuung": {
+"id": "89da9a7eaac2ce",
+"s": 17.2
+},
+"ge:ftd_sprache:zahlen": {
+"id": "7a1fed84fd63d1",
+"s": 11.1
+},
+"ge:lewy:was": {
+"id": "464daf66d0817f",
+"s": 22.2
+},
+"ge:lewy:wie": {
+"id": "cb5c1ce50d4f8a",
+"s": 22.2
+},
+"ge:lewy:warum": {
+"id": "4956a556e975d9",
+"s": 25.4
+},
+"ge:lewy:erkennen": {
+"id": "ce957082f7a976",
+"s": 19.4
+},
+"ge:lewy:betreuung": {
+"id": "bce7b96e51bf73",
+"s": 19.4
+},
+"ge:lewy:zahlen": {
+"id": "5c5ddea6edb9d3",
+"s": 15.3
+},
+"ge:stadium_leicht:was": {
+"id": "820befe350fde1",
+"s": 24.6
+},
+"ge:stadium_leicht:wie": {
+"id": "ec0cf4c79446c0",
+"s": 39.8
+},
+"ge:stadium_leicht:warum": {
+"id": "5d721cec90b7b5",
+"s": 28.8
+},
+"ge:stadium_leicht:erkennen": {
+"id": "a260f96b364984",
+"s": 16.9
+},
+"ge:stadium_leicht:betreuung": {
+"id": "ef345a2369abd1",
+"s": 21.8
+},
+"ge:stadium_leicht:zahlen": {
+"id": "5553d8faed69c9",
+"s": 5.1
+},
+"ge:stadium_mittel:was": {
+"id": "a1485ba9770522",
+"s": 26.4
+},
+"ge:stadium_mittel:wie": {
+"id": "06bf7a3deaaa15",
+"s": 28.1
+},
+"ge:stadium_mittel:warum": {
+"id": "09f6e916a920ed",
+"s": 21.6
+},
+"ge:stadium_mittel:erkennen": {
+"id": "df05af35b2e027",
+"s": 17.5
+},
+"ge:stadium_mittel:betreuung": {
+"id": "a96aa4c05f5055",
+"s": 20.1
+},
+"ge:stadium_mittel:zahlen": {
+"id": "5553d8faed69c9",
+"s": 5.1
+},
+"ge:stadium_schwer:was": {
+"id": "54e632fdb92054",
+"s": 23.8
+},
+"ge:stadium_schwer:wie": {
+"id": "dec920e806942c",
+"s": 32.0
+},
+"ge:stadium_schwer:warum": {
+"id": "60b49d60f1b237",
+"s": 18.6
+},
+"ge:stadium_schwer:erkennen": {
+"id": "0dca5e982008b9",
+"s": 14.7
+},
+"ge:stadium_schwer:betreuung": {
+"id": "adf82fcc378fab",
+"s": 22.9
+},
+"ge:stadium_schwer:zahlen": {
+"id": "d30f6bb4422115",
+"s": 9.6
+},
+"ge:gruppe_vask:was": {
+"id": "a9f3111f84c6a7",
+"s": 30.6
+},
+"ge:gruppe_vask:wie": {
+"id": "40329bb8009254",
+"s": 36.1
+},
+"ge:gruppe_vask:warum": {
+"id": "0bf8a2ea3c986a",
+"s": 21.4
+},
+"ge:gruppe_vask:erkennen": {
+"id": "25952a374e79ee",
+"s": 16.2
+},
+"ge:gruppe_vask:betreuung": {
+"id": "d5f89321b0546b",
+"s": 27.3
+},
+"ge:gruppe_vask:zahlen": {
+"id": "c2ae1215b13a36",
+"s": 9.2
+},
+"ge:schlaganfall:was": {
+"id": "5dffff604afb29",
+"s": 21.3
+},
+"ge:schlaganfall:wie": {
+"id": "0e61a42c2e7059",
+"s": 19.5
+},
+"ge:schlaganfall:warum": {
+"id": "8379d075df9b98",
+"s": 21.9
+},
+"ge:schlaganfall:erkennen": {
+"id": "a4b9f66cf70cc7",
+"s": 15.9
+},
+"ge:schlaganfall:betreuung": {
+"id": "09f81693979273",
+"s": 23.6
+},
+"ge:schlaganfall:zahlen": {
+"id": "bae4b335639e57",
+"s": 9.9
+},
+"ge:multiinfarkt:was": {
+"id": "5243137bb1f782",
+"s": 18.9
+},
+"ge:multiinfarkt:wie": {
+"id": "0795cc883d6857",
+"s": 21.1
+},
+"ge:multiinfarkt:warum": {
+"id": "0a8d10f6788acd",
+"s": 16.2
+},
+"ge:multiinfarkt:erkennen": {
+"id": "b6cb74b479728e",
+"s": 18.7
+},
+"ge:multiinfarkt:betreuung": {
+"id": "59084b6ed34b70",
+"s": 20.3
+},
+"ge:multiinfarkt:zahlen": {
+"id": "bae4b335639e57",
+"s": 9.9
+},
+"ge:binswanger:was": {
+"id": "a7deac196ee28d",
+"s": 21.1
+},
+"ge:binswanger:wie": {
+"id": "0fb25dc762101b",
+"s": 22.9
+},
+"ge:binswanger:warum": {
+"id": "61ee218e8b0abd",
+"s": 22.4
+},
+"ge:binswanger:erkennen": {
+"id": "5d70e3ca44fcee",
+"s": 10.7
+},
+"ge:binswanger:betreuung": {
+"id": "fddfaf1a5b4bf6",
+"s": 20.2
+},
+"ge:binswanger:zahlen": {
+"id": "bae4b335639e57",
+"s": 9.9
+},
+"ge:gruppe_sek:was": {
+"id": "e5bb00e17fd5fb",
+"s": 33.0
+},
+"ge:gruppe_sek:wie": {
+"id": "3ff8fcab03af77",
+"s": 21.6
+},
+"ge:gruppe_sek:warum": {
+"id": "6158a9553746c2",
+"s": 20.4
+},
+"ge:gruppe_sek:erkennen": {
+"id": "11ac0256b6d64a",
+"s": 19.8
+},
+"ge:gruppe_sek:betreuung": {
+"id": "65ff52d221a61e",
+"s": 17.9
+},
+"ge:gruppe_sek:zahlen": {
+"id": "b2694c895d4ede",
+"s": 10.3
+},
+"ge:korsakow:was": {
+"id": "cc2ad68297ed2d",
+"s": 24.8
+},
+"ge:korsakow:wie": {
+"id": "eee1da06bdf3e6",
+"s": 33.1
+},
+"ge:korsakow:warum": {
+"id": "f292050649339b",
+"s": 33.4
+},
+"ge:korsakow:erkennen": {
+"id": "efd41061e6342e",
+"s": 15.7
+},
+"ge:korsakow:betreuung": {
+"id": "9639451e7fe558",
+"s": 22.0
+},
+"ge:korsakow:zahlen": {
+"id": "45d10cdb124a11",
+"s": 13.3
+},
+"ge:forschung:was": {
+"id": "7589c26656d7ca",
+"s": 41.5
+},
+"ge:forschung:wie": {
+"id": "37cb7f52b812e4",
+"s": 36.0
+},
+"ge:forschung:warum": {
+"id": "137688c6a51264",
+"s": 59.0
+},
+"ge:forschung:erkennen": {
+"id": "565f9e1351c42d",
+"s": 55.6
+},
+"ge:forschung:betreuung": {
+"id": "b9a3ee75d5fd1b",
+"s": 29.2
+}
+}
+}

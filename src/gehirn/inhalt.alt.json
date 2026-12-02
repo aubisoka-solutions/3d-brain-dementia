@@ -1,0 +1,1340 @@
+{
+ "regionen": [
+  {
+   "id": "stirnlappen",
+   "name": "Stirnlappen",
+   "kurz": "Denken, Planen, Persönlichkeit",
+   "bild": "hirn_stirnlappen",
+   "farbe": "#4f8bff",
+   "text": {
+    "was": "Der Stirnlappen (Frontallappen) liegt hinter der Stirn, vor der Zentralfurche. Hier sitzt das, was wir „Vernunft“ nennen: planen, abwägen, Impulse bremsen, Entscheidungen treffen, sich in andere hineinversetzen.",
+    "wie": "Ganz hinten im Stirnlappen liegt die Bewegungsrinde: Sie steuert alle Bewegungen der jeweils anderen Körperseite (MSD Manual). Links im hinteren, unteren Stirnlappen sitzt das Broca-Areal, das Zentrum für das Sprechen; fällt es aus, wird die Sprache mühsam und abgehackt (MSD Manual).",
+    "warum": "Fällt der Stirnlappen aus, verändert sich der Mensch, nicht sein Gedächtnis: Enthemmung, Gleichgültigkeit, Taktlosigkeit, fehlende Einsicht. Das ist der Kern der Frontotemporalen Demenz und wird von Angehörigen oft als „Charakterfehler“ missverstanden.",
+    "erkennen": [
+     "Entscheidungen fallen schwer, Aufgaben werden nicht mehr zu Ende gebracht",
+     "Enthemmtes oder distanzloses Verhalten, das früher nicht da war",
+     "Wenig Antrieb, wenig Mitgefühl"
+    ],
+    "betreuung": [
+     "Struktur von außen geben: feste Abläufe, eine Sache nach der anderen",
+     "Verhalten als Symptom sehen, nicht als Absicht; Angehörige entlasten",
+     "Keine Diskussionen über Einsicht führen, die Person kann sie nicht liefern"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: The Cortex",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    }
+   ]
+  },
+  {
+   "id": "scheitellappen",
+   "name": "Scheitellappen",
+   "kurz": "Fühlen, Raum, Rechnen",
+   "bild": "hirn_scheitellappen",
+   "farbe": "#3fcf8e",
+   "text": {
+    "was": "Der Scheitellappen (Parietallappen) liegt oben hinter dem Stirnlappen. Hier kommen die Meldungen der Haut an: Berührung, Druck, Wärme, Schmerz, Lage der Glieder. Und hier entsteht der Raumsinn: wo ist links, wo ist oben, wie weit ist die Tasse entfernt.",
+    "wie": "Die Fühlrinde ganz vorn im Scheitellappen nimmt die Meldungen des Körpers an und erkennt daran Form, Oberfläche und Gewicht eines Gegenstands (MSD Manual). Weiter hinten verrechnet der Lappen Sehen, Fühlen und Bewegung zu einem Bild des Raums; auch Rechnen, Schreiben und Lesen und die Unterscheidung von rechts und links brauchen ihn (MSD Manual, Alzheimer Forschung Initiative).",
+    "warum": "Bei der Alzheimer-Krankheit erreichen die Ablagerungen den Scheitellappen früh nach dem Schläfenlappen. Folge: Orientierung geht verloren, Wege werden nicht mehr gefunden, das Ankleiden gerät durcheinander, Rechnen und Geldgeschäfte fallen schwer (DAlzG).",
+    "erkennen": [
+     "Verlaufen in bekannter Umgebung, Schwierigkeiten mit Treppen und Abständen",
+     "Kleidung falsch herum, Besteck wird nicht mehr richtig benutzt",
+     "Zahlen, Uhr und Geld machen Mühe"
+    ],
+    "betreuung": [
+     "Wege markieren, Türen beschriften, Stolperfallen weg",
+     "Kleidung in Reihenfolge hinlegen, Handgriffe vormachen statt erklären",
+     "Zahlen abnehmen: Geld, Uhr, Dosierungen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: The Cortex",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    }
+   ]
+  },
+  {
+   "id": "schlaefenlappen",
+   "name": "Schläfenlappen",
+   "kurz": "Hören, Sprache verstehen, Gedächtnis",
+   "bild": "hirn_schlaefenlappen",
+   "farbe": "#ffd166",
+   "text": {
+    "was": "Der Schläfenlappen (Temporallappen) liegt seitlich, hinter den Schläfen, etwa auf Höhe der Ohren. Er verarbeitet Gehörtes, versteht Sprache (meist links) und erkennt Geräusche und Bilder. Sein mittlerer, innen liegender Teil ist der Gedächtnisbereich; dort liegt der Hippocampus (DAlzG, Alzheimer Forschung Initiative).",
+    "wie": "Der Schläfenlappen ist für Hören, Sprachverständnis und Gedächtnis zuständig (MSD Manual). Links liegt das Wernicke-Areal für das Sprachverstehen; ist es geschädigt, wird Gesagtes nicht mehr verstanden (MSD Manual). Der Hippocampus im mittleren Schläfenlappen ist an der Speicherung von Erinnerungen und ihrem Abruf beteiligt (MSD Manual).",
+    "warum": "Hier beginnt die Alzheimer-Krankheit: Tau-Klumpen entstehen zuerst im mittleren Schläfenlappen, dem Gedächtnisbereich. Deshalb ist das Neue-Merken das erste, was verloren geht, lange bevor alte Erinnerungen verblassen.",
+    "erkennen": [
+     "Dieselbe Frage mehrmals in einer Stunde, Termine und Gespräche sind weg",
+     "Wörter fehlen, Gesagtes wird nicht mehr richtig verstanden",
+     "Bekannte Gesichter werden nicht mehr zugeordnet"
+    ],
+    "betreuung": [
+     "Nicht abfragen („Weißt du noch?“), sondern erzählen und anknüpfen",
+     "Kurze Sätze, ein Gedanke pro Satz, Blickkontakt, Geduld beim Antworten",
+     "Alte Erinnerungen tragen lange: Fotos, Musik, Gerüche von früher"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Earliest Stages",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    }
+   ]
+  },
+  {
+   "id": "hinterhauptslappen",
+   "name": "Hinterhauptslappen",
+   "kurz": "Sehen",
+   "bild": "hirn_hinterhauptslappen",
+   "farbe": "#b07cff",
+   "text": {
+    "was": "Der Hinterhauptslappen (Okzipitallappen) liegt ganz hinten. Er ist die Sehrinde: alles, was die Augen aufnehmen, wird erst hier zu einem Bild. Die Augen sehen nicht, das Gehirn sieht.",
+    "wie": "Der Hinterhauptslappen verarbeitet und deutet, was die Augen liefern, und speichert Seh-Erinnerungen (MSD Manual). Was etwas ist und wo es ist, erkennen benachbarte Bereiche in Scheitel- und Schläfenlappen.",
+    "warum": "Bei der Lewy-Körperchen-Demenz ist die Sehverarbeitung früh gestört: Betroffene sehen Menschen oder Tiere, die nicht da sind, oft sehr lebendig und detailliert. Sind beide Seiten geschädigt, ist der Mensch blind, obwohl die Augen gesund sind (MSD Manual). Wird eine Seite des Raums übersehen (Neglect), liegt der Schaden meist im Scheitellappen (MSD Manual).",
+    "erkennen": [
+     "Sieht Personen oder Tiere im Zimmer, die nicht da sind (typisch Lewy)",
+     "Übersieht Dinge auf einer Seite, lässt die halbe Mahlzeit stehen (Neglect, meist Scheitellappen)",
+     "Erkennt Gegenstände nicht mehr, obwohl die Augen gesund sind"
+    ],
+    "betreuung": [
+     "Halluzinationen nicht ausreden, nicht bestätigen; ruhig und einfühlsam bleiben, irritierende Gegenstände entfernen (DAlzG)",
+     "Bei Neglect: Wichtiges auf die beachtete Seite stellen, Teller drehen",
+     "Augenarzt und Neurologe unterscheiden lassen: Auge oder Gehirn"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: The Cortex",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 14: Lewy-Körperchen-Demenz",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14_lewy-koerperchen-demenz_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "hippocampus",
+   "name": "Hippocampus",
+   "kurz": "Neues merken",
+   "bild": "hirn_hippocampus",
+   "farbe": "#ff7a3c",
+   "text": {
+    "was": "Der Hippocampus („Seepferdchen“) liegt tief innen im Schläfenlappen, einer je Seite. Er gehört zum limbischen System und ist an der Speicherung von Erinnerungen und ihrem Abruf beteiligt (MSD Manual); für die Bildung des Langzeitgedächtnisses spielt er eine wichtige Rolle (Alzheimer Forschung Initiative).",
+    "wie": "Das limbische System, zu dem der Hippocampus gehört, verbindet Gedächtnis, Lernen und Gefühl (Alzheimer Forschung Initiative, MSD Manual). Deshalb bleibt oft die Stimmung eines Erlebnisses erhalten, wenn sein Inhalt schon weg ist. Alte Erinnerungen bleiben lange erhalten, während Neues nicht mehr gespeichert wird (DAlzG).",
+    "warum": "Bei der Alzheimer-Krankheit ist als Erstes der mittlere Schläfenlappen betroffen (DAlzG), und der Hippocampus gehört zu den ersten Bereichen, die die Krankheit befällt (Alzheimer Forschung Initiative): Neues bleibt nicht mehr hängen, Altes bleibt lange erhalten. Beim Korsakow-Syndrom (Vitamin-B1-Mangel) sterben Zellen in den Gedächtnisstrukturen des Zwischenhirns, Mammillarkörper und Thalamus (MSD Manual), mit derselben Folge.",
+    "erkennen": [
+     "Das Frühstück ist vergessen, die Kindheit ist da",
+     "Lücken werden mit erfundenen Geschichten gefüllt (Konfabulieren, typisch Korsakow)",
+     "Wiederholte Fragen, verlegte Dinge, Beschuldigungen („gestohlen“)"
+    ],
+    "betreuung": [
+     "Erinnerungshilfen außen: Tafel, Kalender, Fotos mit Namen, feste Plätze",
+     "Auf der Gefühlsebene bleibt vieles: Stimmung wird erinnert, wenn der Inhalt weg ist",
+     "Keine Vorwürfe bei Beschuldigungen; suchen helfen, Thema wechseln"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Memory",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    },
+    {
+     "t": "Gehirn (Biologie des Nervensystems), Stand April 2025",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/biologie-des-nervensystems/gehirn",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "kleinhirn",
+   "name": "Kleinhirn",
+   "kurz": "Gleichgewicht, Feinabstimmung",
+   "bild": "hirn_kleinhirn",
+   "farbe": "#2fd4d4",
+   "text": {
+    "was": "Das Kleinhirn (Cerebellum) sitzt hinten unten unter dem Großhirn. Es koordiniert die Bewegungen des Körpers, arbeitet mit den Gleichgewichtsorganen zusammen und speichert die Erinnerung an eingeübte Bewegungen (MSD Manual): gehen, greifen, Fahrrad fahren laufen „von selbst“.",
+    "wie": "Das Großhirn gibt den Befehl, das Kleinhirn stimmt ihn ab und hält das Gleichgewicht (alz.org, MSD Manual). Fällt es aus, werden Bewegungen ungeschickt und der Gang unsicher.",
+    "warum": "Beim Vitamin-B1-Mangel (Wernicke-Korsakow) gehören die Mittellinienstrukturen des Kleinhirns zu den geschädigten Bereichen: Der Gang wird breitbeinig, langsam und kleinschrittig (MSD Manual).",
+    "erkennen": [
+     "Breitbeiniger, langsamer Gang mit kurzen Schritten, Stolpern (MSD Manual)",
+     "Bewegungen wirken ungeschickt, nicht mehr fein abgestimmt",
+     "Gleichgewichtsstörungen, Stürze"
+    ],
+    "betreuung": [
+     "Sturzgefahr ernst nehmen: Gehhilfe, Haltegriffe, rutschfeste Schuhe",
+     "Beim Trinken und Essen Zeit lassen, Becher mit Griff",
+     "Plötzliche neue Gangunsicherheit oder Verwirrtheit ärztlich abklären, im Zweifel Notruf"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Three Parts",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Gehirn (Biologie des Nervensystems), Stand April 2025",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/biologie-des-nervensystems/gehirn",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "hirnstamm",
+   "name": "Hirnstamm",
+   "kurz": "Atmen, Herzschlag, Wachheit",
+   "bild": "hirn_hirnstamm",
+   "farbe": "#ff5c7a",
+   "text": {
+    "was": "Der Hirnstamm verbindet das Gehirn mit dem Rückenmark. Er steuert, was ohne Nachdenken laufen muss: Atmung, Herzschlag, Blutdruck, Schlucken, Wachheit und Schlaf.",
+    "wie": "Alle Nervenbahnen zwischen Körper und Gehirn laufen hier durch. Der Hirnstamm regelt Atmung, Blutdruck und Herzschlag, dazu Schlucken und Wachheit (MSD Manual). Darüber liegen Nervenzellverbände unterhalb der Großhirnrinde, die Bewegungsabläufe steuern (DAlzG).",
+    "warum": "Bei der Lewy-Körperchen-Demenz und bei Parkinson gehen dort Nervenzellen zugrunde, die Bewegungsabläufe steuern (DAlzG): Steifheit, kleine Schritte, Zittern. Dazu kommen schwankende Wachheit und lebhafte Träume mit Bewegung im Schlaf (DAlzG).",
+    "erkennen": [
+     "Tagsüber plötzlich weggetreten, dann wieder klar (Schwankungen über Stunden)",
+     "Im Schlaf sprechen, schlagen, treten (Traumschlaf-Verhaltensstörung)",
+     "Schluckstörungen, Ohnmachten beim Aufstehen (Blutdruck)"
+    ],
+    "betreuung": [
+     "Schwankungen dokumentieren: wann klar, wann nicht; dem Arzt zeigen",
+     "Beim Schlucken aufrecht sitzen, Konsistenz anpassen, nicht drängen",
+     "Langsam aufstehen lassen, Sturzgefahr durch Blutdruckabfall"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Three Parts",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 14: Lewy-Körperchen-Demenz",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14_lewy-koerperchen-demenz_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Gehirn (Biologie des Nervensystems), Stand April 2025",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/biologie-des-nervensystems/gehirn",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    }
+   ]
+  }
+ ],
+ "formen": [
+  {
+   "id": "vergleich_formen",
+   "name": "Unterschiede auf einen Blick",
+   "kurz": "woran man die Formen trennt, und warum das später schwerer wird",
+   "gruppe": "Die Formen im Überblick",
+   "anim": "",
+   "istGruppe": true,
+   "unter": "alle Formen nebeneinander",
+   "zahlen": "In Deutschland lebten Ende 2023 rund 1,8 Millionen Menschen mit Demenz; 2023 sind etwa 445.000 Menschen ab 65 neu erkrankt (DAlzG, Infoblatt 1). Die Anteile unten sind KLINISCHE Schätzungen. Zählt man Gehirne nach dem Tod, sieht es anders aus: Dort überwiegen die Mischformen (siehe den Eintrag darunter).",
+   "regionen": [
+    "hippocampus",
+    "stirnlappen",
+    "infarktHerde"
+   ],
+   "mit": [
+    "marklager",
+    "rindeGesamt"
+   ],
+   "vergleichBreit": true,
+   "vergleich": [
+    [
+     "",
+     "Alzheimer",
+     "Vaskulär",
+     "Lewy-Körperchen",
+     "Frontotemporal",
+     "Korsakow"
+    ],
+    [
+     "Was zuerst auffällt",
+     "Neues merken",
+     "plötzlicher Ausfall, Verlangsamung",
+     "Schwankungen, Trugbilder",
+     "Verhalten oder Sprache",
+     "Neues merken, erfundene Lücken"
+    ],
+    [
+     "Beginn",
+     "schleichend",
+     "plötzlich oder in Stufen",
+     "schleichend",
+     "schleichend",
+     "nach einer akuten Phase"
+    ],
+    [
+     "Verlauf",
+     "stetig bergab",
+     "treppenförmig, schwankt auch am Tag",
+     "schwankt über Stunden und Tage",
+     "stetig",
+     "bleibt meist bestehen"
+    ],
+    [
+     "Typisches Alter",
+     "ab 65, steigt stark mit dem Alter",
+     "ab 65",
+     "meist nach 65",
+     "50 bis 60",
+     "Kursquellen nennen kein Alter"
+    ],
+    [
+     "Häufigkeit",
+     "60 bis 65 von 100",
+     "20 bis 30 von 100",
+     "rund 5 von 100",
+     "3 bis 9 von 100",
+     "Teil der rund 10 sekundären"
+    ],
+    [
+     "Was lange bleibt",
+     "Altgedächtnis, Musik, Gefühl",
+     "Gedächtnis besser als bei Alzheimer",
+     "Gedächtnis anfangs nicht im Vordergrund",
+     "Gedächtnis und Orientierung",
+     "Altgedächtnis, Gesprächsfähigkeit"
+    ],
+    [
+     "Körperliche Zeichen",
+     "erst spät",
+     "Lähmung, Gangstörung, Sprachstörung",
+     "Steifheit, kleine Schritte, Stürze",
+     "erst spät, dann Gang und Schlucken",
+     "Gangunsicherheit, Augenbewegungen"
+    ]
+   ],
+   "text": {
+    "was": "Demenz ist ein Oberbegriff, kein einzelnes Krankheitsbild. Die Formen unterscheiden sich am Anfang deutlich: daran, WELCHE Fähigkeit zuerst nachlässt, WIE der Verlauf aussieht, und in WELCHEM Alter es beginnt. Am Anfang ist die Unterscheidung am leichtesten, und genau dann ist sie auch am wichtigsten.",
+    "wie": "Der Grund für die Unterschiede steht im Modell: Jede Form fängt an einer anderen Stelle an. Alzheimer im mittleren Schläfenlappen mit dem Hippocampus, die Frontotemporale Demenz im Stirnhirn, die vaskulären Formen dort, wo ein Gefäß zumacht, das Korsakow-Syndrom im Zwischenhirn (Mammillarkörper, Thalamus). Solange nur diese eine Stelle betroffen ist, sieht man den Unterschied im Verhalten. Die drei Startpunkte leuchten hier gleichzeitig.",
+    "warum": "Je weiter die Krankheit fortschreitet, desto ähnlicher werden sich die Formen. Der Grund ist einfach: Am Ende ist nicht mehr nur die Startregion betroffen, sondern fast die ganze Hirnrinde, und dann fällt bei allen dasselbe aus. Die Deutsche Alzheimer Gesellschaft schreibt zur Frontotemporalen Demenz ausdrücklich: „Im späteren Stadium ist eine Abgrenzung zur Alzheimer-Krankheit häufig nicht mehr möglich.“ Im schweren Stadium sind Menschen mit Alzheimer-, Lewy-Körperchen- oder Frontotemporaler Demenz vollständig pflegebedürftig, sprechen nicht mehr und haben Schluckstörungen. Für die Betreuung heißt das: Die Diagnose hilft vor allem früh; spät zählt der einzelne Mensch, nicht das Etikett.",
+    "erkennen": [
+     "Am Anfang trennen: Was ließ ZUERST nach, und kam es plötzlich oder schleichend?",
+     "In der Mitte trennen: Schwankt es über den Tag (vaskulär, Lewy) oder geht es gleichmäßig bergab (Alzheimer, frontotemporal)?",
+     "Spät nicht mehr trennen wollen: Die Bilder gleichen sich an, und die Frage nützt niemandem mehr"
+    ],
+    "betreuung": [
+     "Früh auf die Unterschiede achten: Sie entscheiden über Medikamente, Risikobehandlung und Beratung",
+     "Nie vom Etikett auf den Menschen schließen; zwei Menschen mit derselben Diagnose brauchen Verschiedenes",
+     "Wenn das Bild nicht zu einer Form passt, ist das kein Denkfehler, sondern oft eine Mischform"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2 Formen und Häufigkeit",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Demenz – das Wichtigste, Kap. 1 und 2",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, 11. Auflage 2024 (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024"
+    },
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Infoblatt 1: Die Häufigkeit von Demenzerkrankungen",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt1_haeufigkeit_demenzerkrankungen_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Wernicke-Korsakoff-Syndrom",
+     "u": "https://www.msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/wernicke-korsakoff-syndrom",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "mischform",
+   "name": "Mischformen",
+   "kurz": "mehrere Ursachen gleichzeitig, vor allem Alzheimer und Gefäße",
+   "gruppe": "Die Formen im Überblick",
+   "anim": "",
+   "bilder": "mischform",
+   "gefaesse": true,
+   "unter": "Alzheimer und Gefäßschäden im selben Gehirn",
+   "zahlen": "Nach klinischer Schätzung bei etwa 15 von 100 (BMG). Zählt man aber Gehirne nach dem Tod, sind Mischformen die HÄUFIGSTE Gruppe überhaupt: 34 von 100 Alzheimer plus Gefäßkrankheit, 10 von 100 Alzheimer plus Lewy-Körperchen, zusammen 44 von 100 — gegenüber nur 30 von 100 mit reinen Alzheimer-Veränderungen (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft).",
+   "regionen": [
+    "hippocampus",
+    "schlaefenlappen",
+    "infarktHerde"
+   ],
+   "mit": [
+    "marklager",
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "Eine Mischform heißt: Im selben Gehirn liegen zwei Ursachen nebeneinander. Am häufigsten ist die Kombination aus Alzheimer-Krankheit und Gefäßschäden. Auch Alzheimer zusammen mit Lewy-Körperchen kommt vor. Im Modell sieht man beides gleichzeitig: die Eiweißablagerungen um Hippocampus und Schläfenlappen UND die abgestorbenen Herde der verschlossenen Gefäße.",
+    "wie": "Beide Prozesse verstärken sich. Die Deutsche Alzheimer Gesellschaft beschreibt das so: Gefäßerkrankungen kommen oft zusammen mit der Alzheimer-Krankheit vor, besonders bei Menschen, die in höherem Alter erkranken. Sind sie zusätzlich vorhanden, treten die Alzheimer-Symptome FRÜHER auf und sind STÄRKER ausgeprägt. Zwei halbe Schäden ergeben also nicht eine halbe Demenz, sondern eine schwerere.",
+    "warum": "Die Mischform ist nicht der Sonderfall, sondern im Gehirn der Normalfall: Unter dem Mikroskop findet man bei 44 von 100 Verstorbenen mit Demenz zwei Ursachen nebeneinander, bei nur 30 von 100 reine Alzheimer-Veränderungen. Klinisch wird trotzdem meist EINE Diagnose vergeben. Für die Betreuung ist das die wichtigste Nachricht überhaupt: Der Gefäßanteil lässt sich über die Risikofaktoren beeinflussen; der Alzheimer-Anteil lässt sich nicht aufhalten, nur in seinen Symptomen behandeln. Blutdruck, Zucker, Blutfette, Vorhofflimmern, Rauchen und Bewegung wirken auf die eine Hälfte der Krankheit, auch wenn die andere bleibt. Deshalb lohnt sich die Gefäßbehandlung selbst dann, wenn die Diagnose Alzheimer lautet.",
+    "erkennen": [
+     "Das Bild passt in kein Lehrbuch: Gedächtnisstörung wie bei Alzheimer, dazu Verlangsamung oder Gangstörung",
+     "Schleichender Verlauf mit plötzlichen Verschlechterungen dazwischen",
+     "Gefäß-Risikofaktoren in der Vorgeschichte UND langsam beginnende Vergesslichkeit"
+    ],
+    "betreuung": [
+     "Gefäßbehandlung ernst nehmen, auch wenn Alzheimer diagnostiziert ist: Sie bremst den behandelbaren Teil",
+     "Jede plötzliche Verschlechterung abklären lassen: Sie kann zum Gefäßanteil gehören oder ein Delir sein",
+     "Nicht auf die eine richtige Diagnose warten: Betreut wird, was der Mensch heute braucht"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2 Formen und Häufigkeit",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Demenz – das Wichtigste, Kap. 1 und 2",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, 11. Auflage 2024 (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Infoblatt 3: Die Diagnose (Mischformen)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt3_diagnose.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    }
+   ]
+  },
+  {
+   "id": "gruppe_neuro",
+   "name": "Neurodegenerative Demenzen",
+   "kurz": "die Gruppe: Nervenzellen sterben durch Eiweißablagerungen",
+   "gruppe": "Neurodegenerativ",
+   "anim": "alzheimer",
+   "bilder": "gruppe_neuro",
+   "istGruppe": true,
+   "zahlen": "Rund 80 von 100 Demenzen gehen auf neurodegenerative Krankheiten zurück (DAlzG). Allein auf die Alzheimer-Krankheit entfallen etwa 60 bis 65 von 100 (BMG).",
+   "regionen": [
+    "rindeGesamt",
+    "hippocampus"
+   ],
+   "mit": [
+    "stirnlappen",
+    "hirnstamm"
+   ],
+   "text": {
+    "was": "Neurodegenerativ heißt: Nervenzellen gehen von innen heraus zugrunde, nicht durch eine Durchblutungsstörung. Ursache sind fehlgefaltete Eiweiße, die sich in und zwischen den Zellen ablagern: Amyloid und Tau bei Alzheimer, Tau oder TDP-43 bei der Frontotemporalen Demenz, alpha-Synuclein bei der Lewy-Körperchen-Demenz. Rund vier von fünf Demenzen gehören in diese Gruppe, die meisten davon sind Alzheimer.",
+    "wie": "Ein erwachsenes Gehirn hat rund 100 Milliarden Nervenzellen, verknüpft an mehr als 100 Billionen Stellen, ein „Nervenzellwald“; jede Erinnerung, jeder Gedanke ist ein Signal, das über diese Verbindungen läuft. Der Prozess beginnt Jahre bis Jahrzehnte vor den ersten Symptomen. Die Ablagerungen stören zuerst genau diese Verbindungen, dann sterben die Zellen und der betroffene Bereich schrumpft. Welche Form es ist, entscheidet sich daran, WO es beginnt: im mittleren Schläfenlappen mit dem Hippocampus (Alzheimer), vorn im Stirnlappen oder in den Sprachzentren (FTD), verstreut in Rinde und Hirnstamm (Lewy).",
+    "warum": "Der Beginn ist schleichend, der Verlauf stetig fortschreitend, ohne die Stufen der vaskulären Formen; Ausnahme ist die Lewy-Körperchen-Demenz, die stark über den Tag schwankt. Heilbar ist keine dieser Krankheiten. Seit April 2025 ist in der EU mit Lecanemab (Leqembi) ein erster Antikörper zugelassen, der bei leichter Alzheimer-Krankheit im Frühstadium den Abbau verlangsamen soll; er kommt nur für einen Teil der Betroffenen infrage und kann Hirnschwellungen und Blutungen auslösen (EMA). Nichtmedikamentöse Hilfen wirken in jedem Stadium.",
+    "erkennen": [
+     "Schleichend: die ersten Zeichen fallen oft erst im Rückblick auf",
+     "Stetig schlechter, ohne plötzliche Sprünge",
+     "Das Muster verrät die Form: Gedächtnis (Alzheimer), Verhalten oder Sprache (FTD), Schwankungen und Trugbilder (Lewy)"
+    ],
+    "betreuung": [
+     "Die Form kennen: sie bestimmt, was zuerst fehlt und was lange bleibt",
+     "Was bleibt, nutzen: Altgedächtnis, Musik, Gewohnheiten, Gefühle",
+     "Angehörige früh an Beratung und Entlastung heranführen, der Weg ist lang"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Brain Tour, Part 1: The Neuron Forest, Cell Signaling",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Leqembi (Lecanemab): EU-Zulassung vom 15.04.2025, Anwendungsgebiet und Risiken",
+     "u": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi",
+     "von": "Europäische Arzneimittel-Agentur (EMA)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "alzheimer",
+   "name": "Alzheimer-Krankheit",
+   "kurz": "häufigste Form, etwa zwei Drittel",
+   "gruppe": "Neurodegenerativ",
+   "anim": "alzheimer",
+   "zahlen": "Etwa 60 bis 65 von 100 Menschen mit Demenz (BMG), damit die häufigste Form. Die erbliche Form macht davon nur 1 von 100 aus (DAlzG). Wichtig: REINE Alzheimer-Veränderungen findet man nach dem Tod nur bei 30 von 100; bei weiteren 44 von 100 liegt Alzheimer zusammen mit Gefäß- oder Lewy-Schäden vor (Schneider et al. 2007).",
+   "regionen": [
+    "hippocampus",
+    "schlaefenlappen"
+   ],
+   "mit": [
+    "scheitellappen",
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "Die Alzheimer-Krankheit ist die häufigste Ursache einer Demenz. Zwei Eiweiße lagern sich ab: Amyloid als Plaques zwischen den Nervenzellen und Tau als Fadenknäuel in den Zellen. Die Verbindungen reißen, die Zellen sterben, das Gehirn schrumpft.",
+    "wie": "Es beginnt im mittleren Schläfenlappen, dem Gedächtnisbereich mit dem Hippocampus, oft zwanzig Jahre und mehr vor der Diagnose. Unter dem Mikroskop: Bruchstücke des Amyloid-Eiweißes sind chemisch „klebrig“ und ballen sich zwischen den Zellen zu Plaques; schon kleine Grüppchen davon blockieren die Signalübertragung an den Synapsen und rufen das Immunsystem, das mit Entzündung antwortet. In der Zelle hält das Tau-Eiweiß normalerweise die parallelen Transportstränge gerade; bei Alzheimer fällt es zu verdrillten Knäueln zusammen, die Stränge zerfallen, Nährstoffe kommen nicht mehr an, die Zelle stirbt. Von dort breitet sich der Schaden in Schläfen- und Scheitellappen aus (Sprache, Orientierung), zuletzt über die ganze Rinde.",
+    "warum": "Was zuerst stirbt, geht zuerst verloren: Neues merken. Dann Wörter, Wege, Zahlen, das Erkennen von Menschen. Am Ende sind Sprache, Gehen und Schlucken betroffen. Der Verlauf dauert im Schnitt etwa acht Jahre nach der Diagnose (DAlzG); Studien nennen mittlere Krankheitsdauern von gut drei bis knapp zwölf Jahren (DAlzG, Infoblatt 1).",
+    "erkennen": [
+     "Früh: Neues bleibt nicht hängen, dieselbe Frage mehrmals, Termine weg",
+     "Mittel: Wortfindung, Verlaufen, Ankleiden, Rechnen; Persönlichkeit kann sich verändern",
+     "Spät: kaum noch Sprache, Hilfe bei allem, Schluckstörungen"
+    ],
+    "betreuung": [
+     "Erinnern nicht abprüfen, sondern anknüpfen: Biografie, Musik, Fotos",
+     "Alltag vereinfachen, Reize dosieren, Abläufe gleich halten",
+     "Angehörige sind Mitbetroffene: Entlastung anbieten, Beratungsstellen nennen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Alzheimer-Demenz",
+     "u": "https://www.gesundheitsinformation.de/alzheimer-demenz.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "ftd_verhalten",
+   "name": "FTD, Verhaltensvariante",
+   "kurz": "Frontotemporal: Persönlichkeit und Verhalten zuerst",
+   "gruppe": "Neurodegenerativ",
+   "anim": "ftd",
+   "bilder": "ftd",
+   "vergleich": [
+    [
+     "",
+     "Verhaltensvariante",
+     "Sprachvarianten"
+    ],
+    [
+     "Was zuerst auffällt",
+     "Persönlichkeit, Taktlosigkeit, Antrieb",
+     "Wörter fehlen oder verlieren ihren Sinn"
+    ],
+    [
+     "Wo im Gehirn",
+     "Stirnhirn und vorderer Schläfenlappen",
+     "vorderer Schläfenlappen und Sprachzentren"
+    ],
+    [
+     "Gedächtnis",
+     "lange gut",
+     "lange gut"
+    ],
+    [
+     "Einsicht",
+     "meist fehlend",
+     "Kursquellen sagen dazu nichts"
+    ],
+    [
+     "Verwechslung mit",
+     "Depression, Burn-out, „schwieriger Charakter“",
+     "wird leicht übersehen oder als psychische Störung gedeutet"
+    ],
+    [
+     "Später im Verlauf",
+     "Sprache, dann Gedächtnis, Gang, Schlucken",
+     "zusätzlich Persönlichkeit und Verhalten"
+    ],
+    [
+     "Ganz spät",
+     "von der Alzheimer-Krankheit oft nicht mehr zu unterscheiden",
+     "von der Alzheimer-Krankheit oft nicht mehr zu unterscheiden"
+    ]
+   ],
+   "zahlen": "Alle drei Unterformen zusammen 3 bis 9 von 100 Menschen mit Demenz (DAlzG, Infoblatt 11). Bei Menschen UNTER 65 Jahren aber genauso häufig wie die Alzheimer-Krankheit. Männer und Frauen gleich oft. In 10 von 100 Fällen erblich.",
+   "regionen": [
+    "stirnlappen",
+    "schlaefenlappen"
+   ],
+   "mit": [
+    "sprachzentren"
+   ],
+   "text": {
+    "was": "Bei der Verhaltensvariante der Frontotemporalen Demenz gehen Nervenzellen im Stirnhirn und im vorderen Schläfenlappen zugrunde. Das durchschnittliche Erkrankungsalter liegt zwischen 50 und 60 Jahren, die Spanne reicht von 20 bis 85. Früher hieß das Krankheitsbild Pick-Krankheit; dieser Name wird heute nicht mehr verwendet. Anfangs wird sie leicht mit einer Depression, einem Burn-out oder einem „schwierigen Charakter“ verwechselt.",
+    "wie": "Drei verschiedene Eiweiße können sich in den Zellen zusammenballen: am häufigsten TDP-43 (50 bis 55 von 100 Fällen), dann Tau (40 bis 45), selten FUS (5 bis 10). Über die Symptome entscheidet aber nicht die Art der Klumpen, sondern WO in der Hirnrinde sie sitzen. Das Gedächtnis bleibt lange gut, dafür fallen die Bereiche aus, die Verhalten steuern. In etwa jedem zehnten Fall liegt eine erbliche Veränderung zugrunde.",
+    "warum": "Der Stirnlappen ist die Bremse: Fällt sie aus, wird der Mensch oberflächlich und sorglos, vernachlässigt Pflichten, zieht sich zurück oder wird taktlos und reizbar, isst maßlos (vor allem Süßes), entwickelt Rituale und verliert die Krankheitseinsicht: Die meisten halten sich selbst für gesund. Erst im Verlauf kommen Sprachstörungen dazu, später Gedächtnisstörungen, Inkontinenz, Gang- und Schluckstörungen. Die Krankheit dauert im Mittel acht Jahre, mit sehr raschen Verläufen von zwei und sehr langsamen von fünfzehn Jahren. Für Angehörige ist das oft schwerer zu tragen als Vergesslichkeit.",
+    "erkennen": [
+     "Verhalten kippt vor dem Gedächtnis: Distanzlosigkeit, Rücksichtslosigkeit, Apathie",
+     "Heißhunger vor allem auf Süßes, Rituale, ständig wiederholte Handlungen, vernachlässigte Körperpflege",
+     "Keine Krankheitseinsicht: Die Person hält sich für gesund",
+     "Im Beruf fallen Fehlleistungen auf, lange bevor jemand an Demenz denkt"
+    ],
+    "betreuung": [
+     "Verhalten als Krankheit einordnen, nicht persönlich nehmen, Angehörigen das erklären",
+     "Reize und Verlockungen aus dem Weg räumen (Süßes, Geld), klare Abläufe",
+     "Alzheimer-Medikamente wirken hier NICHT; behandelt werden nur die Verhaltensauffälligkeiten",
+     "Bei Rückzug Aktivität anbieten (Spaziergang, Musik, Kunst), bei Unruhe körperliche Bewegung",
+     "Frühe Beratung: die Erkrankten sind oft noch berufstätig, die Familien jung; es gibt eigene FTD-Angehörigengruppen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "ftd_sprache",
+   "name": "FTD, Sprachvarianten",
+   "kurz": "Frontotemporal: semantische Demenz, nicht-flüssige Aphasie",
+   "gruppe": "Neurodegenerativ",
+   "anim": "ftd",
+   "bilder": "ftd_sprache",
+   "vergleich": [
+    [
+     "",
+     "Verhaltensvariante",
+     "Sprachvarianten"
+    ],
+    [
+     "Was zuerst auffällt",
+     "Persönlichkeit, Taktlosigkeit, Antrieb",
+     "Wörter fehlen oder verlieren ihren Sinn"
+    ],
+    [
+     "Wo im Gehirn",
+     "Stirnhirn und vorderer Schläfenlappen",
+     "vorderer Schläfenlappen und Sprachzentren"
+    ],
+    [
+     "Gedächtnis",
+     "lange gut",
+     "lange gut"
+    ],
+    [
+     "Einsicht",
+     "meist fehlend",
+     "Kursquellen sagen dazu nichts"
+    ],
+    [
+     "Verwechslung mit",
+     "Depression, Burn-out, „schwieriger Charakter“",
+     "wird leicht übersehen oder als psychische Störung gedeutet"
+    ],
+    [
+     "Später im Verlauf",
+     "Sprache, dann Gedächtnis, Gang, Schlucken",
+     "zusätzlich Persönlichkeit und Verhalten"
+    ],
+    [
+     "Ganz spät",
+     "von der Alzheimer-Krankheit oft nicht mehr zu unterscheiden",
+     "von der Alzheimer-Krankheit oft nicht mehr zu unterscheiden"
+    ]
+   ],
+   "zahlen": "Teil derselben 3 bis 9 von 100 wie die Verhaltensvariante (DAlzG, Infoblatt 11). Wie sich die drei Unterformen untereinander aufteilen, geben die Kursquellen nicht an.",
+   "regionen": [
+    "sprachzentren",
+    "schlaefenlappen"
+   ],
+   "mit": [
+    "stirnlappen"
+   ],
+   "text": {
+    "was": "Zwei von drei Unterformen der frontotemporalen Erkrankung treffen zuerst die Sprache, nicht das Verhalten: die semantische Demenz und die progrediente nicht-flüssige Aphasie. Der Zelluntergang sitzt im vorderen Schläfenlappen und in den Sprachzentren. Gedächtnis, Denkvermögen, Orientierung und Alltag bleiben lange erhalten.",
+    "wie": "Nicht-flüssige Aphasie: Wörter finden gelingt kaum noch, das Sprechen ist mühsam, mit Fehlern in Grammatik und Aussprache; Gedächtnis, Denken und Orientierung bleiben lange erhalten. Semantische Demenz: Der Mensch spricht flüssig und grammatisch richtig, aber der Wortschatz schrumpft und die Bedeutung der Wörter geht verloren, später auch das Erkennen vertrauter Gesichter.",
+    "warum": "Weil Gedächtnis und Verhalten anfangs unauffällig sind, wird die Krankheit leicht übersehen oder als psychische Störung gedeutet. Im Verlauf kommen bei den meisten auch Veränderungen der Persönlichkeit und des Verhaltens wie bei der Verhaltensvariante dazu. Im späteren Stadium ist eine Abgrenzung zur Alzheimer-Krankheit häufig nicht mehr möglich.",
+    "erkennen": [
+     "Sprechen stockt, ist anstrengend, grammatisch falsch (nicht-flüssige Aphasie)",
+     "Flüssig, aber „Was ist eine Gabel?“: Wörter verlieren ihre Bedeutung (semantische Demenz)",
+     "Gedächtnis für Ereignisse und Orientierung sind lange gut"
+    ],
+    "betreuung": [
+     "Zeit lassen, nicht vorsagen; Ja-Nein-Fragen und Zeigen anbieten",
+     "Bilder, Gesten, Gegenstände als Brücke",
+     "Das gute Gedächtnis nutzen: Abläufe und Vertrautes tragen den Alltag"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz (sprachbetonte Varianten)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "lewy",
+   "name": "Lewy-Körperchen-Demenz",
+   "kurz": "Schwankungen, Trugbilder, Parkinson-Zeichen",
+   "gruppe": "Neurodegenerativ",
+   "anim": "lewy",
+   "zahlen": "Rund 5 von 100 Menschen mit Demenz (DAlzG, Infoblatt 14). Die Schätzungen schwanken stark: in Kliniken bis zu 15 von 100, in der Allgemeinbevölkerung unter 10. Männer sind wahrscheinlich häufiger betroffen als bei Alzheimer.",
+   "regionen": [
+    "rindeGesamt",
+    "hirnstamm"
+   ],
+   "mit": [
+    "sehrinde",
+    "schwarzeSubstanz"
+   ],
+   "text": {
+    "was": "Bei der Lewy-Körperchen-Demenz lagern sich Eiweißklumpen (alpha-Synuclein, die „Lewy-Körperchen“) in Nervenzellen der Großhirnrinde und des Hirnstamms ab. Sie betrifft etwa 5 von 100 Demenzkranken und ist eng mit der Parkinson-Krankheit verwandt.",
+    "wie": "Dieselben Körperchen, die bei Parkinson die Bewegungszellen im Hirnstamm treffen, sitzen hier zusätzlich in der Rinde. Darum zeigen sich Demenz und Parkinson-Zeichen (Steifheit, kleine Schritte, Zittern) nebeneinander, die Sehverarbeitung ist früh gestört, die Wachheit schwankt.",
+    "warum": "Drei Kennzeichen: Die geistige Leistung und die Wachheit schwanken über Stunden oder Tage. Sehr lebhafte, detailreiche Trugbilder (Menschen, Tiere). Parkinson-Zeichen. Dazu oft Verhalten im Traumschlaf und Stürze. Gefährlich: Manche Beruhigungsmittel (klassische Neuroleptika) werden schlecht vertragen.",
+    "erkennen": [
+     "Ein Tag klar, der nächste verwirrt; Aussetzer über Minuten",
+     "Sieht Personen oder Tiere, die nicht da sind; nicht immer bedrohlich, aber meist verunsichernd",
+     "Steifer Gang, kleine Schritte, Stürze, Schlagen und Sprechen im Schlaf"
+    ],
+    "betreuung": [
+     "Schwankungen und Trugbilder aufschreiben, dem Arzt berichten; keine Neuroleptika ohne Fachwissen",
+     "Bei Trugbildern ruhig bleiben, nicht widersprechen, Licht und Übersicht schaffen",
+     "Sturzvorsorge, Zeit beim Gehen und Essen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 14: Lewy-Körperchen-Demenz",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14_lewy-koerperchen-demenz_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Infoblatt 14a: Lewy-Körperchen im Alltag",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14a_lewy_alltag.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "stadium_leicht",
+   "name": "Leichte Demenz",
+   "kurz": "Stadium 1: Gedächtnis, gelegentliche Hilfe",
+   "gruppe": "Verlauf: die drei Stadien",
+   "anim": "alzheimer",
+   "bilder": "stadium_leicht",
+   "stadium": 1,
+   "zahlen": "Leichtes und mittleres Stadium dauern zusammen meist 2 bis 10 Jahre (alz.org, Brain Tour Teil 2).",
+   "regionen": [
+    "hippocampus"
+   ],
+   "mit": [
+    "schlaefenlappen"
+   ],
+   "text": {
+    "was": "Die Schwelle zur Demenz ist überschritten, sobald der Alltag Einschränkungen zeigt. Im leichten Stadium stehen Gedächtnisstörungen im Vordergrund: Neues wird nicht behalten, Wörter fehlen, Auffassung, Planen und Problemlösen fallen schwerer, die zeitliche und räumliche Orientierung wird unsicher.",
+    "wie": "Im Gehirn ist bisher vor allem der mittlere Schläfenlappen mit dem Hippocampus betroffen, der Bereich für Lernen und Gedächtnis; von außen sieht das Gehirn fast normal aus. Die Veränderungen im Gewebe haben oft schon 20 Jahre vorher begonnen. Das leichte und das mittlere Stadium dauern zusammen meist 2 bis 10 Jahre. Gewohnte Tätigkeiten gelingen noch, mit gelegentlicher Hilfe. Anspruchsvolles wie Haushalt organisieren, Bankkonto führen oder Reisen braucht Unterstützung; der Beruf ist meist nicht mehr möglich.",
+    "warum": "Die Betroffenen nehmen ihr Nachlassen wahr, wenn auch nicht in vollem Umfang. Häufige Reaktionen: Wut, Angst, Scham, Niedergeschlagenheit, Rückzug, weniger Aktivität. Geschäfts- und Testierfähigkeit sind in der Regel noch erhalten. Die Fahrtauglichkeit kann erhalten sein, muss aber überprüft werden (DAlzG, BMG). Jetzt ist die Zeit, Vorsorge und Wünsche zu regeln.",
+    "erkennen": [
+     "Dieselbe Frage mehrfach, Termine und Gespräche sind weg, Merkzettel überall",
+     "Wortfindung stockt, einfachere Wörter und kürzere Sätze",
+     "Rückzug von Hobbys und Kontakten, gedrückte Stimmung"
+    ],
+    "betreuung": [
+     "Selbständigkeit stützen: Kalender, Zettel, Türschilder, feste Abläufe",
+     "Gefühle ernst nehmen; nicht abfragen, nicht korrigieren",
+     "Jetzt Vorsorgevollmacht, Patientenverfügung und Wünsche klären, solange die Person es selbst kann"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Stadien der Demenz (Broschüre)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    }
+   ]
+  },
+  {
+   "id": "stadium_mittel",
+   "name": "Mittelschwere Demenz",
+   "kurz": "Stadium 2: Hilfe bei einfachen Verrichtungen",
+   "gruppe": "Verlauf: die drei Stadien",
+   "anim": "alzheimer",
+   "bilder": "stadium_mittel",
+   "stadium": 2,
+   "zahlen": "Leichtes und mittleres Stadium dauern zusammen meist 2 bis 10 Jahre (alz.org, Brain Tour Teil 2).",
+   "regionen": [
+    "hippocampus",
+    "schlaefenlappen",
+    "scheitellappen"
+   ],
+   "mit": [
+    "stirnlappen",
+    "sprachzentren"
+   ],
+   "text": {
+    "was": "Die Störungen sind so ausgeprägt, dass auch einfache Verrichtungen Hilfe brauchen: Körperpflege, Anziehen, Toilette, Essen und Trinken. Das Altgedächtnis verblasst, nahe Verwandte werden nicht mehr sicher benannt, Zeit- und Ortsgefühl gehen verloren, die Sprache wird undeutlich und inhaltsarm. Eine selbständige Lebensführung ist nicht mehr möglich.",
+    "wie": "Der Abbau hat Schläfen- und Scheitellappen erfasst: die Rindenbereiche für Sprache, Sprachverständnis und Raumgefühl (alz.org). Das Gehirn schrumpft sichtbar. Dazu kommen ausgeprägte Verhaltensänderungen: Antriebslosigkeit, Unruhe, Reizbarkeit, manchmal Aggressivität, seltener Wahn oder Halluzinationen. Auch Inkontinenz und Krampfanfälle können auftreten.",
+    "warum": "Bestimmte Fähigkeiten bleiben erstaunlich lange: Lieder, Musik, Gedichte, Gewohntes mit den Händen, das Gespür für Stimmung und Ton. Ein einfühlsamer Umgang, Erinnerungs- und Musiktherapie und Bewegung mildern die Symptome und verbessern das Wohlbefinden.",
+    "erkennen": [
+     "Kleidung falsch herum, Besteck wird nicht mehr richtig benutzt",
+     "Verläuft sich in bekannter Umgebung, kennt Tageszeit und Datum nicht",
+     "Unruhe, Weglaufen, Reizbarkeit, Tag-Nacht-Umkehr"
+    ],
+    "betreuung": [
+     "Handgriffe vormachen und mitgehen statt erklären, eine Sache nach der anderen",
+     "Über Gefühl und Musik erreichen, was über Worte nicht mehr geht",
+     "Weglaufschutz, Stolperfallen, Inkontinenzversorgung: den Alltag sicher machen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Stadien der Demenz (Broschüre)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    }
+   ]
+  },
+  {
+   "id": "stadium_schwer",
+   "name": "Schwere Demenz",
+   "kurz": "Stadium 3: vollständig pflegebedürftig",
+   "gruppe": "Verlauf: die drei Stadien",
+   "anim": "alzheimer",
+   "bilder": "stadium_schwer",
+   "stadium": 3,
+   "zahlen": "Das schwere Stadium dauert meist 1 bis 5 Jahre (alz.org). Die Lebenserwartung nach der Diagnose liegt im Mittel bei etwa acht Jahren (DAlzG).",
+   "regionen": [
+    "rindeGesamt",
+    "hippocampus"
+   ],
+   "mit": [
+    "hirnstamm"
+   ],
+   "text": {
+    "was": "Im schweren Stadium sind die Betroffenen vollständig pflegebedürftig. Sprachliche Verständigung gelingt nicht mehr, Familienmitglieder werden nicht mehr erkannt. Häufig sind Bettlägerigkeit, Versteifung der Glieder, Schluckstörungen, Ernährungsprobleme und der Verlust der Kontrolle über Blase und Darm.",
+    "wie": "Fast die ganze Rinde ist geschädigt, das Großhirn deutlich geschrumpft; das Gewebe hat weit weniger Nervenzellen und Synapsen als ein gesundes Gehirn. Das schwere Stadium dauert meist 1 bis 5 Jahre. Wenn die Bereiche für Schlucken und Bewegung ausfallen, wird der Körper anfällig für Infektionen: Die häufigste Todesursache ist eine Lungenentzündung. Die Lebenserwartung nach der Diagnose liegt im Mittel bei etwa acht Jahren, der Verlauf ist von Fall zu Fall sehr verschieden.",
+    "warum": "Was bleibt, ist die Wahrnehmung von Nähe, Berührung, Stimme, Musik und Gerüchen. Betreuung heißt jetzt: Wohlbefinden, Schmerzfreiheit, Würde. Angehörige brauchen in dieser Phase besonders viel Entlastung und Begleitung.",
+    "erkennen": [
+     "Keine Worte mehr, aber Reaktion auf Stimme und Berührung",
+     "Schluckstörungen, Husten beim Essen, Gewichtsverlust",
+     "Bettlägerig, steife Gelenke, Druckstellen drohen"
+    ],
+    "betreuung": [
+     "Über die Sinne erreichen: Berührung, vertraute Stimme, Musik, Düfte",
+     "Essen und Trinken sicher anreichen, Schlucken beobachten, Mundpflege",
+     "Lagern, bewegen, Haut schützen; Schmerz an Mimik und Unruhe erkennen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Stadien der Demenz (Broschüre)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    }
+   ]
+  },
+  {
+   "id": "gruppe_vask",
+   "name": "Vaskuläre Demenzen",
+   "kurz": "die Gruppe: Gefäße verschließen sich, Gewebe stirbt",
+   "gruppe": "Vaskulär (gefäßbedingt)",
+   "anim": "vaskulaer",
+   "bilder": "gruppe_vask",
+   "istGruppe": true,
+   "gefaesse": true,
+   "zahlen": "Etwa 20 bis 30 von 100 Menschen mit Demenz (BMG). Zweithäufigste Gruppe nach den neurodegenerativen Formen.",
+   "regionen": [
+    "infarktGross",
+    "infarktHerde",
+    "marklager"
+   ],
+   "mit": [],
+   "text": {
+    "was": "Vaskulär heißt gefäßbedingt: Hirngewebe stirbt, weil es kein Blut mehr bekommt. Ein großes Gefäß verschließt sich (Demenz nach Schlaganfall), viele kleine (Multiinfarkt-Demenz), oder die feinsten Gefäße im Marklager verdicken über Jahre (Morbus Binswanger). Vaskuläre Demenzen sind die zweithäufigste Form und oft mit Alzheimer gemischt.",
+    "wie": "Das Gehirn hängt an einem der dichtesten Gefäßnetze des Körpers: Mit jedem Herzschlag gehen 20 bis 25 Prozent des Blutes ins Gehirn, und seine Zellen verbrauchen etwa 20 Prozent des Sauerstoffs und der Energie. Die Arterien sind ein Baum, der sich über die ganze Oberfläche verzweigt und in die Tiefe taucht. Wo ein Ast verstopft, wird das Gebiet dahinter geschädigt oder stirbt ab (Stiftung Gesundheitswissen). Die Ursachen dahinter: Arteriosklerose, Bluthochdruck, Diabetes, Vorhofflimmern, Rauchen.",
+    "warum": "Anders als bei den neurodegenerativen Formen beginnt es oft plötzlich, verläuft stufenweise nach jedem neuen Ereignis mit Plateaus dazwischen, und die Leistung schwankt ausgeprägt, auch innerhalb eines Tages. Körperliche Zeichen kommen dazu: Lähmungen, Taubheitsgefühle, Gangstörungen.",
+    "erkennen": [
+     "Plötzlicher Beginn oder ein Sprung nach einem Schlaganfall",
+     "Treppenförmiger Verlauf, starke Tagesschwankungen",
+     "Neurologische Zeichen: halbseitig, Gang, Sprache; Gefäß-Risikofaktoren in der Vorgeschichte"
+    ],
+    "betreuung": [
+     "Jede plötzliche Verschlechterung ist ein Notfall: 112",
+     "Gefäßschutz ist Demenzschutz: Blutdruck, Zucker, Blutfette, Bewegung, Rauchstopp, verordnete Medikamente zuverlässig (DAlzG)",
+     "Reha und Logopädie lohnen sich, Verbesserungen sind möglich"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Supply Lines",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Schlaganfall",
+     "u": "https://www.gesundheitsinformation.de/schlaganfall.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Demenzformen",
+     "u": "https://www.wegweiser-demenz.de/wwd/medizinisches/demenzformen/weitere-demenzformen--180204",
+     "von": "Wegweiser Demenz (BMFSFJ)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "schlaganfall",
+   "name": "Demenz nach Schlaganfall",
+   "kurz": "vaskulär: ein großes Gebiet fällt aus",
+   "gruppe": "Vaskulär (gefäßbedingt)",
+   "anim": "vaskulaer",
+   "bilder": "dz_schlaganfall",
+   "gefaesse": true,
+   "zahlen": "Teil der vaskulären Gruppe (zusammen 20 bis 30 von 100, BMG). Wie viel davon auf diese Unterform entfällt, sagen die Kursquellen nicht.",
+   "regionen": [
+    "infarktGross"
+   ],
+   "mit": [
+    "sprachzentren",
+    "bewegungsrinde"
+   ],
+   "text": {
+    "was": "Vaskuläre Demenzen entstehen durch Durchblutungsstörungen, sie sind die zweithäufigste Form (etwa jeder Fünfte). Nach einem größeren Schlaganfall kann innerhalb von sechs Monaten eine Demenz auftreten (MSD Manual): Ein ganzes Versorgungsgebiet einer Hirnarterie ist abgestorben.",
+    "wie": "Ein Gerinnsel verschließt eine Hirnarterie (oder ein Gefäß platzt). Dahinter bekommt das Gewebe keinen Sauerstoff und stirbt ab. Welche Fähigkeit ausfällt, hängt allein davon ab, wo das Gebiet liegt: Sprache, Bewegung einer Seite, Sehen, Aufmerksamkeit.",
+    "warum": "Anders als bei Alzheimer beginnt es plötzlich und verläuft stufenweise: Nach jedem weiteren Schlaganfall wird es schlechter, dazwischen bleibt es stabil. Die Gedächtnisstörung ist oft weniger im Vordergrund als Sprach-, Aufmerksamkeits- und Antriebsstörungen, und die Stimmung schwankt.",
+    "erkennen": [
+     "Plötzlicher Beginn, oft mit Lähmungen, Taubheitsgefühlen, Sprachstörung (BMG)",
+     "Stufenweiser Verlauf statt schleichend",
+     "Gefühlsausbrüche, die nicht zu halten sind: Weinen oder Lachen ohne Anlass (MSD Manual)"
+    ],
+    "betreuung": [
+     "Jeder neue Ausfall ist ein Notfall: 112",
+     "Risiko senken hilft weiter: Blutdruck, Zucker, Rauchen, Bewegung, Medikamente regelmäßig",
+     "Reha und Logopädie unterstützen, Erfolge sind möglich"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Schlaganfall",
+     "u": "https://www.gesundheitsinformation.de/schlaganfall.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Demenzformen",
+     "u": "https://www.wegweiser-demenz.de/wwd/medizinisches/demenzformen/weitere-demenzformen--180204",
+     "von": "Wegweiser Demenz (BMFSFJ)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "multiinfarkt",
+   "name": "Multiinfarkt-Demenz",
+   "kurz": "vaskulär: viele kleine Schlaganfälle",
+   "gruppe": "Vaskulär (gefäßbedingt)",
+   "anim": "vaskulaer",
+   "bilder": "multiinfarkt",
+   "gefaesse": true,
+   "zahlen": "Teil der vaskulären Gruppe (zusammen 20 bis 30 von 100, BMG). Wie viel davon auf diese Unterform entfällt, sagen die Kursquellen nicht.",
+   "regionen": [
+    "infarktHerde"
+   ],
+   "mit": [
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "Bei der Multiinfarkt-Demenz summieren sich viele kleine Schlaganfälle, jeder für sich oft unbemerkt. Nach und nach entsteht ein Flickenteppich aus abgestorbenen Stellen in Rinde und Marklager, bis die Leistung des Gehirns insgesamt nachlässt.",
+    "wie": "Gerinnsel oder Ablagerungen verschließen Hirnarterien; betroffen sind mittelgroße Gefäße, jeder Verschluss hinterlässt einen Infarkt in der Rinde (MSD Manual). Der Verlauf schreitet in abgrenzbaren Schritten voran. Ursache dahinter: Arteriosklerose, Bluthochdruck, Diabetes, Rauchen, Herzrhythmusstörungen.",
+    "warum": "Der Verlauf ist treppenförmig: schubweise Verschlechterung, dann Plateau. Welche Fähigkeiten leiden, ist bunt gemischt, weil die Herde verteilt liegen. Häufig sind Mischformen mit Alzheimer.",
+    "erkennen": [
+     "Schubweise schlechter, dazwischen stabil",
+     "Verstreute Ausfälle: mal Sprache, mal Gang, mal Aufmerksamkeit",
+     "Bekannte Risikofaktoren in der Vorgeschichte: Bluthochdruck, Vorhofflimmern, Diabetes"
+    ],
+    "betreuung": [
+     "Herz-Kreislauf-Behandlung ist Demenz-Behandlung: Blutdruck, Zucker, Herzrhythmus ärztlich einstellen lassen (DAlzG)",
+     "Jede neue Verschlechterung ärztlich abklären lassen",
+     "Bewegung, Trinken, Rauchstopp: das Fortschreiten lässt sich bremsen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Vaskuläre Demenz (Vortrag, Video)",
+     "u": "",
+     "von": "Vortrag „Demenz: die vaskuläre Demenz“ (NotebookLM-Quelle des Kurses)"
+    },
+    {
+     "t": "Demenzformen",
+     "u": "https://www.wegweiser-demenz.de/wwd/medizinisches/demenzformen/weitere-demenzformen--180204",
+     "von": "Wegweiser Demenz (BMFSFJ)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "binswanger",
+   "name": "Morbus Binswanger",
+   "kurz": "vaskulär: das Marklager unter der Rinde",
+   "gruppe": "Vaskulär (gefäßbedingt)",
+   "anim": "binswanger",
+   "gefaesse": true,
+   "zahlen": "Teil der vaskulären Gruppe (zusammen 20 bis 30 von 100, BMG). Wie viel davon auf diese Unterform entfällt, sagen die Kursquellen nicht.",
+   "regionen": [
+    "marklager"
+   ],
+   "mit": [
+    "stirnlappen"
+   ],
+   "text": {
+    "was": "Beim Morbus Binswanger (subkortikale vaskuläre Demenz) leiden die kleinsten Gefäße tief im Gehirn. Betroffen ist nicht die Rinde, sondern das Marklager darunter: die weiße Substanz, in der die langen Nervenfasern mit ihrer Isolierschicht verlaufen.",
+    "wie": "Jahrzehntelanger Bluthochdruck und Arteriosklerose verdicken die feinen Arterien im Marklager. Die Fasern werden schlecht versorgt, Nervenfasern und ihre Isolierschicht (Myelin) gehen verstreut verloren (MSD Manual). Im MRT zeigt sich das als Schädigung der weißen Substanz rund um die Hirnkammern (MSD Manual).",
+    "warum": "Weil die Verbindungen leiden, nicht die Rinde, wird alles langsam: Denken, Antrieb, Gang. Typisch sind Gangstörungen und Stürze, Probleme beim Wasserhalten, Sprachprobleme und Antriebslosigkeit (Stiftung Gesundheitswissen, MSD Manual), während das Gedächtnis anfangs weniger auffällt.",
+    "erkennen": [
+     "Unsicherer Gang, Stürze",
+     "Frühe Blasenschwäche, Gefühlsausbrüche, verlangsamtes Denken",
+     "Lange Bluthochdruck-Geschichte"
+    ],
+    "betreuung": [
+     "Blutdruck ist der Hebel: Medikamente zuverlässig, Kontrollen begleiten",
+     "Gehen sichern (Rollator, freie Wege), Toilettengänge planen",
+     "Verlangsamung akzeptieren: Zeit geben, nicht drängen, Aufgaben in kleine Schritte teilen"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Vaskuläre Demenz (Vortrag, Video)",
+     "u": "",
+     "von": "Vortrag „Demenz: die vaskuläre Demenz“ (NotebookLM-Quelle des Kurses)"
+    },
+    {
+     "t": "Bluthochdruck",
+     "u": "https://www.gesundheitsinformation.de/bluthochdruck.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "gruppe_sek",
+   "name": "Sekundäre Demenzen",
+   "kurz": "die Gruppe: Folge einer anderen Krankheit, teils behandelbar",
+   "gruppe": "Sekundär (Folge anderer Ursachen)",
+   "anim": "korsakow",
+   "bilder": "gruppe_sek",
+   "istGruppe": true,
+   "zahlen": "Etwa 10 von 100 aller Demenzen (BMG). Zum Teil behandelbar, aber nur in weniger als 2 von 100 aller Demenzen ist die Ursache wirklich behebbar (DAlzG).",
+   "regionen": [
+    "zwischenhirn",
+    "hippocampus"
+   ],
+   "mit": [
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "Sekundär heißt: Die Demenz ist Folge einer anderen Krankheit oder eines Mangels. Im Kurs steht dafür das Korsakow-Syndrom (Vitamin-B1-Mangel, meist durch Alkohol). Davon zu unterscheiden ist das Delir, der akute Verwirrtheitszustand mit körperlicher Ursache: Es ist keine Demenzform, wird aber leicht mit ihr verwechselt (DAlzG). Auch eine schwere Depression kann wie eine Demenz aussehen.",
+    "wie": "Die Nervenzellen sind nicht von sich aus krank, sondern werden von außen gestört: ein Mangel, ein Gift, eine Stoffwechselstörung oder eine akute Erkrankung bringt sie aus dem Takt. Wird die Ursache erkannt und behandelt, kann sich der Zustand bessern oder zumindest nicht weiter verschlechtern.",
+    "warum": "Genau deshalb ist die Diagnose so wichtig: Sie kann eine behandelbare Ursache aufdecken. Ein Delir zum Beispiel entwickelt sich akut, schwankt stark über den Tag und ist grundsätzlich behandelbar; es wird leicht mit einer Demenz verwechselt oder setzt sich auf eine Demenz obendrauf.",
+    "erkennen": [
+     "Beginn schnell oder an ein Ereignis gebunden: Infekt, Klinik, neues Medikament, Sturz",
+     "Wachheit und Aufmerksamkeit schwanken stark über den Tag (Delir)",
+     "Vorgeschichte: Alkohol, Mangelernährung, viele Medikamente"
+    ],
+    "betreuung": [
+     "Jede neue Verwirrtheit ärztlich abklären lassen, nicht als „Demenz halt“ abtun",
+     "Trinken, Essen, Vitamine und den Medikamentenplan im Blick behalten",
+     "Nach Behandlung der Ursache: was zurückkommt, aktiv fördern"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Bedeutung der Diagnose, Delir (Broschüre)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Infoblatt 1: Die Häufigkeit von Demenzerkrankungen",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt1_haeufigkeit_demenzerkrankungen_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    }
+   ]
+  },
+  {
+   "id": "korsakow",
+   "name": "Korsakow-Syndrom",
+   "kurz": "sekundär: Vitamin-B1-Mangel, meist Alkohol",
+   "gruppe": "Sekundär (Folge anderer Ursachen)",
+   "anim": "korsakow",
+   "zahlen": "Gehört zu den sekundären Formen (zusammen etwa 10 von 100, BMG). Rund 8 von 10 Menschen mit einer unbehandelten Wernicke-Enzephalopathie entwickeln ein Korsakow-Syndrom (MSD Manual).",
+   "regionen": [
+    "zwischenhirn",
+    "hippocampus"
+   ],
+   "mit": [
+    "kleinhirn"
+   ],
+   "text": {
+    "was": "Das Korsakow-Syndrom ist eine sekundäre Demenz: Ursache ist ein schwerer Mangel an Vitamin B1 (Thiamin), meist durch jahrelangen Alkoholkonsum mit einseitiger Ernährung, seltener durch Magenoperationen, Hungern oder andere Mangelernährung (MSD Manual). Der Alkohol selbst ist nicht die unmittelbare Ursache, der Vitaminmangel ist es.",
+    "wie": "Ohne Vitamin B1 sterben Zellen im Zwischenhirn, vor allem in den Mammillarkörpern und im Thalamus, dazu in Mittellinienstrukturen des Kleinhirns (MSD Manual); das sind Gedächtnisstrukturen, die mit dem Hippocampus zusammenarbeiten. Vorher gibt es oft eine akute Phase (Wernicke-Enzephalopathie) mit Verwirrtheit, Augenbewegungsstörungen und Gangunsicherheit, die mit hochdosiertem Vitamin B1 behandelbar ist. Kommt das zu spät, bleibt der Endzustand.",
+    "warum": "Neues wird nicht mehr gespeichert: Was vor fünf Minuten war, ist weg, während weit Zurückliegendes erhalten bleibt. Genau deshalb wirken Betroffene im Gespräch oft völlig unauffällig, können Kontakte pflegen und zusammenhängend reden, obwohl sie sich an die letzten Minuten nicht erinnern. Die Lücken füllen sie ohne Absicht mit erfundenen Geschichten (Konfabulation). Trotz Behandlung bleiben die Symptome meist bestehen und klingen nicht ab (MSD Manual).",
+    "erkennen": [
+     "Merkfähigkeit für Neues fast null, alte Erinnerungen intakt",
+     "Erfundene, aber überzeugend erzählte Geschichten für die Lücken",
+     "Unsicherer, stolpernder Gang, Alkohol in der Vorgeschichte"
+    ],
+    "betreuung": [
+     "Vitamin B1 und Ernährung sichern, Alkoholabstinenz unterstützen: der Zustand kann sich stabilisieren",
+     "Konfabulationen nicht als Lüge behandeln; Fakten ruhig richtigstellen, ohne zu beschämen",
+     "Feste Struktur, Notizen, Wiederholung: Vertrautes trägt den Alltag"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Wernicke-Korsakoff-Syndrom",
+     "u": "https://www.msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/wernicke-korsakoff-syndrom",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Alkohol: Folgen für die Gesundheit",
+     "u": "https://www.gesundheitsinformation.de/alkohol.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    }
+   ]
+  }
+ ],
+ "gruppen": [
+  "Die Formen im Überblick",
+  "Neurodegenerativ",
+  "Verlauf: die drei Stadien",
+  "Vaskulär (gefäßbedingt)",
+  "Sekundär (Folge anderer Ursachen)"
+ ],
+ "namen": {
+  "stirnlappen": "Stirnlappen",
+  "scheitellappen": "Scheitellappen",
+  "schlaefenlappen": "Schläfenlappen",
+  "hinterhauptslappen": "Hinterhauptslappen",
+  "hippocampus": "Hippocampus",
+  "kleinhirn": "Kleinhirn",
+  "hirnstamm": "Hirnstamm",
+  "sprachzentren": "Sprachzentren (links)",
+  "bewegungsrinde": "Bewegungsrinde",
+  "schwarzeSubstanz": "Schwarze Substanz",
+  "marklager": "Marklager (weiße Substanz)",
+  "zwischenhirn": "Zwischenhirn (Thalamus, Mammillarkörper)",
+  "rindeGesamt": "Gesamte Hirnrinde",
+  "infarktHerde": "Viele kleine Infarkte",
+  "infarktGross": "Schlaganfall-Gebiet",
+  "sehrinde": "Sehrinde"
+ }
+}

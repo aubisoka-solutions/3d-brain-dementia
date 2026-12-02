@@ -1,0 +1,1340 @@
+{
+ "regionen": [
+  {
+   "id": "stirnlappen",
+   "name": "Frontal lobe",
+   "kurz": "Thinking, planning, personality",
+   "bild": "hirn_stirnlappen",
+   "farbe": "#4f8bff",
+   "text": {
+    "was": "The frontal lobe lies behind the forehead, in front of the central sulcus. This is the seat of what we call “reason”: planning, weighing things up, holding back impulses, making decisions, putting yourself in someone else's position.",
+    "wie": "At the very back of the frontal lobe lies the motor cortex: it controls all movements of the opposite side of the body (MSD Manual). On the left, in the rear, lower part of the frontal lobe, is Broca's area, the centre for speaking; if it fails, speech becomes laboured and halting (MSD Manual).",
+    "warum": "If the frontal lobe fails, the person changes, not their memory: loss of inhibition, indifference, tactlessness, lack of insight. This is the core of frontotemporal dementia, and relatives often misread it as a “character flaw”.",
+    "erkennen": [
+     "Decisions are hard to make, tasks are no longer finished",
+     "Disinhibited or over-familiar behaviour that was not there before",
+     "Little drive, little empathy"
+    ],
+    "betreuung": [
+     "Give structure from outside: fixed routines, one thing at a time",
+     "See the behaviour as a symptom, not as intent; take the pressure off relatives",
+     "Do not argue about insight, the person cannot provide it"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: The Cortex",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    }
+   ]
+  },
+  {
+   "id": "scheitellappen",
+   "name": "Parietal lobe",
+   "kurz": "Feeling, space, arithmetic",
+   "bild": "hirn_scheitellappen",
+   "farbe": "#3fcf8e",
+   "text": {
+    "was": "The parietal lobe lies at the top, behind the frontal lobe. This is where the messages from the skin arrive: touch, pressure, warmth, pain, the position of the limbs. And this is where the sense of space arises: where is left, where is up, how far away is the cup.",
+    "wie": "The sensory cortex at the very front of the parietal lobe receives the body's messages and uses them to recognise the shape, surface and weight of an object (MSD Manual). Further back, the lobe combines seeing, feeling and movement into a picture of space; arithmetic, writing and reading, and telling right from left, also need it (MSD Manual, Alzheimer Forschung Initiative).",
+    "warum": "In Alzheimer's disease the deposits reach the parietal lobe early, after the temporal lobe. The result: orientation is lost, the person can no longer find their way, getting dressed gets muddled, arithmetic and money matters become difficult (DAlzG).",
+    "erkennen": [
+     "Getting lost in familiar surroundings, difficulty with stairs and distances",
+     "Clothes put on the wrong way round, cutlery no longer used properly",
+     "Numbers, the clock and money cause difficulty"
+    ],
+    "betreuung": [
+     "Mark routes, label doors, remove trip hazards",
+     "Lay out clothes in the order they go on, show the movements instead of explaining them",
+     "Take over the numbers: money, the clock, doses"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: The Cortex",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System) (in German)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    }
+   ]
+  },
+  {
+   "id": "schlaefenlappen",
+   "name": "Temporal lobe",
+   "kurz": "Hearing, understanding language, memory",
+   "bild": "hirn_schlaefenlappen",
+   "farbe": "#ffd166",
+   "text": {
+    "was": "The temporal lobe lies at the side, behind the temples, roughly level with the ears. It processes what is heard, understands language (mostly on the left) and recognises sounds and images. Its middle part, which lies on the inside, is the memory area; that is where the hippocampus lies (DAlzG, Alzheimer Forschung Initiative).",
+    "wie": "The temporal lobe is responsible for hearing, understanding language and memory (MSD Manual). On the left lies Wernicke's area for understanding language; if it is damaged, the person no longer understands what is said (MSD Manual). The hippocampus in the medial (inner) temporal lobe is involved in storing memories and retrieving them (MSD Manual).",
+    "warum": "This is where Alzheimer's disease begins: clumps of tau first form in the medial (inner) temporal lobe, the memory area. That is why remembering new things is the first thing to be lost, long before old memories fade.",
+    "erkennen": [
+     "The same question several times in an hour, appointments and conversations are gone",
+     "Words are missing, what is said is no longer properly understood",
+     "Familiar faces can no longer be placed"
+    ],
+    "betreuung": [
+     "Do not quiz the person (“Do you remember?”); tell the story yourself and build on it",
+     "Short sentences, one thought per sentence, eye contact, patience while the person answers",
+     "Old memories hold for a long time: photos, music, smells from the past"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Earliest Stages",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System) (in German)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    }
+   ]
+  },
+  {
+   "id": "hinterhauptslappen",
+   "name": "Occipital lobe",
+   "kurz": "Vision",
+   "bild": "hirn_hinterhauptslappen",
+   "farbe": "#b07cff",
+   "text": {
+    "was": "The occipital lobe lies right at the back. It is the visual cortex: everything the eyes take in only becomes an image here. The eyes do not see, the brain sees.",
+    "wie": "The occipital lobe processes and interprets what the eyes deliver, and stores visual memories (MSD Manual). What something is and where it is are recognised by neighbouring areas in the parietal and temporal lobes.",
+    "warum": "In dementia with Lewy bodies, visual processing is disturbed early: those affected see people or animals that are not there, often very vividly and in great detail. If both sides are damaged, the person is blind even though the eyes are healthy (MSD Manual). If one side of space is overlooked (neglect), the damage is usually in the parietal lobe (MSD Manual).",
+    "erkennen": [
+     "Sees people or animals in the room that are not there (typical of Lewy)",
+     "Overlooks things on one side, leaves half the meal untouched (neglect, usually parietal lobe)",
+     "No longer recognises objects even though the eyes are healthy"
+    ],
+    "betreuung": [
+     "Do not try to talk the person out of hallucinations, and do not confirm them; stay calm and sensitive, remove objects that cause confusion (DAlzG)",
+     "With neglect: place important things on the side the person notices, turn the plate",
+     "Have an eye specialist and a neurologist work out which it is: eye or brain"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: The Cortex",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 14: Lewy-Körperchen-Demenz (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14_lewy-koerperchen-demenz_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Gehirnschäden nach Gehirnregion, Stand September 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/gehirnsch%C3%A4den-nach-gehirnregion",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Übersicht über die Hirnfunktion (Hirnlappen), Stand Januar 2026 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/funktion-und-funktionsst%C3%B6rung-der-hirnlappen/%C3%BCbersicht-%C3%BCber-die-hirnfunktion",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "hippocampus",
+   "name": "Hippocampus",
+   "kurz": "Remembering new things",
+   "bild": "hirn_hippocampus",
+   "farbe": "#ff7a3c",
+   "text": {
+    "was": "The hippocampus (“seahorse”) lies deep inside the temporal lobe, one on each side. It belongs to the limbic system and is involved in storing memories and retrieving them (MSD Manual); it plays an important part in forming long-term memory (Alzheimer Forschung Initiative).",
+    "wie": "The limbic system, to which the hippocampus belongs, links memory, learning and emotion (Alzheimer Forschung Initiative, MSD Manual). That is why the mood of an experience often remains when its content has already gone. Old memories are kept for a long time, while new things are no longer stored (DAlzG).",
+    "warum": "In Alzheimer's disease the medial (inner) temporal lobe is affected first (DAlzG), and the hippocampus is one of the first areas the disease attacks (Alzheimer Forschung Initiative): new things no longer stick, old things are kept for a long time. In Korsakoff syndrome (vitamin B1 deficiency), cells die in the memory structures of the diencephalon, namely the mammillary bodies and the thalamus (MSD Manual), with the same result.",
+    "erkennen": [
+     "Breakfast is forgotten, childhood is still there",
+     "Gaps are filled with made-up stories (confabulation, typical of Korsakoff)",
+     "Repeated questions, mislaid things, accusations (“stolen”)"
+    ],
+    "betreuung": [
+     "External memory aids: board, calendar, photos with names, fixed places for things",
+     "Much remains at the level of feeling: the mood is remembered when the content has gone",
+     "Do not answer accusations with reproaches; help to look, change the subject"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Memory",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System) (in German)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    },
+    {
+     "t": "Gehirn (Biologie des Nervensystems), Stand April 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/biologie-des-nervensystems/gehirn",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "kleinhirn",
+   "name": "Cerebellum",
+   "kurz": "Balance, fine-tuning",
+   "bild": "hirn_kleinhirn",
+   "farbe": "#2fd4d4",
+   "text": {
+    "was": "The cerebellum (the “little brain”) sits at the back and bottom, beneath the cerebrum. It coordinates the body's movements, works together with the organs of balance and stores the memory of practised movements (MSD Manual): walking, grasping and riding a bicycle happen “by themselves”.",
+    "wie": "The cerebrum gives the command, the cerebellum fine-tunes it and keeps the balance (alz.org, MSD Manual). If it fails, movements become clumsy and walking becomes unsteady.",
+    "warum": "In vitamin B1 deficiency (Wernicke-Korsakoff), the midline structures of the cerebellum are among the damaged areas: walking becomes wide-based and slow, with small steps (MSD Manual).",
+    "erkennen": [
+     "Wide-based, slow walk with short steps, stumbling (MSD Manual)",
+     "Movements look clumsy, no longer finely tuned",
+     "Balance problems, falls"
+    ],
+    "betreuung": [
+     "Take the risk of falls seriously: walking aid, grab rails, non-slip shoes",
+     "Allow time for drinking and eating, use a cup with a handle",
+     "Have any sudden new unsteadiness in walking or confusion checked by a doctor; if in doubt, make an emergency call"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Three Parts",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Gehirn (Biologie des Nervensystems), Stand April 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/biologie-des-nervensystems/gehirn",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "hirnstamm",
+   "name": "Brainstem",
+   "kurz": "Breathing, heartbeat, alertness",
+   "bild": "hirn_hirnstamm",
+   "farbe": "#ff5c7a",
+   "text": {
+    "was": "The brainstem connects the brain to the spinal cord. It controls what has to run without thinking: breathing, heartbeat, blood pressure, swallowing, alertness and sleep.",
+    "wie": "All nerve pathways between body and brain pass through here. The brainstem regulates breathing, blood pressure and heartbeat, as well as swallowing and alertness (MSD Manual). Above it, beneath the cerebral cortex, lie groups of nerve cells that control sequences of movement (DAlzG).",
+    "warum": "In dementia with Lewy bodies and in Parkinson's, nerve cells that control sequences of movement die there (DAlzG): stiffness, small steps, tremor. In addition there are fluctuating alertness and vivid dreams with movement during sleep (DAlzG).",
+    "erkennen": [
+     "Suddenly absent during the day, then clear again (fluctuations over hours)",
+     "Talking, hitting, kicking during sleep (REM sleep behaviour disorder)",
+     "Swallowing problems, fainting on standing up (blood pressure)"
+    ],
+    "betreuung": [
+     "Record the fluctuations: when clear, when not; show this to the doctor",
+     "Sit upright for swallowing, adjust the consistency, do not rush",
+     "Let the person stand up slowly; there is a risk of falls when blood pressure drops"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Three Parts",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Infoblatt 14: Lewy-Körperchen-Demenz (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14_lewy-koerperchen-demenz_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Gehirn (Biologie des Nervensystems), Stand April 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/biologie-des-nervensystems/gehirn",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    }
+   ]
+  }
+ ],
+ "formen": [
+  {
+   "id": "vergleich_formen",
+   "name": "Differences at a glance",
+   "kurz": "how to tell the forms apart, and why that gets harder later",
+   "gruppe": "Overview of the forms",
+   "anim": "",
+   "istGruppe": true,
+   "unter": "all forms side by side",
+   "zahlen": "In Germany, around 1.8 million people were living with dementia at the end of 2023; in 2023 about 445,000 people aged 65 and over newly developed dementia (DAlzG, Infoblatt 1). The shares below are clinical estimates. If brains are counted after death, the picture is different: there, mixed dementia predominates (see the entry below).",
+   "regionen": [
+    "hippocampus",
+    "stirnlappen",
+    "infarktHerde"
+   ],
+   "mit": [
+    "marklager",
+    "rindeGesamt"
+   ],
+   "vergleichBreit": true,
+   "vergleich": [
+    [
+     "",
+     "Alzheimer's",
+     "Vascular",
+     "Lewy bodies",
+     "Frontotemporal",
+     "Korsakoff"
+    ],
+    [
+     "What is noticed first",
+     "remembering new things",
+     "sudden loss of function, slowing down",
+     "fluctuations, hallucinations",
+     "behaviour or language",
+     "remembering new things, gaps filled with made-up stories"
+    ],
+    [
+     "Onset",
+     "gradual",
+     "sudden or in steps",
+     "gradual",
+     "gradual",
+     "after an acute phase"
+    ],
+    [
+     "Course",
+     "steadily downhill",
+     "stepwise, also fluctuates during the day",
+     "fluctuates over hours and days",
+     "steady",
+     "usually persists"
+    ],
+    [
+     "Typical age",
+     "from 65, rises steeply with age",
+     "from 65",
+     "mostly after 65",
+     "50 to 60",
+     "course sources give no age"
+    ],
+    [
+     "Frequency",
+     "60 to 65 out of 100",
+     "20 to 30 out of 100",
+     "around 5 out of 100",
+     "3 to 9 out of 100",
+     "part of the roughly 10 secondary ones"
+    ],
+    [
+     "What lasts a long time",
+     "old memories, music, feeling",
+     "memory better than in Alzheimer's",
+     "memory not in the foreground at first",
+     "memory and orientation",
+     "old memories, ability to hold a conversation"
+    ],
+    [
+     "Physical signs",
+     "only late",
+     "paralysis, walking problems, speech and language problems",
+     "stiffness, small steps, falls",
+     "only late, then walking and swallowing",
+     "unsteady walking, eye movements"
+    ]
+   ],
+   "text": {
+    "was": "Dementia is an umbrella term, not a single disease. At the beginning the forms differ clearly: in which ability declines first, what the course looks like, and at what age it begins. Telling them apart is easiest at the beginning, and that is exactly when it matters most.",
+    "wie": "The reason for the differences can be seen in the model: each form starts in a different place. Alzheimer's in the medial (inner) temporal lobe with the hippocampus, frontotemporal dementia in the frontal lobes, the vascular forms wherever a blood vessel closes, Korsakoff syndrome in the diencephalon (mammillary bodies, thalamus). As long as only this one place is affected, you can see the difference in behaviour. The three starting points light up here at the same time.",
+    "warum": "The further the disease progresses, the more alike the forms become. The reason is simple: in the end it is no longer only the starting region that is affected but almost the whole cerebral cortex, and then the same abilities fail in all of them. On frontotemporal dementia, the German Alzheimer Society (Deutsche Alzheimer Gesellschaft, DAlzG) states explicitly: “In the later stage it is often no longer possible to distinguish it from Alzheimer's disease.” In the severe stage, people with Alzheimer's dementia, dementia with Lewy bodies or frontotemporal dementia are completely dependent on care, no longer speak and have swallowing problems. For carers this means: the diagnosis helps above all early on; late on, it is the individual person who counts, not the label.",
+    "erkennen": [
+     "Telling them apart at the beginning: what declined first, and did it come suddenly or gradually?",
+     "Telling them apart in the middle: does it fluctuate over the day (vascular, Lewy) or go steadily downhill (Alzheimer's, frontotemporal)?",
+     "Late on, stop trying to tell them apart: the pictures become alike, and the question no longer helps anyone"
+    ],
+    "betreuung": [
+     "Pay attention to the differences early: they decide on medicines, treatment of risk factors and advice",
+     "Never judge the person by the label; two people with the same diagnosis need different things",
+     "If the picture does not fit one form, that is not an error in your thinking but often mixed dementia"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2 Formen und Häufigkeit (in German)",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Demenz – das Wichtigste, Kap. 1 und 2 (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, 11. Auflage 2024 (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007) (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024"
+    },
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Infoblatt 1: Die Häufigkeit von Demenzerkrankungen (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt1_haeufigkeit_demenzerkrankungen_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Wernicke-Korsakoff-Syndrom (in German)",
+     "u": "https://www.msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/wernicke-korsakoff-syndrom",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "mischform",
+   "name": "Mixed dementia",
+   "kurz": "several causes at once, above all Alzheimer's and blood vessels",
+   "gruppe": "Overview of the forms",
+   "anim": "",
+   "bilder": "mischform",
+   "gefaesse": true,
+   "unter": "Alzheimer's and blood vessel damage in the same brain",
+   "zahlen": "By clinical estimate, about 15 out of 100 (BMG). But if brains are counted after death, mixed dementia is the most common group of all: 34 out of 100 Alzheimer's plus blood vessel disease, 10 out of 100 Alzheimer's plus Lewy bodies, together 44 out of 100, compared with only 30 out of 100 with pure Alzheimer's changes (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft).",
+   "regionen": [
+    "hippocampus",
+    "schlaefenlappen",
+    "infarktHerde"
+   ],
+   "mit": [
+    "marklager",
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "Mixed dementia means: two causes lie side by side in the same brain. The most common combination is Alzheimer's disease and blood vessel damage. Alzheimer's together with Lewy bodies also occurs. In the model you can see both at once: the protein deposits around the hippocampus and temporal lobe, and also the patches of dead tissue left by the blocked vessels.",
+    "wie": "The two processes reinforce each other. The German Alzheimer Society (Deutsche Alzheimer Gesellschaft, DAlzG) describes it like this: blood vessel diseases often occur together with Alzheimer's disease, especially in people who develop the disease at an older age. If they are present as well, the Alzheimer's symptoms appear earlier and are more pronounced. So two half-sized injuries do not add up to half a dementia but to a more severe one.",
+    "warum": "Mixed dementia is not the special case; in the brain it is the normal case: under the microscope, two causes are found side by side in 44 out of 100 people who died with dementia, and pure Alzheimer's changes in only 30 out of 100. Clinically, a single diagnosis is still usually given. For carers this is the most important message of all: the vascular part can be influenced through the risk factors; the Alzheimer's part cannot be stopped, only its symptoms can be treated. Blood pressure, blood sugar, blood fats, atrial fibrillation, smoking and physical activity act on one half of the disease, even if the other half remains. That is why treating the blood vessels is worthwhile even when the diagnosis is Alzheimer's.",
+    "erkennen": [
+     "The picture does not fit any textbook: memory problems as in Alzheimer's, plus slowing down or walking problems",
+     "Gradual course with sudden deteriorations in between",
+     "Vascular risk factors in the medical history together with slowly developing forgetfulness"
+    ],
+    "betreuung": [
+     "Take vascular treatment seriously even when Alzheimer's has been diagnosed: it slows the treatable part",
+     "Have every sudden deterioration checked: it may belong to the vascular part or be a delirium",
+     "Do not wait for the one correct diagnosis: care is given for what the person needs today"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007) (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2 Formen und Häufigkeit (in German)",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Demenz – das Wichtigste, Kap. 1 und 2 (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, 11. Auflage 2024 (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Infoblatt 3: Die Diagnose (Mischformen) (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt3_diagnose.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    }
+   ]
+  },
+  {
+   "id": "gruppe_neuro",
+   "name": "Neurodegenerative dementias",
+   "kurz": "the group: nerve cells die because of protein deposits",
+   "gruppe": "Neurodegenerative",
+   "anim": "alzheimer",
+   "bilder": "gruppe_neuro",
+   "istGruppe": true,
+   "zahlen": "Around 80 out of 100 dementias are caused by neurodegenerative diseases (DAlzG). Alzheimer's disease alone accounts for about 60 to 65 out of 100 (BMG).",
+   "regionen": [
+    "rindeGesamt",
+    "hippocampus"
+   ],
+   "mit": [
+    "stirnlappen",
+    "hirnstamm"
+   ],
+   "text": {
+    "was": "Neurodegenerative means: nerve cells perish from within, not because of a problem with blood supply. The cause is misfolded proteins that are deposited in and between the cells: amyloid and tau in Alzheimer's, tau or TDP-43 in frontotemporal dementia, alpha-synuclein in dementia with Lewy bodies. Around four out of five dementias belong to this group, and most of them are Alzheimer's.",
+    "wie": "An adult brain has around 100 billion nerve cells, linked at more than 100 trillion points, a “neuron forest”; every memory, every thought is a signal that travels across these connections. The process begins years to decades before the first symptoms. The deposits first disrupt exactly these connections, then the cells die and the affected area shrinks. Which form it is depends on where it begins: in the medial (inner) temporal lobe with the hippocampus (Alzheimer's), at the front in the frontal lobe or in the language centres (FTD), scattered through the cortex and brainstem (Lewy).",
+    "warum": "The onset is gradual and the course steadily progressive, without the steps of the vascular forms; the exception is dementia with Lewy bodies, which fluctuates strongly over the day. None of these diseases can be cured. Since April 2025 a first antibody, lecanemab (Leqembi), has been approved in the EU. It is meant to slow the decline in mild Alzheimer's disease at an early stage; it is an option for only some of those affected and can cause brain swelling and bleeding (EMA). Non-drug support works at every stage.",
+    "erkennen": [
+     "Gradual: the first signs are often noticed only in hindsight",
+     "Steadily worse, without sudden jumps",
+     "The pattern reveals the form: memory (Alzheimer's), behaviour or language (FTD), fluctuations and hallucinations (Lewy)"
+    ],
+    "betreuung": [
+     "Know the form: it determines what goes first and what lasts a long time",
+     "Use what remains: old memories, music, habits, feelings",
+     "Guide relatives towards advice and respite support early; it is a long road"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Brain Tour, Part 1: The Neuron Forest, Cell Signaling",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz (in German)",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Leqembi (Lecanemab): EU-Zulassung vom 15.04.2025, Anwendungsgebiet und Risiken",
+     "u": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi",
+     "von": "Europäische Arzneimittel-Agentur (EMA)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka) (in German)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "alzheimer",
+   "name": "Alzheimer's disease",
+   "kurz": "most common form, about two thirds",
+   "gruppe": "Neurodegenerative",
+   "anim": "alzheimer",
+   "zahlen": "About 60 to 65 out of 100 people with dementia (BMG), which makes it the most common form. The inherited form accounts for only 1 out of 100 of these (DAlzG). Important: pure Alzheimer's changes are found after death in only 30 out of 100; in a further 44 out of 100, Alzheimer's is present together with vascular or Lewy damage (Schneider et al. 2007).",
+   "regionen": [
+    "hippocampus",
+    "schlaefenlappen"
+   ],
+   "mit": [
+    "scheitellappen",
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "Alzheimer's disease is the most common cause of dementia. Two proteins build up: amyloid as plaques between the nerve cells, and tau as tangles (neurofibrillary tangles) inside the cells. The connections break, the cells die, the brain shrinks.",
+    "wie": "It begins in the medial (inner) temporal lobe, the memory area with the hippocampus, often twenty years or more before the diagnosis. Under the microscope: fragments of the amyloid protein are chemically “sticky” and clump together between the cells to form plaques; even small clusters of them block the passing of signals at the synapses and call in the immune system, which responds with inflammation. Inside the cell, the tau protein normally keeps the parallel transport strands straight; in Alzheimer's it collapses into twisted tangles, the strands fall apart, nutrients no longer arrive, the cell dies. From there the damage spreads into the temporal and parietal lobes (language, orientation), and finally across the whole cortex.",
+    "warum": "What dies first is lost first: remembering new things. Then words, routes, numbers, recognising people. In the end, speech, walking and swallowing are affected. On average the course lasts about eight years after the diagnosis (DAlzG); studies report average disease durations of just over three to just under twelve years (DAlzG, Infoblatt 1).",
+    "erkennen": [
+     "Early: new things do not stick, the same question several times, appointments are gone",
+     "Middle: finding words, getting lost, getting dressed, arithmetic; personality may change",
+     "Late: hardly any speech left, help with everything, swallowing problems"
+    ],
+    "betreuung": [
+     "Do not test memory; build on it instead: life story, music, photos",
+     "Simplify everyday life, give stimulation in measured doses, keep routines the same",
+     "Relatives are affected too: offer relief, name advice centres"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 2: Neurobiologie der Alzheimer-Krankheit (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007) (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Alzheimer-Demenz (in German)",
+     "u": "https://www.gesundheitsinformation.de/alzheimer-demenz.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Anatomie des Gehirns (Lappen, Hippocampus, limbisches System) (in German)",
+     "u": "https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/",
+     "von": "Alzheimer Forschung Initiative e.V."
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka) (in German)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "ftd_verhalten",
+   "name": "FTD, behavioural variant",
+   "kurz": "Frontotemporal: personality and behaviour first",
+   "gruppe": "Neurodegenerative",
+   "anim": "ftd",
+   "bilder": "ftd",
+   "vergleich": [
+    [
+     "",
+     "Behavioural variant",
+     "Language variants"
+    ],
+    [
+     "What is noticed first",
+     "personality, tactlessness, drive",
+     "words are missing or lose their meaning"
+    ],
+    [
+     "Where in the brain",
+     "frontal lobes and front part of the temporal lobe",
+     "front part of the temporal lobe and language centres"
+    ],
+    [
+     "Memory",
+     "good for a long time",
+     "good for a long time"
+    ],
+    [
+     "Insight",
+     "mostly absent",
+     "course sources say nothing on this"
+    ],
+    [
+     "Mistaken for",
+     "depression, burnout, a “difficult character”",
+     "easily overlooked or interpreted as a mental disorder"
+    ],
+    [
+     "Later in the course",
+     "language, then memory, walking, swallowing",
+     "in addition, personality and behaviour"
+    ],
+    [
+     "Very late",
+     "often no longer distinguishable from Alzheimer's disease",
+     "often no longer distinguishable from Alzheimer's disease"
+    ]
+   ],
+   "zahlen": "All three subtypes together: 3 to 9 out of 100 people with dementia (DAlzG, Infoblatt 11). But in people under 65 it is just as common as Alzheimer's disease. Men and women are affected equally often. Inherited in 10 out of 100 cases.",
+   "regionen": [
+    "stirnlappen",
+    "schlaefenlappen"
+   ],
+   "mit": [
+    "sprachzentren"
+   ],
+   "text": {
+    "was": "In the behavioural variant of frontotemporal dementia, nerve cells die in the frontal lobes and in the front part of the temporal lobe. The average age of onset is between 50 and 60, and the range runs from 20 to 85. The condition used to be called Pick's disease; this name is no longer used today. At first it is easily mistaken for depression, burnout or a “difficult character”.",
+    "wie": "Three different proteins can clump together in the cells: most often TDP-43 (50 to 55 out of 100 cases), then tau (40 to 45), rarely FUS (5 to 10). However, the symptoms are decided not by the type of clump but by where in the cerebral cortex the clumps are. Memory stays good for a long time, but the areas that control behaviour fail. In about one in ten cases the cause is an inherited change.",
+    "warum": "The frontal lobe is the brake: if it fails, the person becomes superficial and unconcerned, neglects duties, withdraws or becomes tactless and irritable, eats to excess (above all sweet things), develops rituals and loses insight into the illness: most consider themselves healthy. Speech and language problems are added only as the disease goes on, and later memory problems, incontinence, and problems with walking and swallowing. The disease lasts eight years on average, with very rapid courses of two years and very slow ones of fifteen years. For relatives this is often harder to bear than forgetfulness.",
+    "erkennen": [
+     "Behaviour tips before memory does: over-familiarity, lack of consideration, apathy",
+     "Cravings, above all for sweet things, rituals, constantly repeated actions, neglected personal hygiene",
+     "No insight into the illness: the person considers themselves healthy",
+     "Mistakes are noticed at work long before anyone thinks of dementia"
+    ],
+    "betreuung": [
+     "Understand the behaviour as illness, do not take it personally, explain this to the relatives",
+     "Clear away triggers and temptations (sweet things, money), keep routines clear",
+     "Alzheimer's medicines do not work here; only the behavioural symptoms are treated",
+     "When the person withdraws, offer activity (a walk, music, art); when they are restless, offer physical exercise",
+     "Early advice: those affected are often still working, and their families are young; there are dedicated groups for relatives of people with FTD"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka) (in German)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "ftd_sprache",
+   "name": "FTD, language variants",
+   "kurz": "Frontotemporal: semantic dementia, non-fluent aphasia",
+   "gruppe": "Neurodegenerative",
+   "anim": "ftd",
+   "bilder": "ftd_sprache",
+   "vergleich": [
+    [
+     "",
+     "Behavioural variant",
+     "Language variants"
+    ],
+    [
+     "What is noticed first",
+     "personality, tactlessness, drive",
+     "words are missing or lose their meaning"
+    ],
+    [
+     "Where in the brain",
+     "frontal lobes and front part of the temporal lobe",
+     "front part of the temporal lobe and language centres"
+    ],
+    [
+     "Memory",
+     "good for a long time",
+     "good for a long time"
+    ],
+    [
+     "Insight",
+     "mostly absent",
+     "course sources say nothing on this"
+    ],
+    [
+     "Mistaken for",
+     "depression, burnout, a “difficult character”",
+     "easily overlooked or interpreted as a mental disorder"
+    ],
+    [
+     "Later in the course",
+     "language, then memory, walking, swallowing",
+     "in addition, personality and behaviour"
+    ],
+    [
+     "Very late",
+     "often no longer distinguishable from Alzheimer's disease",
+     "often no longer distinguishable from Alzheimer's disease"
+    ]
+   ],
+   "zahlen": "Part of the same 3 to 9 out of 100 as the behavioural variant (DAlzG, Infoblatt 11). Our sources do not say how the three subtypes are divided among themselves.",
+   "regionen": [
+    "sprachzentren",
+    "schlaefenlappen"
+   ],
+   "mit": [
+    "stirnlappen"
+   ],
+   "text": {
+    "was": "Two of the three subtypes of frontotemporal disease first affect language, not behaviour: semantic dementia and progressive non-fluent aphasia. The loss of cells is in the front part of the temporal lobe and in the language centres. Memory, thinking ability, orientation and everyday life are preserved for a long time.",
+    "wie": "Non-fluent aphasia: the person can hardly find words any more, speaking is laborious, with errors in grammar and pronunciation; memory, thinking and orientation are preserved for a long time. Semantic dementia: the person speaks fluently and with correct grammar, but their vocabulary shrinks and the meaning of words is lost, and later also the ability to recognise familiar faces.",
+    "warum": "Because memory and behaviour seem normal at first, the disease is easily overlooked or interpreted as a mental disorder. As it goes on, most people also develop changes in personality and behaviour like those in the behavioural variant. In the later stage it is often no longer possible to distinguish it from Alzheimer's disease.",
+    "erkennen": [
+     "Speech falters, is an effort, is grammatically wrong (non-fluent aphasia)",
+     "Fluent, but “What is a fork?”: words lose their meaning (semantic dementia)",
+     "Memory for events and orientation stay good for a long time"
+    ],
+    "betreuung": [
+     "Allow time, do not supply the words; offer yes-or-no questions and pointing",
+     "Pictures, gestures, objects as a bridge",
+     "Use the good memory: routines and familiar things carry everyday life"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 11: Frontotemporale Demenz (sprachbetonte Varianten) (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka) (in German)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "lewy",
+   "name": "Dementia with Lewy bodies",
+   "kurz": "Fluctuations, hallucinations, signs of Parkinson's",
+   "gruppe": "Neurodegenerative",
+   "anim": "lewy",
+   "zahlen": "Around 5 out of 100 people with dementia (DAlzG, Infoblatt 14). The estimates vary widely: up to 15 out of 100 in clinics, under 10 in the general population. Men are probably affected more often than in Alzheimer's.",
+   "regionen": [
+    "rindeGesamt",
+    "hirnstamm"
+   ],
+   "mit": [
+    "sehrinde",
+    "schwarzeSubstanz"
+   ],
+   "text": {
+    "was": "In dementia with Lewy bodies, clumps of protein (alpha-synuclein, the “Lewy bodies”) are deposited in nerve cells of the cerebral cortex and the brainstem. It affects about 5 out of 100 people with dementia and is closely related to Parkinson's disease.",
+    "wie": "The same bodies that hit the movement cells in the brainstem in Parkinson's are here also found in the cortex. That is why dementia and signs of Parkinson's (stiffness, small steps, tremor) appear side by side, visual processing is disturbed early and alertness fluctuates.",
+    "warum": "Three hallmarks: Mental performance and alertness fluctuate over hours or days. Very vivid, detailed hallucinations (people, animals). Signs of Parkinson's. In addition, often behaviour during dream sleep (REM sleep) and falls. Dangerous: some sedatives (classic neuroleptics) are poorly tolerated.",
+    "erkennen": [
+     "Clear one day, confused the next; lapses lasting minutes",
+     "Sees people or animals that are not there; not always threatening, but usually unsettling",
+     "Stiff walk, small steps, falls, hitting out and talking during sleep"
+    ],
+    "betreuung": [
+     "Write down fluctuations and hallucinations and report them to the doctor; no neuroleptics without specialist knowledge",
+     "When hallucinations occur, stay calm, do not contradict, provide light and a clear view of the room",
+     "Prevent falls, allow time for walking and eating"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Infoblatt 14: Lewy-Körperchen-Demenz (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14_lewy-koerperchen-demenz_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Infoblatt 14a: Lewy-Körperchen im Alltag (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt14a_lewy_alltag.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka) (in German)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "stadium_leicht",
+   "name": "Mild dementia",
+   "kurz": "Stage 1: memory, occasional help",
+   "gruppe": "Course: the three stages",
+   "anim": "alzheimer",
+   "bilder": "stadium_leicht",
+   "stadium": 1,
+   "zahlen": "The mild and moderate stages together usually last 2 to 10 years (alz.org, Brain Tour Teil 2).",
+   "regionen": [
+    "hippocampus"
+   ],
+   "mit": [
+    "schlaefenlappen"
+   ],
+   "text": {
+    "was": "The threshold to dementia has been crossed as soon as everyday life shows limitations. In the mild stage, memory problems are in the foreground: new things are not retained, words are missing, grasping things, planning and problem-solving become harder, and orientation in time and place becomes uncertain.",
+    "wie": "In the brain, so far it is mainly the medial (inner) temporal lobe with the hippocampus that is affected, the area for learning and memory; from the outside the brain looks almost normal. The changes in the tissue have often begun 20 years earlier. The mild and the moderate stage together usually last 2 to 10 years. Familiar activities are still manageable, with occasional help. Demanding tasks such as organising the household, managing a bank account or travelling need support; working in a job is usually no longer possible.",
+    "warum": "Those affected notice their decline, although not to its full extent. Common reactions: anger, fear, shame, low mood, withdrawal, less activity. In Germany, legal capacity to enter into contracts and to make a will (Geschäftsfähigkeit and Testierfähigkeit) is as a rule still intact. Fitness to drive may still be intact, but it must be checked (DAlzG, BMG). Now is the time to settle advance planning and wishes.",
+    "erkennen": [
+     "The same question several times, appointments and conversations are gone, reminder notes everywhere",
+     "Finding words falters, simpler words and shorter sentences",
+     "Withdrawal from hobbies and social contacts, low mood"
+    ],
+    "betreuung": [
+     "Support independence: calendar, notes, door signs, fixed routines",
+     "Take feelings seriously; do not quiz, do not correct",
+     "Sort out a lasting power of attorney (in Germany: Vorsorgevollmacht), an advance directive (in Germany: Patientenverfügung) and the person's wishes now, while the person can still do so themselves"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Stadien der Demenz (Broschüre) (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz (in German)",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    }
+   ]
+  },
+  {
+   "id": "stadium_mittel",
+   "name": "Moderate dementia",
+   "kurz": "Stage 2: help with simple everyday tasks",
+   "gruppe": "Course: the three stages",
+   "anim": "alzheimer",
+   "bilder": "stadium_mittel",
+   "stadium": 2,
+   "zahlen": "The mild and moderate stages together usually last 2 to 10 years (alz.org, Brain Tour Teil 2).",
+   "regionen": [
+    "hippocampus",
+    "schlaefenlappen",
+    "scheitellappen"
+   ],
+   "mit": [
+    "stirnlappen",
+    "sprachzentren"
+   ],
+   "text": {
+    "was": "The problems are so marked that even simple everyday tasks need help: washing, dressing, using the toilet, eating and drinking. Old memories fade, close relatives are no longer reliably named, the sense of time and place is lost, speech becomes unclear and poor in content. Living independently is no longer possible.",
+    "wie": "The decline has reached the temporal and parietal lobes: the areas of the cortex for speech, understanding language and the sense of space (alz.org). The brain shrinks visibly. There are also marked changes in behaviour: lack of drive, restlessness, irritability, sometimes aggression, less often delusions or hallucinations. Incontinence and seizures can also occur.",
+    "warum": "Certain abilities last surprisingly long: songs, music, poems, familiar things done with the hands, the feel for mood and tone. A sensitive approach, reminiscence therapy and music therapy, and physical activity ease the symptoms and improve well-being.",
+    "erkennen": [
+     "Clothes put on the wrong way round, cutlery no longer used properly",
+     "Gets lost in familiar surroundings, does not know the time of day or the date",
+     "Restlessness, wandering off, irritability, day and night reversed"
+    ],
+    "betreuung": [
+     "Show the movements and do them alongside the person instead of explaining, one thing at a time",
+     "Reach through feeling and music what can no longer be reached through words",
+     "Protection against wandering off, trip hazards, continence care: make everyday life safe"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Stadien der Demenz (Broschüre) (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz (in German)",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    }
+   ]
+  },
+  {
+   "id": "stadium_schwer",
+   "name": "Severe dementia",
+   "kurz": "Stage 3: completely dependent on care",
+   "gruppe": "Course: the three stages",
+   "anim": "alzheimer",
+   "bilder": "stadium_schwer",
+   "stadium": 3,
+   "zahlen": "The severe stage usually lasts 1 to 5 years (alz.org). Life expectancy after the diagnosis is about eight years on average (DAlzG).",
+   "regionen": [
+    "rindeGesamt",
+    "hippocampus"
+   ],
+   "mit": [
+    "hirnstamm"
+   ],
+   "text": {
+    "was": "In the severe stage, those affected are completely dependent on care. Communication through speech is no longer possible, family members are no longer recognised. Being confined to bed, stiffening of the limbs, swallowing problems, problems with nutrition and loss of control over bladder and bowel are common.",
+    "wie": "Almost the whole cortex is damaged and the cerebrum has shrunk markedly; the tissue has far fewer nerve cells and synapses than a healthy brain. The severe stage usually lasts 1 to 5 years. When the areas for swallowing and movement fail, the body becomes vulnerable to infections: the most common cause of death is pneumonia. Life expectancy after the diagnosis is about eight years on average, and the course varies greatly from case to case.",
+    "warum": "What remains is the awareness of closeness, touch, voice, music and smells. Care now means: well-being, freedom from pain, dignity. In this phase relatives need a particularly great deal of relief and support.",
+    "erkennen": [
+     "No words any more, but a response to voice and touch",
+     "Swallowing problems, coughing while eating, weight loss",
+     "Confined to bed, stiff joints, risk of pressure sores"
+    ],
+    "betreuung": [
+     "Reach the person through the senses: touch, a familiar voice, music, scents",
+     "Give food and drink safely, watch the swallowing, provide mouth care",
+     "Position, move, protect the skin; recognise pain from facial expression and restlessness"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Stadien der Demenz (Broschüre) (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz (in German)",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    }
+   ]
+  },
+  {
+   "id": "gruppe_vask",
+   "name": "Vascular dementias",
+   "kurz": "the group: blood vessels become blocked, tissue dies",
+   "gruppe": "Vascular (caused by the blood vessels)",
+   "anim": "vaskulaer",
+   "bilder": "gruppe_vask",
+   "istGruppe": true,
+   "gefaesse": true,
+   "zahlen": "About 20 to 30 out of 100 people with dementia (BMG). The second most common group after the neurodegenerative forms.",
+   "regionen": [
+    "infarktGross",
+    "infarktHerde",
+    "marklager"
+   ],
+   "mit": [],
+   "text": {
+    "was": "Vascular means caused by the blood vessels: brain tissue dies because it no longer receives blood. One large vessel becomes blocked (dementia after a stroke), or many small ones (multi-infarct dementia), or the finest vessels in the white matter thicken over years (Binswanger's disease). Vascular dementias are the second most common form and are often mixed with Alzheimer's.",
+    "wie": "The brain depends on one of the densest networks of blood vessels in the body: with every heartbeat, 20 to 25 percent of the blood goes to the brain, and its cells use about 20 percent of the oxygen and energy. The arteries are a tree that branches out over the whole surface and dips down into the depths. Where a branch becomes blocked, the area behind it is damaged or dies (Stiftung Gesundheitswissen). The underlying causes: arteriosclerosis, high blood pressure, diabetes, atrial fibrillation, smoking.",
+    "warum": "Unlike the neurodegenerative forms, it often begins suddenly and progresses in steps after each new event, with plateaus in between, and performance fluctuates markedly, even within a single day. There are physical signs as well: paralysis, numbness, walking problems.",
+    "erkennen": [
+     "Sudden onset, or a jump after a stroke",
+     "Stepwise course, strong fluctuations during the day",
+     "Neurological signs: on one side of the body, walking, speech; vascular risk factors in the medical history"
+    ],
+    "betreuung": [
+     "Every sudden deterioration is an emergency: call your local emergency number (112 in the EU)",
+     "Protecting the blood vessels is protecting against dementia: blood pressure, blood sugar, blood fats, physical activity, stopping smoking, prescribed medicines taken reliably (DAlzG)",
+     "Rehabilitation and speech and language therapy are worthwhile; improvements are possible"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Brain Tour, Part 1: Supply Lines",
+     "u": "https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour",
+     "von": "Alzheimer's Association (alz.org), Brain Tour"
+    },
+    {
+     "t": "Ratgeber Demenz, Kap. 1.2.1 Alzheimer-Demenz (in German)",
+     "u": "",
+     "von": "Bundesministerium für Gesundheit (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Schlaganfall (in German)",
+     "u": "https://www.gesundheitsinformation.de/schlaganfall.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Demenzformen (in German)",
+     "u": "https://www.wegweiser-demenz.de/wwd/medizinisches/demenzformen/weitere-demenzformen--180204",
+     "von": "Wegweiser Demenz (BMFSFJ)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "schlaganfall",
+   "name": "Dementia after a stroke",
+   "kurz": "vascular: one large area fails",
+   "gruppe": "Vascular (caused by the blood vessels)",
+   "anim": "vaskulaer",
+   "bilder": "dz_schlaganfall",
+   "gefaesse": true,
+   "zahlen": "Part of the vascular group (together 20 to 30 out of 100, BMG). Our sources do not say how much of this is accounted for by this subtype.",
+   "regionen": [
+    "infarktGross"
+   ],
+   "mit": [
+    "sprachzentren",
+    "bewegungsrinde"
+   ],
+   "text": {
+    "was": "Vascular dementias are caused by problems with blood supply; they are the second most common form (about one in five). After a major stroke, dementia can develop within six months (MSD Manual): the entire area supplied by one brain artery has died.",
+    "wie": "A clot blocks a brain artery (or a vessel bursts). Behind it the tissue receives no oxygen and dies. Which ability is lost depends solely on where the area lies: speech, movement of one side, vision, attention.",
+    "warum": "Unlike Alzheimer's, it begins suddenly and progresses in steps: after each further stroke it gets worse, and in between it stays stable. Memory problems are often less in the foreground than problems with speech and language, attention and drive, and mood fluctuates.",
+    "erkennen": [
+     "Sudden onset, often with paralysis, numbness, speech and language problems (BMG)",
+     "Stepwise course instead of gradual",
+     "Emotional outbursts that cannot be held back: crying or laughing for no reason (MSD Manual)"
+    ],
+    "betreuung": [
+     "Every new loss of function is an emergency: call your local emergency number (112 in the EU)",
+     "Lowering the risk continues to help: blood pressure, blood sugar, smoking, physical activity, medicines taken regularly",
+     "Support rehabilitation and speech and language therapy; progress is possible"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Schlaganfall (in German)",
+     "u": "https://www.gesundheitsinformation.de/schlaganfall.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Demenzformen (in German)",
+     "u": "https://www.wegweiser-demenz.de/wwd/medizinisches/demenzformen/weitere-demenzformen--180204",
+     "von": "Wegweiser Demenz (BMFSFJ)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka) (in German)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "multiinfarkt",
+   "name": "Multi-infarct dementia",
+   "kurz": "vascular: many small strokes",
+   "gruppe": "Vascular (caused by the blood vessels)",
+   "anim": "vaskulaer",
+   "bilder": "multiinfarkt",
+   "gefaesse": true,
+   "zahlen": "Part of the vascular group (together 20 to 30 out of 100, BMG). Our sources do not say how much of this is accounted for by this subtype.",
+   "regionen": [
+    "infarktHerde"
+   ],
+   "mit": [
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "In multi-infarct dementia, many small strokes add up, each one often unnoticed on its own. Bit by bit a patchwork of dead areas forms in the cortex and white matter, until the performance of the brain as a whole declines.",
+    "wie": "Clots or deposits block brain arteries; medium-sized vessels are affected, and each blockage leaves an infarct in the cortex (MSD Manual). The course advances in distinct steps. The underlying cause: arteriosclerosis, high blood pressure, diabetes, smoking, heart rhythm disorders.",
+    "warum": "The course is stepwise: deterioration in episodes, then a plateau. Which abilities suffer is a mixed picture, because the damaged spots are scattered. Mixed dementia with Alzheimer's is common.",
+    "erkennen": [
+     "Worse in episodes, stable in between",
+     "Scattered losses of function: sometimes speech, sometimes walking, sometimes attention",
+     "Known risk factors in the medical history: high blood pressure, atrial fibrillation, diabetes"
+    ],
+    "betreuung": [
+     "Treating the heart and circulation is treating the dementia: have blood pressure, blood sugar and heart rhythm brought under control by a doctor (DAlzG)",
+     "Have every new deterioration checked by a doctor",
+     "Physical activity, drinking fluids, stopping smoking: the progression can be slowed"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Vaskuläre Demenz (Vortrag, Video) (in German)",
+     "u": "",
+     "von": "Vortrag „Demenz: die vaskuläre Demenz“ (NotebookLM-Quelle des Kurses)"
+    },
+    {
+     "t": "Demenzformen (in German)",
+     "u": "https://www.wegweiser-demenz.de/wwd/medizinisches/demenzformen/weitere-demenzformen--180204",
+     "von": "Wegweiser Demenz (BMFSFJ)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka) (in German)",
+     "u": "",
+     "von": "Aubisoka"
+    }
+   ]
+  },
+  {
+   "id": "binswanger",
+   "name": "Binswanger's disease",
+   "kurz": "vascular: the white matter beneath the cortex",
+   "gruppe": "Vascular (caused by the blood vessels)",
+   "anim": "binswanger",
+   "gefaesse": true,
+   "zahlen": "Part of the vascular group (together 20 to 30 out of 100, BMG). Our sources do not say how much of this is accounted for by this subtype.",
+   "regionen": [
+    "marklager"
+   ],
+   "mit": [
+    "stirnlappen"
+   ],
+   "text": {
+    "was": "In Binswanger's disease (subcortical vascular dementia), the smallest vessels deep in the brain are damaged. It is not the cortex that is affected but the layer beneath it: the white matter, in which the long nerve fibres run with their insulating layer.",
+    "wie": "Decades of high blood pressure and arteriosclerosis thicken the fine arteries in the white matter. The fibres are poorly supplied, and nerve fibres and their insulating layer (myelin) are lost in scattered places (MSD Manual). On an MRI scan this shows up as damage to the white matter around the ventricles (MSD Manual).",
+    "warum": "Because it is the connections that suffer, not the cortex, everything becomes slow: thinking, drive, walking. Typical are walking problems and falls, problems holding urine, speech and language problems and lack of drive (Stiftung Gesundheitswissen, MSD Manual), while memory is less noticeable at first.",
+    "erkennen": [
+     "Unsteady walk, falls",
+     "Early bladder weakness, emotional outbursts, slowed thinking",
+     "Long history of high blood pressure"
+    ],
+    "betreuung": [
+     "Blood pressure is the lever: medicines taken reliably, accompany the person to check-ups",
+     "Make walking safe (wheeled walking frame, clear paths), plan trips to the toilet",
+     "Accept the slowing down: give time, do not rush, break tasks into small steps"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Vaskuläre Demenz (Vortrag, Video) (in German)",
+     "u": "",
+     "von": "Vortrag „Demenz: die vaskuläre Demenz“ (NotebookLM-Quelle des Kurses)"
+    },
+    {
+     "t": "Bluthochdruck (in German)",
+     "u": "https://www.gesundheitsinformation.de/bluthochdruck.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    },
+    {
+     "t": "Vaskuläre Demenz (Binswanger, Multiinfarkt, nach Schlaganfall), Stand Februar 2025 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/delir-und-demenz/vaskul%C3%A4re-demenz",
+     "von": "MSD Manual, Profi-Ausgabe"
+    }
+   ]
+  },
+  {
+   "id": "gruppe_sek",
+   "name": "Secondary dementias",
+   "kurz": "the group: result of another illness, partly treatable",
+   "gruppe": "Secondary (result of other causes)",
+   "anim": "korsakow",
+   "bilder": "gruppe_sek",
+   "istGruppe": true,
+   "zahlen": "About 10 out of 100 of all dementias (BMG). Some are treatable, but in fewer than 2 out of 100 of all dementias can the cause really be removed (DAlzG).",
+   "regionen": [
+    "zwischenhirn",
+    "hippocampus"
+   ],
+   "mit": [
+    "rindeGesamt"
+   ],
+   "text": {
+    "was": "Secondary means: the dementia is the result of another illness or of a deficiency. In this tool, Korsakoff syndrome (vitamin B1 deficiency, mostly due to alcohol) stands for this group. Delirium must be distinguished from it, the acute state of confusion with a physical cause: it is not a form of dementia but is easily mistaken for one (DAlzG). Severe depression can also look like dementia.",
+    "wie": "The nerve cells are not diseased in themselves but are disturbed from outside: a deficiency, a poison, a metabolic disorder or an acute illness throws them out of rhythm. If the cause is recognised and treated, the condition can improve or at least not get any worse.",
+    "warum": "That is exactly why the diagnosis is so important: it can uncover a treatable cause. Delirium, for example, develops acutely, fluctuates strongly over the day and is in principle treatable; it is easily mistaken for dementia, or it comes on top of a dementia.",
+    "erkennen": [
+     "Onset rapid or linked to an event: infection, hospital stay, new medicine, fall",
+     "Alertness and attention fluctuate strongly over the day (delirium)",
+     "Medical history: alcohol, malnutrition, many medicines"
+    ],
+    "betreuung": [
+     "Have every new episode of confusion checked by a doctor; do not dismiss it as “just dementia”",
+     "Keep an eye on fluids, food, vitamins and the medication plan",
+     "After the cause has been treated: actively encourage whatever comes back"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Demenz – das Wichtigste: Bedeutung der Diagnose, Delir (Broschüre) (in German)",
+     "u": "",
+     "von": "Deutsche Alzheimer Gesellschaft (Kursmaterial Modul 9)"
+    },
+    {
+     "t": "Infoblatt 1: Die Häufigkeit von Demenzerkrankungen (in German)",
+     "u": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt1_haeufigkeit_demenzerkrankungen_dalzg.pdf",
+     "von": "Deutsche Alzheimer Gesellschaft (Infoblatt)"
+    }
+   ]
+  },
+  {
+   "id": "korsakow",
+   "name": "Korsakoff syndrome",
+   "kurz": "secondary: vitamin B1 deficiency, mostly alcohol",
+   "gruppe": "Secondary (result of other causes)",
+   "anim": "korsakow",
+   "zahlen": "Belongs to the secondary forms (together about 10 out of 100, BMG). Around 8 out of 10 people with untreated Wernicke encephalopathy develop Korsakoff syndrome (MSD Manual).",
+   "regionen": [
+    "zwischenhirn",
+    "hippocampus"
+   ],
+   "mit": [
+    "kleinhirn"
+   ],
+   "text": {
+    "was": "Korsakoff syndrome is a secondary dementia: the cause is a severe lack of vitamin B1 (thiamine), mostly due to years of alcohol use with an unbalanced diet, less often due to stomach operations, starvation or other malnutrition (MSD Manual). Alcohol itself is not the direct cause; the vitamin deficiency is.",
+    "wie": "Without vitamin B1, cells die in the diencephalon, above all in the mammillary bodies and the thalamus, and also in midline structures of the cerebellum (MSD Manual); these are memory structures that work together with the hippocampus. Before this there is often an acute phase (Wernicke encephalopathy) with confusion, eye movement problems and unsteady walking, which can be treated with high-dose vitamin B1. If that comes too late, the end state remains.",
+    "warum": "New things are no longer stored: what happened five minutes ago is gone, while things from long ago are preserved. That is exactly why those affected often seem completely normal in conversation, can keep up social contacts and talk coherently, even though they do not remember the last few minutes. They fill the gaps, without meaning to, with made-up stories (confabulation). Despite treatment, the symptoms mostly persist and do not subside (MSD Manual).",
+    "erkennen": [
+     "Ability to retain new things almost nil, old memories intact",
+     "Made-up but convincingly told stories to fill the gaps",
+     "Unsteady, stumbling walk, alcohol in the medical history"
+    ],
+    "betreuung": [
+     "Make sure of vitamin B1 and nutrition, support abstinence from alcohol: the condition can stabilise",
+     "Do not treat confabulations as lies; calmly set the facts right without shaming the person",
+     "Fixed structure, notes, repetition: familiar things carry everyday life"
+    ]
+   },
+   "quellen": [
+    {
+     "t": "Wernicke-Korsakoff-Syndrom (in German)",
+     "u": "https://www.msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/wernicke-korsakoff-syndrom",
+     "von": "MSD Manual, Ausgabe für Patienten"
+    },
+    {
+     "t": "Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022 (in German)",
+     "u": "https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke",
+     "von": "MSD Manual, Profi-Ausgabe"
+    },
+    {
+     "t": "Alkohol: Folgen für die Gesundheit (in German)",
+     "u": "https://www.gesundheitsinformation.de/alkohol.html",
+     "von": "gesundheitsinformation.de (IQWiG)"
+    }
+   ]
+  }
+ ],
+ "gruppen": [
+  "Overview of the forms",
+  "Neurodegenerative",
+  "Course: the three stages",
+  "Vascular (caused by the blood vessels)",
+  "Secondary (result of other causes)"
+ ],
+ "namen": {
+  "stirnlappen": "Frontal lobe",
+  "scheitellappen": "Parietal lobe",
+  "schlaefenlappen": "Temporal lobe",
+  "hinterhauptslappen": "Occipital lobe",
+  "hippocampus": "Hippocampus",
+  "kleinhirn": "Cerebellum",
+  "hirnstamm": "Brainstem",
+  "sprachzentren": "Language centres (left)",
+  "bewegungsrinde": "Motor cortex",
+  "schwarzeSubstanz": "Substantia nigra",
+  "marklager": "White matter",
+  "zwischenhirn": "Diencephalon (thalamus, mammillary bodies)",
+  "rindeGesamt": "Entire cerebral cortex",
+  "infarktHerde": "Many small infarcts",
+  "infarktGross": "Stroke area",
+  "sehrinde": "Visual cortex"
+ }
+}

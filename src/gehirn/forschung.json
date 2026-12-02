@@ -1,0 +1,74 @@
+{
+  "_hinweis": "Neuer Eintrag vom 02.12.2026 (nicht aus der alten geprüften Fassung). Jede Aussage steht in einer der Quellen unten, gelesen am 02.12.2026.",
+  "gruppe": "Forschung und Behandlung",
+  "eintraege": [
+    {
+      "id": "forschung",
+      "name": "Forschung: früher, heute, morgen",
+      "kurz": "warum Amyloid allein nicht reichte und woran Coburg arbeitet",
+      "art": "forschung",
+      "regionen": [
+        "hippocampus",
+        "schlaefenlappen"
+      ],
+      "mit": [
+        "rindeGesamt"
+      ],
+      "zeigt": "alzheimer",
+      "text": {
+        "was": "Lange galt: Wer die Amyloid-Plaques entfernt, hält die Krankheit auf. Über viele Jahre wurden Wirkstoffe gegen Beta-Amyloid entwickelt und in Studien geprüft. Sie erzielten kaum konkrete Behandlungserfolge (Alzheimer Forschung Initiative). Der Erklärfilm der Alzheimer Forschung Initiative von 2013 hält diesen Stand fest: Therapieansätze zum Abbau der Plaques seien in klinischen Studien mehrfach gescheitert. Behandeln ließen sich lange nur die Symptome (Hochschule Coburg).",
+        "wie": "Seit 2025 sind in der EU zwei Antikörper gegen Amyloid zugelassen: Lecanemab und Donanemab. Sie bauen Ablagerungen ab und kommen nur im Frühstadium infrage. In den Studien verlangsamte sich das Fortschreiten um etwa 30 Prozent (DGPPN und DGN). Der Effekt ist nicht so deutlich wie erhofft, die Mittel sind teuer, haben Nebenwirkungen und müssen sehr früh gegeben werden (Hochschule Coburg). Der Gemeinsame Bundesausschuss sah im Februar 2026 für Lecanemab keinen Zusatznutzen. Heilen kann keines der Mittel.",
+        "warum": "Weil Amyloid allein nicht die Lösung brachte, rückt das zweite Eiweiß in den Blick: Tau. Seine krankhaften Veränderungen passen besser zum Verlauf der Krankheit (Alzheimer Forschung Initiative). An der Hochschule Coburg sucht die Arbeitsgruppe von Professorin Susanne Aileen Funke nach kleinen Eiweißwirkstoffen, sogenannten Peptiden, die sich an Tau heften und verhindern, dass es verklumpt. Gefunden wurden sie mit dem Phagen-Display-Verfahren. Phagen sind Viren, die nur Bakterien befallen. Im Labor trägt jeder Phage ein anderes Eiweißstück auf seiner Hülle, und herausgefischt werden die, die am Tau haften bleiben. Die Phagen sind also das Suchwerkzeug, nicht das Medikament. Zwei Peptide docken an den entscheidenden Stellen des Tau-Proteins an. Im Reagenzglas und in ersten Zellkulturen hemmen sie die giftige Verklumpung (Hochschule Coburg, Mai 2024).",
+        "erkennen": [
+          "Versuche am Menschen gibt es mit den Coburger Peptiden noch nicht. Neuere veröffentlichte Ergebnisse als die von 2024 liegen nicht vor (Stand der Recherche: Dezember 2026)",
+          "Es ist angewandte Grundlagenforschung, noch weit entfernt von einem Medikament. Wird eines daraus, dauert das nach Einschätzung der Forscherin noch zehn bis fünfzehn Jahre",
+          "Als Nächstes geplant: Tests an Mäusen mit Alzheimer-Veränderungen und Partner für die Weiterentwicklung",
+          "Was im Reagenzglas gelingt, muss im Gehirn eines Menschen nicht genauso ablaufen",
+          "Auch anderswo rückt Tau in den Blick: Im Jahr 2026 wurden Daten zu einem Wirkstoff vorgestellt, der die Bildung von Tau drosselt. Das Hauptziel der Studie wurde verfehlt, einzelne Messwerte fielen günstig aus. Erst eine große Studie kann zeigen, ob das trägt"
+        ],
+        "betreuung": [
+          "Keine falschen Hoffnungen wecken: Ein heilendes Medikament gibt es bisher nicht",
+          "Angehörige fragen oft nach neuen Mitteln. Die Antikörper kommen nur im Frühstadium und nur für einen Teil der Betroffenen infrage. Die Entscheidung gehört in die fachärztliche Praxis",
+          "Was heute hilft, ist bekannt: ein einfühlsamer Umgang, Bewegung, Musik und Erinnerungsarbeit. Das wirkt in jedem Stadium"
+        ]
+      },
+      "quellen": [
+        {
+          "t": "Aufbruchstimmung in der Alzheimer-Forschung (17.05.2024)",
+          "u": "https://www.hs-coburg.de/news/aufbruchstimmung-in-der-alzheimer-forschung/",
+          "von": "Hochschule Coburg"
+        },
+        {
+          "t": "Das Tau-Protein als therapeutisches Ziel (Projektdatenbank)",
+          "u": "https://www.alzheimer-forschung.de/forschung/forschungsprojekte/projektdatenbank/projekt/das-tau-protein-als-therapeutisches-ziel/",
+          "von": "Alzheimer Forschung Initiative e.V."
+        },
+        {
+          "t": "Selection of tau monomer specific peptides as a potential therapeutic approach (Forschungsprojekt)",
+          "u": "https://forschung.hs-coburg.de/de/forschungsprojekt/498-alzheimer",
+          "von": "Hochschule Coburg"
+        },
+        {
+          "t": "Potent Tau Aggregation Inhibitor D-Peptides Selected against Tau-Repeat 2 Using Mirror Image Phage Display (2021)",
+          "u": "https://pubmed.ncbi.nlm.nih.gov/34375027/",
+          "von": "Malhis et al., Hochschule Coburg"
+        },
+        {
+          "t": "Demenzen: Aktualisierte S3-Leitlinie ordnet neue Antikörpertherapien ein (09.03.2026)",
+          "u": "https://www.dgppn.de/presse/pressemitteilungen/pressemitteilungen-2026/demenzen-aktualisierte-s3-leitlinie-ordnet-neue-antikoerpertherapien-ein.html",
+          "von": "DGPPN und DGN"
+        },
+        {
+          "t": "Alzheimer: Eine dreidimensionale Entdeckungsreise (Film, 2013)",
+          "u": "https://www.youtube.com/watch?v=paquj8hSdpc",
+          "von": "Alzheimer Forschung Initiative e.V."
+        },
+        {
+          "t": "Alzheimer's drug targets tau protein in promising clinical trial (25.11.2026)",
+          "u": "https://medicalxpress.com/news/2026-11-alzheimer-drug-tau-protein-clinical.html",
+          "von": "The Conversation, über Medical Xpress"
+        }
+      ]
+    }
+  ]
+}
