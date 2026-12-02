@@ -154,11 +154,12 @@ export function baueZelle() {
     return p;
   });
   const grau = new THREE.Color(FARBE.tot), rosa = new THREE.Color(FARBE.zelle);
-  // Ankerpunkte für die Beschriftung auf der Bühne (an der linken Zelle, die als erste betroffen ist)
+  // Ankerpunkte für die Beschriftung: genau auf der gemeinten Stelle (linke Zelle, sie ist als erste betroffen).
+  // Das Schild steht daneben, ein Ring markiert die Stelle (kern/zeiger.js).
   const anker = {
-    plaque: plaques[0].position.clone().add(new THREE.Vector3(0, 0.08, 0)),
-    tau: orte[0].clone().add(new THREE.Vector3(0, 0.17, 0)),
-    verbindung: orte[0].clone().lerp(orte[1], 0.66).add(new THREE.Vector3(0, 0.03, 0)),
+    plaque: plaques[0].position.clone(),
+    tau: orte[0].clone(),
+    verbindung: orte[0].clone().lerp(orte[1], 0.66),
   };
   const stand = { plaque: false, tau: false, verbindung: false };
 
@@ -189,5 +190,7 @@ export function baueZelle() {
     return stand;
   }
   setze({});
-  return { gruppe, setze, anker, stand };
+  // Zellkörper und Plaques sollen unter keinem Schild verschwinden
+  const meide = [...orte.map((o) => ({ punkt: o, radius: 0.2 })), ...plaques.map((p) => ({ punkt: p.position, radius: 0.1 }))];
+  return { gruppe, setze, anker, stand, meide };
 }

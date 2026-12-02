@@ -64,8 +64,14 @@ button{font:inherit;color:inherit}
 .werkzeug{position:absolute;top:8px;right:8px;z-index:3;display:flex;flex-direction:column;gap:6px}
 .werkzeug .kn{background:color-mix(in srgb,var(--flaeche) 86%,transparent);border-color:var(--linie);backdrop-filter:blur(8px)}
 .werkzeug .kn[aria-pressed="true"]{background:var(--akzent)}
-.etikett{position:absolute;left:0;top:0;z-index:2;pointer-events:none;padding:5px 12px;border-radius:999px;background:var(--tinte);color:var(--grund);font-weight:600;font-size:.85rem;
-  max-width:min(78%,320px);white-space:normal;text-align:center;line-height:1.25;box-shadow:var(--weich)}
+/* Beschriftung: Schild in der Hausfarbe NEBEN dem Modell, Linie und Ring zeigen auf die Stelle (kern/zeiger.js setzt die Lage) */
+.etikett{position:absolute;left:0;top:0;z-index:2;pointer-events:none;padding:6px 12px;border-radius:12px;background:var(--akzent);color:#fff;font-weight:700;font-size:.85rem;
+  width:max-content;max-width:min(46%,260px);white-space:normal;text-align:center;text-wrap:balance;line-height:1.25;box-shadow:var(--weich);will-change:transform}
+@media (max-width:480px){.etikett{font-size:.8rem;padding:5px 10px;max-width:min(44%,180px)}}
+.zeiger-bild{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}
+.zeiger-hof{fill:none;stroke:#fff;stroke-opacity:.92;stroke-width:5.5;stroke-linecap:round}
+.zeiger-linie{fill:none;stroke:var(--akzent);stroke-width:2.25;stroke-linecap:round}
+.zeiger-ring{fill:rgba(255,255,255,.3);stroke:var(--akzent);stroke-width:2.5}
 .buehne-tipp{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:2;display:flex;gap:8px;align-items:center;width:max-content;max-width:calc(100% - 20px);
   padding:8px 14px;border-radius:14px;background:color-mix(in srgb,var(--flaeche) 90%,transparent);border:1px solid var(--linie);font-size:.82rem;color:var(--leise);line-height:1.3;pointer-events:none}
 .legende{position:absolute;left:8px;bottom:8px;z-index:2;display:flex;flex-direction:column;gap:3px;padding:6px 10px;border-radius:12px;font-size:.74rem;line-height:1.2;color:var(--tinte);
@@ -135,6 +141,31 @@ button{font:inherit;color:inherit}
 .eintrag-text span{font-size:.84rem;color:var(--leise)}
 .eintrag .ic{color:var(--leise);width:18px;height:18px}
 .eintrag-marke{width:12px;height:36px;border-radius:6px;flex:none}
+/* Auswahlmenü (kern/auswahl.js): Zu sehen ist nur der aktive Eintrag, die Liste klappt darunter auf.
+   Solange sie offen ist, tritt alles darunter zurück: so reicht der Platz auch im niedrigen Blatt am Handy. */
+.wahl{margin:6px 0 14px}
+.wahl-kopf{margin:0;font:inherit;letter-spacing:0}
+.wahl-kn{display:flex;align-items:center;gap:10px;width:100%;min-height:62px;padding:8px 10px 8px 14px;border:1.5px solid var(--akzent);border-radius:16px;
+  background:color-mix(in srgb,var(--akzent) 8%,var(--flaeche));text-align:left;cursor:pointer;transition:background .15s}
+.wahl-kn:hover{background:color-mix(in srgb,var(--akzent) 13%,var(--flaeche))}
+.wahl-kn:focus-visible,.wahl-punkt:focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
+.wahl-text{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.wahl-art{font-family:var(--ui);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--akzent)}
+.wahl-name{font-family:var(--titel);font-weight:600;font-size:1.2rem;letter-spacing:-.01em;overflow-wrap:anywhere}
+.wahl-unter{font-family:var(--ui);font-size:.86rem;font-weight:400;color:var(--leise)}
+.wahl-kn>.ic{flex:none;width:36px;height:36px;padding:8px;border-radius:50%;background:var(--akzent);color:#fff;transition:transform .2s}
+.wahl.offen .wahl-kn>.ic{transform:rotate(180deg)}
+.wahl-liste{margin-top:6px;padding:2px 6px 8px;border:1px solid var(--linie);border-radius:16px;background:var(--flaeche);box-shadow:var(--weich)}
+.wahl-gt{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--leise);font-weight:700;margin:12px 8px 4px}
+.wahl-punkt{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:6px 10px;border:0;border-radius:12px;background:transparent;text-align:left;cursor:pointer}
+.wahl-punkt:hover{background:color-mix(in srgb,var(--akzent) 9%,transparent)}
+.wahl-punkt[aria-selected="true"]{background:color-mix(in srgb,var(--akzent) 15%,transparent)}
+.wahl-ptext{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.wahl-ptext b{font-family:var(--titel);font-weight:600;font-size:.97rem}
+.wahl-ptext span{font-size:.84rem;color:var(--leise)}
+.wahl-punkt>.ic{flex:none;width:20px;height:20px;color:var(--akzent);visibility:hidden}
+.wahl-punkt[aria-selected="true"]>.ic{visibility:visible}
+.wahl.offen~*{display:none!important}
 .detail-kopf{margin-bottom:10px}
 .detail-kopf h2{font-size:1.3rem;font-weight:600;margin-top:2px}
 .detail-unter{color:var(--leise);margin:.2em 0 0}
@@ -218,7 +249,7 @@ button{font:inherit;color:inherit}
 .teiler-griff{position:absolute;left:-22px;top:62px;width:44px;height:44px;padding:0;border-radius:50%;border:2px solid #fff;background:var(--akzent);color:#fff;
   display:flex;align-items:center;justify-content:center;cursor:ew-resize;touch-action:none;pointer-events:auto;box-shadow:var(--weich)}
 .teiler-griff:focus-visible{outline:3px solid var(--akzent);outline-offset:3px}
-.teiler-seite{position:absolute;top:72px;padding:3px 10px;border-radius:999px;background:var(--tinte);color:var(--grund);font-size:.76rem;font-weight:700;line-height:1.35;white-space:nowrap}
+.teiler-seite{position:absolute;top:72px;padding:3px 10px;border-radius:999px;background:var(--akzent);color:#fff;font-size:.76rem;font-weight:700;line-height:1.35;white-space:nowrap}
 .teiler-links{right:30px}.teiler-rechts{left:30px}
 .teiler[data-rand="links"] .teiler-links,.teiler[data-rand="rechts"] .teiler-rechts{display:none}
 #app.vergleich .toast{top:118px}
@@ -226,9 +257,7 @@ button{font:inherit;color:inherit}
 /* Blick in die Zelle (Symbolbild): eigene Leiste, Beschriftungen mit Zeiger, warmer Grund wie unter dem Mikroskop */
 .zell-leiste{align-items:center;padding-right:14px;max-width:calc(100% - 68px)}
 .zell-titel{min-width:0;padding-left:4px;font-weight:700;font-size:.86rem;line-height:1.2}
-.zell-marke{padding:3px 10px;font-size:.74rem;white-space:nowrap;max-width:none}
-.zell-marke::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:9px;margin-left:-1px;background:var(--tinte)}
-.zell-marke::before{content:"";position:absolute;left:50%;top:calc(100% + 7px);width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--tinte)}
+.zell-marke{padding:4px 10px;font-size:.78rem;white-space:nowrap;max-width:none}
 #app.zelle .buehne-rahmen{background:radial-gradient(95% 80% at 50% 46%,#ffffff 0%,#e6edf1 56%,#c5d2da 100%)}
 :root[data-thema="nacht"] #app.zelle .buehne-rahmen{background:radial-gradient(95% 80% at 50% 46%,#2b3944 0%,#17212a 58%,#0a0f14 100%)}
 .kn-zelle{width:100%;margin:.2em 0 .5em;border-color:var(--akzent);color:var(--akzent)}
