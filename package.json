@@ -1,6 +1,6 @@
 {
   "name": "3d-brain-dementia",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "private": true,
   "description": "A free, interactive 3D brain that shows the forms of dementia and how they progress over time.",
   "license": "(MIT AND CC-BY-SA-4.0)",

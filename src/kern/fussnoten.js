@@ -62,6 +62,8 @@ export function fussnoten(eigene, gemeinsam, praefix) {
   function springe(e, n) {
     e.preventDefault();
     const z = document.getElementById(praefix + '-' + n);
+    const zu = z && z.closest('details');
+    if (zu) zu.open = true;   // am Handy ist das Verzeichnis eingeklappt: der Sprung öffnet es
     if (z) { z.scrollIntoView({ behavior: 'smooth', block: 'center' }); z.classList.add('fn-ziel'); setTimeout(() => z.classList.remove('fn-ziel'), 1600); }
   }
 
@@ -111,7 +113,11 @@ export function fussnoten(eigene, gemeinsam, praefix) {
       el('span.fn-von', {}, document.createTextNode((q.von || '') + (q.von ? ': ' : ''))),
       q.u ? el('a', { href: q.u, target: '_blank', rel: 'noopener noreferrer' }, document.createTextNode(q.t || q.u)) : document.createTextNode(q.t || ''),
       q.u ? el('span.fn-url', {}, document.createTextNode(' ' + q.u.replace(/^https?:\/\//, '').replace(/\/$/, ''))) : null)));
-    block.replaceChildren(el('h3', {}, icon('buch'), 'Quellen und Fußnoten'), ol);
+    // Am Handy hochkant eingeklappt (die Liste ist oft länger als der Text), quer und am Rechner offen. Der Stand bleibt beim Neuzeichnen.
+    const offenJetzt = block.dataset.offen ? block.dataset.offen === '1' : !matchMedia('(max-width:599px), (max-aspect-ratio:5/4)').matches;
+    const auf = el('details.fn-auf', { open: offenJetzt, ontoggle: () => { block.dataset.offen = auf.open ? '1' : '0'; } },
+      el('summary', {}, el('h3', {}, icon('buch'), el('span', { text: 'Quellen und Fußnoten' }), el('span.fn-zahl', {}, document.createTextNode(String(liste.length))), icon('runter'))), ol);
+    block.replaceChildren(auf);
   }
   function nimmStill(q) { const s = schluessel(q); if (!nummer.has(s)) { liste.push(q); nummer.set(s, liste.length); } }
   /** Das Verzeichnis. Es zeichnet sich neu, wenn später weitere Fußnoten dazukommen (Zeitraffer). */

@@ -242,6 +242,15 @@ sup.fn a{color:var(--akzent);text-decoration:none;font-weight:800;padding:0 1px}
 sup.fn a:hover,sup.fn a:focus-visible{text-decoration:underline}
 .fn-komma{color:var(--leise)}
 .fn-block h3{font-size:.95rem}
+.fn-auf>summary{list-style:none;cursor:pointer;display:flex;align-items:center;min-height:44px;margin:0 -6px;padding:0 6px;border-radius:10px}
+.fn-auf>summary::-webkit-details-marker{display:none}
+.fn-auf>summary:focus-visible{outline:3px solid var(--akzent);outline-offset:-3px}
+.fn-auf>summary h3{flex:1;margin:0}
+.fn-auf>summary h3>span:not(.ic):not(.fn-zahl){flex:none}
+.abs.fn-block h3>span.fn-zahl,.fn-zahl{flex:none;min-width:24px;padding:1px 8px;border-radius:999px;background:var(--grund);color:var(--leise);font-size:.78rem;font-weight:700;text-align:center;font-family:var(--ui)}
+.fn-auf>summary h3 .ic:last-child{margin-left:auto;width:20px;height:20px;color:var(--leise);transition:transform .2s}
+.fn-auf[open]>summary h3 .ic:last-child{transform:rotate(180deg)}
+.fn-auf[open]>summary{margin-bottom:4px}
 .fn-liste{margin:0;padding-left:1.7em;font-size:.84rem;line-height:1.45;color:var(--leise)}
 .fn-liste li{margin:.35em 0;padding:2px 4px;border-radius:6px;transition:background .3s}
 .fn-liste li.fn-ziel{background:color-mix(in srgb,var(--akzent) 16%,transparent)}
