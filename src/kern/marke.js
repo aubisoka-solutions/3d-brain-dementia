@@ -7,8 +7,10 @@ export function marke() {
   const m = window.VL3D_MARKE;
   if (!m || !Array.isArray(m.logos) || !m.logos.length) return { ecke: null, laden: null };
   // mass: Höhe eines Logos im Verhältnis zu den anderen (eine Wortmarke ohne Unterzeile wirkt sonst zu groß)
-  const bilder = (klasse, mitLink) => m.logos.map((l) => {
-    const bild = el('img.' + klasse, { src: l.bild, alt: l.name, style: '--mass:' + (l.mass || 1) });
+  // kurz: Fassung ohne Unterzeile für die kleine Ecke auf der Bühne (die Unterzeile wäre dort nicht lesbar)
+  const bilder = (klasse, mitLink, kurz) => m.logos.map((l) => {
+    const nimmKurz = kurz && l.kurz;
+    const bild = el('img.' + klasse, { src: nimmKurz ? l.kurz : l.bild, alt: l.name, style: '--mass:' + (nimmKurz ? (l.massKurz || 0.8) : (l.mass || 1)) });
     return mitLink && l.link ? el('a.marke-link', { href: l.link, target: '_blank', rel: 'noopener noreferrer' }, bild) : bild;
   });
   const verweis = (adresse, text) => el('a', { href: adresse, target: '_blank', rel: 'noopener noreferrer' }, document.createTextNode(text));
@@ -26,7 +28,7 @@ export function marke() {
     ]);
   }
   return {
-    ecke: el('button.marke-ecke', { type: 'button', 'aria-label': 'Über dieses Werkzeug', title: 'Über dieses Werkzeug', onclick: zeige }, bilder('marke-logo', false)),
+    ecke: el('button.marke-ecke', { type: 'button', 'aria-label': 'Über dieses Werkzeug', title: 'Über dieses Werkzeug', onclick: zeige }, bilder('marke-logo', false, true)),
     laden: el('div.marke-laden', {}, bilder('marke-logo-gross', false)),
     zeige,
   };

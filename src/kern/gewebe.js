@@ -58,6 +58,7 @@ export function gewebe(opt = {}) {
     uBlass: { value: 0 },
     uKorn: { value: opt.korn ?? 1 },
     uRausch: { value: rauschTextur() },
+    uTeil: { value: new THREE.Vector2(0, 0) },   // Vergleich: x = Trennlinie in Bildpunkten des Zeichenpuffers, y = 0 aus, +1 nur rechts davon, -1 nur links davon
   };
   m.userData.u = u;
   const gepackt = new Float32Array(MAX_REG * 4);
@@ -119,8 +120,10 @@ uniform float uBlass;
 uniform vec4 uHerd[${MAX_HERDE}];
 uniform float uHerdAn[${MAX_HERDE}];
 uniform float uKorn;
-uniform sampler2D uRausch;`)
+uniform sampler2D uRausch;
+uniform vec2 uTeil;`)
       .replace('#include <color_fragment>', `#include <color_fragment>
+if (uTeil.y != 0.0 && (gl_FragCoord.x - uTeil.x) * uTeil.y < 0.0) discard;
 if (vWeg > 0.5) discard;
 // Glas: die Zwischenwände der Windungen gar nicht erst berechnen (sonst viele unsichtbare Lagen je Bildpunkt)
 if (uGlas > 0.5 && vAo < 0.3 && vGlut < 0.01 && vSchaden < 0.01) discard;
@@ -195,6 +198,12 @@ export function schnitt(material, ebene) {
   material.needsUpdate = true;
 }
 
+/** Vergleich: Das Material zeichnet nur noch auf einer Seite der Trennlinie. Mehrere Materialien teilen sich denselben Vektor. */
+export function teile(material, vektor) {
+  const u = material.userData.u || material.uniforms;
+  u.uTeil.value = vektor;
+}
+
 /** Punktwolke für Eiweiß-Ablagerungen (Symbolbild). Wandert mit dem Schwund der Rinde mit. */
 export function punkteMaterial(farbe, groesse) {
   return new THREE.ShaderMaterial({
@@ -206,6 +215,7 @@ export function punkteMaterial(farbe, groesse) {
       uVerzug: { value: new Float32Array(MAX_REG) },
       uSchwund: { value: 0.02 },
       uPixel: { value: 1 },
+      uTeil: { value: new THREE.Vector2(0, 0) },
     },
     vertexShader: `
 attribute float aReg;
@@ -229,8 +239,10 @@ void main() {
 }`,
     fragmentShader: `
 uniform vec3 uFarbe;
+uniform vec2 uTeil;
 varying float vDa;
 void main() {
+  if (uTeil.y != 0.0 && (gl_FragCoord.x - uTeil.x) * uTeil.y < 0.0) discard;
   vec2 q = gl_PointCoord - 0.5;
   float d = length(q);
   if (d > 0.5 || vDa < 0.01) discard;

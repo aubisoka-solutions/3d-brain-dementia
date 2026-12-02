@@ -32,6 +32,11 @@ und Websites.
   Lewy-Körperchen-Demenz, Schlaganfall, Multiinfarkt-Demenz, Morbus Binswanger, Korsakow-Syndrom und Mischform.
   Die betroffenen Bereiche verblassen und schrumpfen mit den Monaten. Die Zeitachsen sind Beispielverläufe
   innerhalb der Spannen, die die Quellen nennen, und so sind sie auch beschriftet.
+- **Gesund neben erkrankt.** Ein Knopf teilt das Bild: links das gesunde Gehirn, rechts der Stand im Verlauf.
+  Den Griff zieht ihr hin und her, in jeder Ansicht.
+- **Blick in die Zelle.** Bei der Alzheimer-Krankheit und der Mischform folgt ein Symbolbild aus drei Nervenzellen
+  dem Monatsbalken: Amyloid-Plaques zwischen den Zellen, Tau-Fadenknäuel in den Zellen, Verbindungen, die reißen,
+  Zellen, die sterben. Es ist als Symbolbild gekennzeichnet und nicht maßstabsgetreu.
 - **Verständliche Texte für die Betreuung.** Zu jeder Form: Was ist das, wie entsteht es, warum schadet es,
   woran erkenne ich es und was hilft im Alltag. Dazu sieben Hirnbereiche und eine Führung in zehn Schritten.
 - **Forschung, ehrlich erzählt.** Ein Eintrag erklärt, was man früher versucht hat, was es heute gibt und woran

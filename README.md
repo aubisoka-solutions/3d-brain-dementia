@@ -31,6 +31,11 @@ talks, courses for family carers, training for care staff, information stands an
   dementia, dementia with Lewy bodies, stroke, multi-infarct dementia, Binswanger's disease, Korsakoff syndrome
   and mixed dementia. The affected regions fade and shrink as the months pass. The time axes are example
   courses within the ranges given by the sources, and they are labelled as such.
+- **Healthy next to affected.** One button splits the picture: on the left the healthy brain, on the right the
+  stage in the course of the disease. Drag the handle to compare, in every view.
+- **A look inside the cell.** For Alzheimer's disease and mixed dementia, a symbolic picture of three nerve cells
+  follows the month bar: amyloid plaques between the cells, tau tangles inside them, connections that break,
+  cells that die. It is marked as a symbolic picture and not to scale.
 - **Plain texts for carers.** For each form: what it is, how it develops, why it does harm, how you recognise it
   and what helps in daily care. Plus seven brain regions and a guided tour in ten steps.
 - **Research, honestly.** One entry explains what was tried in the past, what is available today and what
@@ -105,7 +110,7 @@ And before there was the "Pflegecockpit" in Germany, we had already built a tool
 docs/        the finished tool (this folder is the live demo and the content of the ZIP)
 src/         source code (three.js viewer, texts in German and English, time-lapse data)
 tools/       build script, voice-over scripts, Blender scripts that prepare the 3D model
-media/       logos, screenshots and the GIF for this page
+media/       logos, screenshots, the GIF and the preview image (social-preview.png) for this page
 ```
 
 Build: `npm install`, then `python tools/build.py`. The result is written to `docs/`.

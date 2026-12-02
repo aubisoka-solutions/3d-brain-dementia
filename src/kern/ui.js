@@ -35,13 +35,15 @@ import iLupe from 'heroicons/24/outline/magnifying-glass.svg';
 import iBlitz from 'heroicons/24/outline/bolt.svg';
 import iLaut from 'heroicons/24/outline/speaker-wave.svg';
 import iStopp from 'heroicons/24/outline/stop-circle.svg';
+import iTausch from 'heroicons/24/outline/arrows-right-left.svg';
+import iLupePlus from 'heroicons/24/outline/magnifying-glass-plus.svg';
 import { t } from './sprache.js';
 
 const ICONS = {
   play: iPlay, pause: iPause, zurueck: iZurueck, frage: iFrage, buch: iBuch, sonne: iSonne, mond: iMond, auge: iAuge,
   schere: iSchere, wuerfel: iWuerfel, glas: iGlas, hoch: iHoch, runter: iRunter, links: iLinks, rechts: iRechts, zu: iZu,
   karte: iKarte, info: iInfo, farben: iFarben, anfang: iAnfang, liste: iListe, hut: iHut, uhr: iUhr, herz: iHerz,
-  hand: iHand, lampe: iLampe, warn: iWarn, haken: iHaken, sucher: iSucher, stapel: iStapel, finger: iFinger, lupe: iLupe, blitz: iBlitz, laut: iLaut, stopp: iStopp,
+  hand: iHand, lampe: iLampe, warn: iWarn, haken: iHaken, sucher: iSucher, stapel: iStapel, finger: iFinger, lupe: iLupe, blitz: iBlitz, laut: iLaut, stopp: iStopp, tausch: iTausch, lupePlus: iLupePlus,
 };
 
 export function icon(name) {
