@@ -20,7 +20,7 @@ const KUERZEL = [
   { muster: /^(DGPPN und DGN|DGPPN and DGN)$/, passt: (q) => /DGPPN/.test(q.von) },
   { muster: /^(Hochschule Coburg|Coburg University of Applied Sciences)$/, passt: (q) => /Hochschule Coburg/.test(q.von) },
   { muster: /^(Mai|May) 2024$/, passt: (q) => /Hochschule Coburg/.test(q.von) && /2024/.test(q.t) },
-  { muster: /^Schneider et al\. 2007$/, passt: (q) => /Schneider et al/.test(q.t) },
+  { muster: /^Schneider et al\. 2007$/, passt: (q) => /Schneider et al/.test(q.t) || /^Schneider JA/.test(q.von || '') },
   { muster: /^(Abbildung 3 im DAlzG-Heft|Figure 3 in the DAlzG booklet)$/, passt: (q) => /Schneider et al/.test(q.t) },
 ];
 /** Erkennt ein Kürzel. Gibt { kuerzel, m } oder null zurück. */

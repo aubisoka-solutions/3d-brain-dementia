@@ -14,17 +14,19 @@ Die Zeitachsen der Zeitraffer sind Beispielverläufe innerhalb der Spannen, die 
 1. **Bundesministerium für Gesundheit (Kursmaterial Modul 9)**: Ratgeber Demenz, Kap. 1.2 Formen und Häufigkeit
 2. **Deutsche Alzheimer Gesellschaft, 11. Auflage 2024 (Kursmaterial Modul 9)**: Demenz – das Wichtigste, Kap. 1 und 2
 3. **Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024**: Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007)
-4. **Deutsche Alzheimer Gesellschaft (Infoblatt)**: [Infoblatt 11: Frontotemporale Demenz](https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf)
-5. **Deutsche Alzheimer Gesellschaft (Infoblatt)**: [Infoblatt 1: Die Häufigkeit von Demenzerkrankungen](https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt1_haeufigkeit_demenzerkrankungen_dalzg.pdf)
-6. **MSD Manual, Ausgabe für Patienten**: [Wernicke-Korsakoff-Syndrom](https://www.msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/wernicke-korsakoff-syndrom)
-7. **MSD Manual, Profi-Ausgabe**: [Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022](https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke)
+4. **Schneider JA, Arvanitakis Z, Bang W, Bennett DA**: [Mixed brain pathologies account for most dementia cases in community-dwelling older persons. Neurology 2007;69(24):2197-2204. doi:10.1212/01.wnl.0000271090.28148.24](https://pubmed.ncbi.nlm.nih.gov/17568013/)
+5. **Deutsche Alzheimer Gesellschaft (Infoblatt)**: [Infoblatt 11: Frontotemporale Demenz](https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt11_frontotemporale_demenz.pdf)
+6. **Deutsche Alzheimer Gesellschaft (Infoblatt)**: [Infoblatt 1: Die Häufigkeit von Demenzerkrankungen](https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt1_haeufigkeit_demenzerkrankungen_dalzg.pdf)
+7. **MSD Manual, Ausgabe für Patienten**: [Wernicke-Korsakoff-Syndrom](https://www.msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/funktionsst%C3%B6rungen-des-gehirns/wernicke-korsakoff-syndrom)
+8. **MSD Manual, Profi-Ausgabe**: [Wernicke-Enzephalopathie (betroffene Hirnstrukturen), Stand Dezember 2022](https://www.msdmanuals.com/de/profi/spezielle-fachgebiete/freizeitdrogen-und-rauschmittel/pseudoenzephalitis-wernicke)
 
 ### Mischformen
 
 1. **Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024**: Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007)
-2. **Bundesministerium für Gesundheit (Kursmaterial Modul 9)**: Ratgeber Demenz, Kap. 1.2 Formen und Häufigkeit
-3. **Deutsche Alzheimer Gesellschaft, 11. Auflage 2024 (Kursmaterial Modul 9)**: Demenz – das Wichtigste, Kap. 1 und 2
-4. **Deutsche Alzheimer Gesellschaft (Infoblatt)**: [Infoblatt 3: Die Diagnose (Mischformen)](https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt3_diagnose.pdf)
+2. **Schneider JA, Arvanitakis Z, Bang W, Bennett DA**: [Mixed brain pathologies account for most dementia cases in community-dwelling older persons. Neurology 2007;69(24):2197-2204. doi:10.1212/01.wnl.0000271090.28148.24](https://pubmed.ncbi.nlm.nih.gov/17568013/)
+3. **Bundesministerium für Gesundheit (Kursmaterial Modul 9)**: Ratgeber Demenz, Kap. 1.2 Formen und Häufigkeit
+4. **Deutsche Alzheimer Gesellschaft, 11. Auflage 2024 (Kursmaterial Modul 9)**: Demenz – das Wichtigste, Kap. 1 und 2
+5. **Deutsche Alzheimer Gesellschaft (Infoblatt)**: [Infoblatt 3: Die Diagnose (Mischformen)](https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt3_diagnose.pdf)
 
 ### Neurodegenerative Demenzen
 
@@ -39,10 +41,11 @@ Die Zeitachsen der Zeitraffer sind Beispielverläufe innerhalb der Spannen, die 
 
 1. **Deutsche Alzheimer Gesellschaft (Infoblatt)**: [Infoblatt 2: Neurobiologie der Alzheimer-Krankheit](https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt2_neurobiologie.pdf)
 2. **Deutsche Alzheimer Gesellschaft, „Demenz – das Wichtigste“, 11. Auflage 2024**: Abbildung 3: Ursachen der Demenzen (nach Schneider et al., Neurology 69: 2197-2204, 2007)
-3. **Alzheimer's Association (alz.org), Brain Tour**: [Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)](https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2)
-4. **gesundheitsinformation.de (IQWiG)**: [Alzheimer-Demenz](https://www.gesundheitsinformation.de/alzheimer-demenz.html)
-5. **Alzheimer Forschung Initiative e.V.**: [Anatomie des Gehirns (Lappen, Hippocampus, limbisches System)](https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/)
-6. **Aubisoka**: Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)
+3. **Schneider JA, Arvanitakis Z, Bang W, Bennett DA**: [Mixed brain pathologies account for most dementia cases in community-dwelling older persons. Neurology 2007;69(24):2197-2204. doi:10.1212/01.wnl.0000271090.28148.24](https://pubmed.ncbi.nlm.nih.gov/17568013/)
+4. **Alzheimer's Association (alz.org), Brain Tour**: [Brain Tour, Part 2: Alzheimer's Effects (Plaques, Tangles, Progression)](https://www.alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2)
+5. **gesundheitsinformation.de (IQWiG)**: [Alzheimer-Demenz](https://www.gesundheitsinformation.de/alzheimer-demenz.html)
+6. **Alzheimer Forschung Initiative e.V.**: [Anatomie des Gehirns (Lappen, Hippocampus, limbisches System)](https://www.alzheimer-forschung.de/alzheimer/veraenderungen-im-gehirn/anatomie-des-gehirns/)
+7. **Aubisoka**: Begleittext für Kursteilnehmer, Kap. 10.2 „Demenz aus medizinischer Sicht“ (Aubisoka)
 
 ### FTD, Verhaltensvariante
 
@@ -178,7 +181,7 @@ Die Zeitachsen der Zeitraffer sind Beispielverläufe innerhalb der Spannen, die 
 1. **Hochschule Coburg**: [Aufbruchstimmung in der Alzheimer-Forschung (17.05.2024)](https://www.hs-coburg.de/news/aufbruchstimmung-in-der-alzheimer-forschung/)
 2. **Alzheimer Forschung Initiative e.V.**: [Das Tau-Protein als therapeutisches Ziel (Projektdatenbank)](https://www.alzheimer-forschung.de/forschung/forschungsprojekte/projektdatenbank/projekt/das-tau-protein-als-therapeutisches-ziel/)
 3. **Hochschule Coburg**: [Selection of tau monomer specific peptides as a potential therapeutic approach (Forschungsprojekt)](https://forschung.hs-coburg.de/de/forschungsprojekt/498-alzheimer)
-4. **Malhis et al., Hochschule Coburg**: [Potent Tau Aggregation Inhibitor D-Peptides Selected against Tau-Repeat 2 Using Mirror Image Phage Display (2021)](https://pubmed.ncbi.nlm.nih.gov/34375027/)
+4. **Malhis M, Kaniyappan S, Aillaud I, Chandupatla RR, Ramirez LM, Zweckstetter M, Horn AHC, Mandelkow E, Sticht H, Funke SA (Hochschule Coburg)**: [Potent Tau Aggregation Inhibitor D-Peptides Selected against Tau-Repeat 2 Using Mirror Image Phage Display. ChemBioChem 2021;22(21):3049-3059. doi:10.1002/cbic.202100287](https://pubmed.ncbi.nlm.nih.gov/34375027/)
 5. **DGPPN und DGN**: [Demenzen: Aktualisierte S3-Leitlinie ordnet neue Antikörpertherapien ein (09.03.2026)](https://www.dgppn.de/presse/pressemitteilungen/pressemitteilungen-2026/demenzen-aktualisierte-s3-leitlinie-ordnet-neue-antikoerpertherapien-ein.html)
 6. **Alzheimer Forschung Initiative e.V.**: [Alzheimer: Eine dreidimensionale Entdeckungsreise (Film, 2013)](https://www.youtube.com/watch?v=paquj8hSdpc)
 7. **The Conversation, über Medical Xpress**: [Alzheimer's drug targets tau protein in promising clinical trial (25.11.2026)](https://medicalxpress.com/news/2026-11-alzheimer-drug-tau-protein-clinical.html)

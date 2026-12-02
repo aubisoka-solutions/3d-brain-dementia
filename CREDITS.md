@@ -40,7 +40,9 @@ an AI voice. Spoken text and written text are the same. Source notes in parenthe
 
 Every statement in the tool points to its source with a footnote. The complete list, grouped by entry, is in [SOURCES.md](SOURCES.md). The main sources:
 
-- Schneider et al., Neurology 69: 2197-2204, 2007 (as shown in figure 3 of the German Alzheimer Society booklet „Demenz – das Wichtigste“)
+- Schneider JA, Arvanitakis Z, Bang W, Bennett DA: Mixed brain pathologies account for most dementia cases in community-dwelling
+  older persons. Neurology 2007;69(24):2197-2204. doi:10.1212/01.wnl.0000271090.28148.24, https://pubmed.ncbi.nlm.nih.gov/17568013/
+  (shown as figure 3 in the German Alzheimer Society booklet „Demenz – das Wichtigste“)
 - Deutsche Alzheimer Gesellschaft (German Alzheimer Society): information sheets on the neurobiology of
   Alzheimer's disease, frontotemporal dementia and dementia with Lewy bodies
 - MSD Manual: vascular dementia, Wernicke-Korsakoff syndrome
@@ -48,8 +50,9 @@ Every statement in the tool points to its source with a footnote. The complete l
 - German S3 guideline on dementia (DGPPN and DGN), update of March 2026
 - European Medicines Agency: information on lecanemab
 - Hochschule Coburg (Coburg University of Applied Sciences) and Alzheimer Forschung Initiative: research on
-  peptides against tau, among them Malhis et al.: Potent Tau Aggregation Inhibitor D-Peptides Selected against Tau-Repeat 2
-  Using Mirror Image Phage Display, 2021, https://pubmed.ncbi.nlm.nih.gov/34375027/
+  peptides against tau, among them Malhis M, Kaniyappan S, Aillaud I, Chandupatla RR, Ramirez LM, Zweckstetter M, Horn AHC,
+  Mandelkow E, Sticht H, Funke SA: Potent Tau Aggregation Inhibitor D-Peptides Selected against Tau-Repeat 2 Using Mirror Image
+  Phage Display. ChemBioChem 2021;22(21):3049-3059. doi:10.1002/cbic.202100287, https://pubmed.ncbi.nlm.nih.gov/34375027/
 
 The time axes of the time-lapses are example courses within the ranges given by these sources. Every person and
 every course is different.
