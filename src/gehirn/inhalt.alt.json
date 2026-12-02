@@ -467,7 +467,7 @@
    "bilder": "mischform",
    "gefaesse": true,
    "unter": "Alzheimer und Gefäßschäden im selben Gehirn",
-   "zahlen": "Nach klinischer Schätzung bei etwa 15 von 100 (BMG). Zählt man aber Gehirne nach dem Tod, sind Mischformen die HÄUFIGSTE Gruppe überhaupt: 34 von 100 Alzheimer plus Gefäßkrankheit, 10 von 100 Alzheimer plus Lewy-Körperchen, zusammen 44 von 100 — gegenüber nur 30 von 100 mit reinen Alzheimer-Veränderungen (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft).",
+   "zahlen": "Nach klinischer Schätzung bei etwa 15 von 100 (BMG). Zählt man aber Gehirne nach dem Tod, sind Mischformen die HÄUFIGSTE Gruppe überhaupt: 34 bis 38 von 100 Alzheimer plus Gefäßkrankheit, 10 bis 12 von 100 Alzheimer plus Lewy-Körperchen, zusammen 44 bis 50 von 100 (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft) — gegenüber nur 30 von 100 mit reinen Alzheimer-Veränderungen und 12 von 100 mit rein gefäßbedingten Veränderungen (Schneider et al. 2007).",
    "regionen": [
     "hippocampus",
     "schlaefenlappen",
@@ -480,7 +480,7 @@
    "text": {
     "was": "Eine Mischform heißt: Im selben Gehirn liegen zwei Ursachen nebeneinander. Am häufigsten ist die Kombination aus Alzheimer-Krankheit und Gefäßschäden. Auch Alzheimer zusammen mit Lewy-Körperchen kommt vor. Im Modell sieht man beides gleichzeitig: die Eiweißablagerungen um Hippocampus und Schläfenlappen UND die abgestorbenen Herde der verschlossenen Gefäße.",
     "wie": "Beide Prozesse verstärken sich. Die Deutsche Alzheimer Gesellschaft beschreibt das so: Gefäßerkrankungen kommen oft zusammen mit der Alzheimer-Krankheit vor, besonders bei Menschen, die in höherem Alter erkranken. Sind sie zusätzlich vorhanden, treten die Alzheimer-Symptome FRÜHER auf und sind STÄRKER ausgeprägt. Zwei halbe Schäden ergeben also nicht eine halbe Demenz, sondern eine schwerere.",
-    "warum": "Die Mischform ist nicht der Sonderfall, sondern im Gehirn der Normalfall: Unter dem Mikroskop findet man bei 44 von 100 Verstorbenen mit Demenz zwei Ursachen nebeneinander, bei nur 30 von 100 reine Alzheimer-Veränderungen. Klinisch wird trotzdem meist EINE Diagnose vergeben. Für die Betreuung ist das die wichtigste Nachricht überhaupt: Der Gefäßanteil lässt sich über die Risikofaktoren beeinflussen; der Alzheimer-Anteil lässt sich nicht aufhalten, nur in seinen Symptomen behandeln. Blutdruck, Zucker, Blutfette, Vorhofflimmern, Rauchen und Bewegung wirken auf die eine Hälfte der Krankheit, auch wenn die andere bleibt. Deshalb lohnt sich die Gefäßbehandlung selbst dann, wenn die Diagnose Alzheimer lautet.",
+    "warum": "Die Mischform ist nicht der Sonderfall, sondern im Gehirn der Normalfall: Unter dem Mikroskop findet man bei 44 bis 50 von 100 Verstorbenen mit Demenz zwei Ursachen nebeneinander (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft), bei nur 30 von 100 reine Alzheimer-Veränderungen (Schneider et al. 2007). Klinisch wird trotzdem meist EINE Diagnose vergeben. Für die Betreuung ist das die wichtigste Nachricht überhaupt: Der Gefäßanteil lässt sich über die Risikofaktoren beeinflussen; der Alzheimer-Anteil lässt sich nicht aufhalten, nur in seinen Symptomen behandeln. Blutdruck, Zucker, Blutfette, Vorhofflimmern, Rauchen und Bewegung wirken auf die eine Hälfte der Krankheit, auch wenn die andere bleibt. Deshalb lohnt sich die Gefäßbehandlung selbst dann, wenn die Diagnose Alzheimer lautet.",
     "erkennen": [
      "Das Bild passt in kein Lehrbuch: Gedächtnisstörung wie bei Alzheimer, dazu Verlangsamung oder Gangstörung",
      "Schleichender Verlauf mit plötzlichen Verschlechterungen dazwischen",
@@ -591,7 +591,7 @@
    "kurz": "häufigste Form, etwa zwei Drittel",
    "gruppe": "Neurodegenerativ",
    "anim": "alzheimer",
-   "zahlen": "Etwa 60 bis 65 von 100 Menschen mit Demenz (BMG), damit die häufigste Form. Die erbliche Form macht davon nur 1 von 100 aus (DAlzG). Wichtig: REINE Alzheimer-Veränderungen findet man nach dem Tod nur bei 30 von 100; bei weiteren 44 von 100 liegt Alzheimer zusammen mit Gefäß- oder Lewy-Schäden vor (Schneider et al. 2007).",
+   "zahlen": "Etwa 60 bis 65 von 100 Menschen mit Demenz (BMG), damit die häufigste Form. Die erbliche Form macht davon nur 1 von 100 aus (DAlzG). Wichtig: REINE Alzheimer-Veränderungen findet man nach dem Tod nur bei 30 von 100 (Schneider et al. 2007); bei weiteren 44 bis 50 von 100 liegt Alzheimer zusammen mit Gefäß- oder Lewy-Schäden vor (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft).",
    "regionen": [
     "hippocampus",
     "schlaefenlappen"

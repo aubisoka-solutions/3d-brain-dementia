@@ -232,7 +232,7 @@ export const EN = {
         "The progression is like a staircase: after each event it goes down one step, and in between it stays stable. Each dark patch in the model is an area of dead tissue."],
       merke: "Protecting the blood vessels is protection against dementia: blood pressure, blood sugar, blood fats, physical activity, stopping smoking. Every sudden worsening is an emergency: call your local emergency number (112 in the EU)." },
     { titel: "Mostly it is a mixture",
-      text: ["Two causes often lie side by side in the same brain, most commonly Alzheimer's and blood vessel damage. When brains are examined after death, two causes are found in 44 out of 100 people with dementia, and pure Alzheimer's changes in only 30 out of 100.",
+      text: ["Two causes often lie side by side in the same brain, most commonly Alzheimer's and blood vessel damage. When brains are examined after death, two causes are found in 44 to 50 out of 100 people with dementia (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft), and pure Alzheimer's changes in only 30 out of 100 (Schneider et al. 2007).",
         "The two processes reinforce each other: the symptoms appear earlier and are stronger."],
       merke: "Treating the blood vessels is worthwhile even when the diagnosis is Alzheimer's." },
     { titel: "Tell the forms apart early, see the person late",

@@ -41,7 +41,7 @@ export const FUEHRUNG = [
     merke: 'Gefäßschutz ist Demenzschutz: Blutdruck, Zucker, Blutfette, Bewegung, Rauchstopp. Jede plötzliche Verschlechterung ist ein Notfall: 112.',
     tun: (a) => { a.form('multiinfarkt', -6); a.spiele(-6, 72); } },
   { titel: 'Meist ist es eine Mischung',
-    text: ['Im selben Gehirn liegen oft zwei Ursachen nebeneinander, am häufigsten Alzheimer und Gefäßschäden. Untersucht man Gehirne nach dem Tod, findet man bei 44 von 100 Menschen mit Demenz zwei Ursachen, bei nur 30 von 100 reine Alzheimer-Veränderungen.',
+    text: ['Im selben Gehirn liegen oft zwei Ursachen nebeneinander, am häufigsten Alzheimer und Gefäßschäden. Untersucht man Gehirne nach dem Tod, findet man bei 44 bis 50 von 100 Menschen mit Demenz zwei Ursachen (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft), bei nur 30 von 100 reine Alzheimer-Veränderungen (Schneider et al. 2007).',
       'Beide Prozesse verstärken sich: Die Symptome treten früher auf und sind stärker.'],
     merke: 'Die Gefäßbehandlung lohnt sich auch dann, wenn die Diagnose Alzheimer lautet.',
     tun: (a) => { a.form('mischform', 0); a.spiele(0, 96); } },

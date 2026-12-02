@@ -467,7 +467,7 @@
    "bilder": "mischform",
    "gefaesse": true,
    "unter": "Alzheimer's and blood vessel damage in the same brain",
-   "zahlen": "By clinical estimate, about 15 out of 100 (BMG). But if brains are counted after death, mixed dementia is the most common group of all: 34 out of 100 Alzheimer's plus blood vessel disease, 10 out of 100 Alzheimer's plus Lewy bodies, together 44 out of 100, compared with only 30 out of 100 with pure Alzheimer's changes (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft).",
+   "zahlen": "By clinical estimate, about 15 out of 100 (BMG). But if brains are counted after death, mixed dementia is the most common group of all: 34 to 38 out of 100 Alzheimer's plus blood vessel disease, 10 to 12 out of 100 Alzheimer's plus Lewy bodies, together 44 to 50 out of 100 (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft), compared with only 30 out of 100 with pure Alzheimer's changes and 12 out of 100 with purely vascular changes (Schneider et al. 2007).",
    "regionen": [
     "hippocampus",
     "schlaefenlappen",
@@ -480,7 +480,7 @@
    "text": {
     "was": "Mixed dementia means: two causes lie side by side in the same brain. The most common combination is Alzheimer's disease and blood vessel damage. Alzheimer's together with Lewy bodies also occurs. In the model you can see both at once: the protein deposits around the hippocampus and temporal lobe, and also the patches of dead tissue left by the blocked vessels.",
     "wie": "The two processes reinforce each other. The German Alzheimer Society (Deutsche Alzheimer Gesellschaft, DAlzG) describes it like this: blood vessel diseases often occur together with Alzheimer's disease, especially in people who develop the disease at an older age. If they are present as well, the Alzheimer's symptoms appear earlier and are more pronounced. So two half-sized injuries do not add up to half a dementia but to a more severe one.",
-    "warum": "Mixed dementia is not the special case; in the brain it is the normal case: under the microscope, two causes are found side by side in 44 out of 100 people who died with dementia, and pure Alzheimer's changes in only 30 out of 100. Clinically, a single diagnosis is still usually given. For carers this is the most important message of all: the vascular part can be influenced through the risk factors; the Alzheimer's part cannot be stopped, only its symptoms can be treated. Blood pressure, blood sugar, blood fats, atrial fibrillation, smoking and physical activity act on one half of the disease, even if the other half remains. That is why treating the blood vessels is worthwhile even when the diagnosis is Alzheimer's.",
+    "warum": "Mixed dementia is not the special case; in the brain it is the normal case: under the microscope, two causes are found side by side in 44 to 50 out of 100 people who died with dementia (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft), and pure Alzheimer's changes in only 30 out of 100 (Schneider et al. 2007). Clinically, a single diagnosis is still usually given. For carers this is the most important message of all: the vascular part can be influenced through the risk factors; the Alzheimer's part cannot be stopped, only its symptoms can be treated. Blood pressure, blood sugar, blood fats, atrial fibrillation, smoking and physical activity act on one half of the disease, even if the other half remains. That is why treating the blood vessels is worthwhile even when the diagnosis is Alzheimer's.",
     "erkennen": [
      "The picture does not fit any textbook: memory problems as in Alzheimer's, plus slowing down or walking problems",
      "Gradual course with sudden deteriorations in between",
@@ -591,7 +591,7 @@
    "kurz": "most common form, about two thirds",
    "gruppe": "Neurodegenerative",
    "anim": "alzheimer",
-   "zahlen": "About 60 to 65 out of 100 people with dementia (BMG), which makes it the most common form. The inherited form accounts for only 1 out of 100 of these (DAlzG). Important: pure Alzheimer's changes are found after death in only 30 out of 100; in a further 44 out of 100, Alzheimer's is present together with vascular or Lewy damage (Schneider et al. 2007).",
+   "zahlen": "About 60 to 65 out of 100 people with dementia (BMG), which makes it the most common form. The inherited form accounts for only 1 out of 100 of these (DAlzG). Important: pure Alzheimer's changes are found after death in only 30 out of 100 (Schneider et al. 2007); in a further 44 to 50 out of 100, Alzheimer's is present together with vascular or Lewy damage (Schneider et al. 2007, Abbildung 3 im DAlzG-Heft).",
    "regionen": [
     "hippocampus",
     "schlaefenlappen"
