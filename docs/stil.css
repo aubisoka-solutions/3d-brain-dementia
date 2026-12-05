@@ -67,6 +67,11 @@ button{font:inherit;color:inherit}
 .buehne{position:absolute;inset:0}
 .buehne canvas{display:block;outline:none}
 .modus{position:absolute;top:8px;left:8px;z-index:3;max-width:calc(100% - 68px)}
+/* Schnittrichtung (Längs | Quer): unter den Ansichtsknöpfen, nur im Schnitt. Der Griff des Vergleichs rückt dann darunter. */
+.schnittart{position:absolute;top:64px;left:8px;z-index:3}
+.schnittart:not([hidden])~.teiler .teiler-griff{top:120px}.schnittart:not([hidden])~.teiler .teiler-seite{top:130px}
+/* Auch das Hinweis-Schild weicht aus: unter die Schnittrichtung, im Vergleich unter den Griff */
+.schnittart:not([hidden])~.toast{top:122px}#app.vergleich .schnittart:not([hidden])~.toast{top:176px}
 .werkzeug{position:absolute;top:8px;right:8px;z-index:3;display:flex;flex-direction:column;gap:6px}
 .werkzeug .kn{background:var(--flaeche);border-color:var(--linie)}
 .werkzeug .kn[aria-pressed="true"]{background:var(--akzent-flaeche)}
@@ -85,7 +90,9 @@ button{font:inherit;color:inherit}
 .leg{display:flex;align-items:flex-start;gap:6px}
 .leg i{width:11px;height:11px;border-radius:50%;flex:none;margin-top:1px}
 .leg-tau{background:#4a2338}.leg-tot{background:#8a8088}
-.leg-krank{background:#7b6f7a}.leg-plaque{background:#d9a02e}.leg-herd{background:#2a1a20;box-shadow:0 0 0 2px #c75346}.leg-ader{background:#b92e28}
+.leg-krank{background:#7b6f7a}.leg-plaque{background:#d9a02e}.leg-herd{background:#2a1a20;box-shadow:0 0 0 2px #c75346}.leg-ader{background:#8f1b1f}.leg-vene{background:#3c4f8f}
+.leg-rinde{background:#c7a297}.leg-mark{background:#f4ecdf;box-shadow:0 0 0 1px rgba(23,24,26,.28)}
+.leg-paar{flex-wrap:wrap}.leg-paar span+i{margin-left:6px}
 .toast{position:absolute;left:50%;top:64px;transform:translateX(-50%);z-index:4;padding:7px 14px;border-radius:999px;background:var(--tinte);color:var(--grund);font-size:var(--t-ui);font-weight:600;width:max-content;max-width:calc(100% - 24px);text-align:center}
 .laden{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;color:var(--leise);font-weight:600;text-align:center;padding:24px}
 .laden-bild{max-width:86%;max-height:calc(100% - 84px);object-fit:contain;opacity:.92}
@@ -348,6 +355,8 @@ sup.fn a:hover,sup.fn a:focus-visible{text-decoration:underline}
 @media (min-aspect-ratio:5/4) and (min-width:1500px){
   .blatt-inhalt{padding:10px 26px 36px}
   .modus{top:14px;left:14px}.werkzeug{top:14px;right:14px}
+  .schnittart{top:70px;left:14px}.schnittart:not([hidden])~.teiler .teiler-griff{top:128px}.schnittart:not([hidden])~.teiler .teiler-seite{top:138px}
+  .schnittart:not([hidden])~.toast{top:130px}#app.vergleich .schnittart:not([hidden])~.toast{top:184px}
   .marke-ecke{--logo:34px;right:14px;bottom:14px;padding:6px 16px}
   .marke-reihe,.marke-laden{--logo-gross:58px}
   .kopf{padding:8px 12px 8px 22px}
@@ -355,3 +364,31 @@ sup.fn a:hover,sup.fn a:focus-visible{text-decoration:underline}
 @media (prefers-reduced-motion:reduce){.blatt{transition:none}.laden-ring{animation:none}}
 /* Windows-Kontrastdesign (Skill vibelearner-design, Fluent 2 Regel 5): Zustand über Rahmen statt Farbe */
 @media (forced-colors:active){.kn[aria-pressed="true"],.seg-kn[aria-pressed="true"],.seg-kn[aria-selected="true"],.schritt-kn[aria-selected="true"],.wahl-punkt[aria-selected="true"]{outline:3px solid Highlight;outline-offset:-3px}.etikett{border:2px solid CanvasText}.seg,.kn,.wahl-kn{border:1px solid ButtonText}}
+
+/* Handy-Bühne (kern/handy.js, seit 05.12.2026): Am kleinen Bildschirm gehört die Bühne dem Modell.
+   Es schweben nur Menü (links oben) und Vollbild (rechts oben). Das Menü blendet Kopfknöpfe, Ansichten und Werkzeuge ein.
+   Die Grenze (schmal ODER flach) steht EINMAL in handy.js (HANDY) und setzt die Klasse .handy. */
+.schwebe{display:none}
+#app.handy .schwebe{display:inline-flex;position:absolute;top:calc(8px + env(safe-area-inset-top,0px));z-index:6;width:44px;height:44px;
+  border:1px solid var(--linie);background:color-mix(in srgb,var(--flaeche) 86%,transparent);box-shadow:var(--weich);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#app.handy .schwebe:hover{background:var(--flaeche)}
+#app.handy .schwebe[hidden]{display:none}
+#app.handy .schwebe-menue{left:calc(8px + env(safe-area-inset-left,0px))}
+#app.handy .schwebe-voll{right:calc(8px + env(safe-area-inset-right,0px))}
+#app.handy .schwebe-menue[aria-expanded="true"],#app.handy .schwebe-voll[aria-pressed="true"]{background:var(--akzent-flaeche);color:#fff;border-color:transparent}
+/* Menü zu: nur das Modell, die Beschriftung am Modell und die Beschreibung */
+#app.handy:not(.menue-offen) :is(.kopf,.modus,.werkzeug,.schnittart,.lagen,.marke-ecke,.legende){display:none!important}
+#app.handy .buehne-tipp{display:none!important}
+/* Menü offen: der Kopf wird zur Leiste zwischen den beiden Knöpfen, Ansichten und Werkzeuge rücken darunter */
+#app.handy .kopf{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:60px;right:60px;z-index:6;min-height:44px;padding:0 4px;
+  justify-content:center;border:1px solid var(--linie);border-bottom:1px solid var(--linie);border-radius:999px;box-shadow:var(--weich)}
+#app.handy .kopf h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#app.handy .kopf-knoepfe{gap:0;flex-wrap:nowrap}
+#app.handy .modus,#app.handy .werkzeug,#app.handy .lagen{top:62px}
+#app.handy .schnittart{top:118px}
+#app.handy.menue-offen .teiler-griff{top:118px}#app.handy.menue-offen .teiler-seite{top:128px}
+#app.handy.menue-offen .schnittart:not([hidden])~.teiler .teiler-griff{top:174px}#app.handy.menue-offen .schnittart:not([hidden])~.teiler .teiler-seite{top:184px}
+#app.handy.menue-offen .toast{top:118px}#app.handy.menue-offen.vergleich .toast{top:172px}
+#app.handy.menue-offen .schnittart:not([hidden])~.toast{top:174px}#app.handy.menue-offen.vergleich .schnittart:not([hidden])~.toast{top:228px}
+#app.handy .marke-ecke{--logo:20px}

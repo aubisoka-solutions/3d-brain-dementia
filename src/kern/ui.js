@@ -37,13 +37,18 @@ import iLaut from 'heroicons/24/outline/speaker-wave.svg';
 import iStopp from 'heroicons/24/outline/stop-circle.svg';
 import iTausch from 'heroicons/24/outline/arrows-right-left.svg';
 import iLupePlus from 'heroicons/24/outline/magnifying-glass-plus.svg';
+import iDrehen from 'heroicons/24/outline/arrow-path-rounded-square.svg';
+import iMenue from 'heroicons/24/outline/bars-3.svg';
+import iGross from 'heroicons/24/outline/arrows-pointing-out.svg';
+import iKlein from 'heroicons/24/outline/arrows-pointing-in.svg';
 import { t } from './sprache.js';
 
 const ICONS = {
   play: iPlay, pause: iPause, zurueck: iZurueck, frage: iFrage, buch: iBuch, sonne: iSonne, mond: iMond, auge: iAuge,
   schere: iSchere, wuerfel: iWuerfel, glas: iGlas, hoch: iHoch, runter: iRunter, links: iLinks, rechts: iRechts, zu: iZu,
   karte: iKarte, info: iInfo, farben: iFarben, anfang: iAnfang, liste: iListe, hut: iHut, uhr: iUhr, herz: iHerz,
-  hand: iHand, lampe: iLampe, warn: iWarn, haken: iHaken, sucher: iSucher, stapel: iStapel, finger: iFinger, lupe: iLupe, blitz: iBlitz, laut: iLaut, stopp: iStopp, tausch: iTausch, lupePlus: iLupePlus,
+  hand: iHand, lampe: iLampe, warn: iWarn, haken: iHaken, sucher: iSucher, stapel: iStapel, finger: iFinger, lupe: iLupe, blitz: iBlitz, laut: iLaut, drehen: iDrehen, stopp: iStopp, tausch: iTausch, lupePlus: iLupePlus,
+  menue: iMenue, gross: iGross, klein: iKlein,
 };
 
 export function icon(name) {

@@ -2,7 +2,7 @@
 // Fachtexte: wortgleich aus inhalt.alt.json (geprüfte Kurstexte). Zeitraffer: verlauf.js. Modell: web/modell_gehirn.js.
 import * as THREE from 'three';
 import { ladePaket, streuePunkte } from '../kern/paket.js';
-import { gewebe, glas, schnitt, punkteMaterial, teile as teileMaterial, MAX_HERDE } from '../kern/gewebe.js';
+import { gewebe, glas, schnitt, tiefe, punkteMaterial, teile as teileMaterial, MAX_HERDE } from '../kern/gewebe.js';
 import { Buehne } from '../kern/buehne.js';
 import { Zeitleiste, spurWert } from '../kern/zeit.js';
 import { el, icon, knopf, fuelle, abschnitte, ueberschrift, mitFussnoten, vergleich, rahmen, fenster } from '../kern/ui.js';
@@ -11,7 +11,9 @@ import { Sprecher, tonLeiste } from '../kern/ton.js';
 import { SPRACHE, SPRACHEN, t, woerterbuch, ueberlagere, wechsle } from '../kern/sprache.js';
 import { marke } from '../kern/marke.js';
 import { Zeiger, wolkeAus } from '../kern/zeiger.js';
+import { Kappen } from '../kern/kappen.js';
 import { auswahl } from '../kern/auswahl.js';
+import { handyBuehne } from '../kern/handy.js';
 import INHALT_DE from './inhalt.alt.json';
 import INHALT_EN from './inhalt.en.json';
 import FORSCHUNG_DE from './forschung.json';
@@ -46,7 +48,7 @@ const ohneStrich = (s) => (typeof s === 'string' ? s.replace(/\s[—–]\s/g, ',
 const rein = (o) => (Array.isArray(o) ? o.map(rein) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, rein(v)])) : ohneStrich(o));
 
 const Z = { reiter: 'formen', form: null, bereich: null, modus: 'aussen', autoModus: true, landkarte: false, gefaesse: false, schritt: -1, phase: null,
-  vergleich: false, teilung: 0.5, zelle: false };
+  vergleich: false, teilung: 0.5, zelle: false, quer: false };
 
 // ---------- Gerüst ----------
 const wurzel = document.getElementById('app');
@@ -56,6 +58,8 @@ const eTipp = el('div.buehne-tipp', {}, icon('finger'), 'Drehen: ein Finger. Zoo
 const eLaden = el('div.laden', {}, el('img.laden-bild', { src: 'standbild.webp', alt: '' }), el('div.laden-zeile', {}, el('div.laden-ring'), 'Das Modell wird aufgebaut'));
 const eModus = el('div.seg.modus', { role: 'group', 'aria-label': 'Ansicht' });
 const eWerkzeug = el('div.werkzeug');
+// Schnittrichtung: nur im Schnitt zu sehen, unter den Ansichtsknöpfen. Zwei beschriftete Möglichkeiten statt eines Zeichens.
+const eSchnittArt = el('div.seg.schnittart', { role: 'group', 'aria-label': 'Schnittrichtung', hidden: true });
 const eBlatt = el('section.blatt');
 const eBlattInhalt = el('div.blatt-inhalt', { tabindex: '0' });
 const eReiter = el('div.seg.reiter', { role: 'tablist' });
@@ -114,10 +118,12 @@ zeit.wurzel.hidden = true;
 wurzel.append(
   el('header.kopf', {}, el('h1', {}, 'Gehirn und Demenzformen'),
     el('div.kopf-knoepfe', {}, knopf('rund', 'So geht’s', 'frage', null, zeigeHilfe), knopf('rund', 'Quellen', 'buch', null, zeigeQuellen), kSprache, kThema)),
-  el('div.buehne-rahmen', {}, eBuehne, eModus, eZellLeiste, eWerkzeug, eEtikett, Object.values(eZellMarken), eTeiler, eLegende, eTipp, eToast, MARKE.ecke, eLaden),
+  el('div.buehne-rahmen', {}, eBuehne, eModus, eSchnittArt, eZellLeiste, eWerkzeug, eEtikett, Object.values(eZellMarken), eTeiler, eLegende, eTipp, eToast, MARKE.ecke, eLaden),
   zeit.wurzel,
   eBlatt);
 eBlatt.append(el('div.blatt-kopf', {}, eReiter, knopf('rund blatt-gross', 'Text größer oder kleiner', 'hoch', null, blattGroesse)), eBlattInhalt);
+// Am Handy: freie Bühne, nur Menü und Vollbild schweben (kern/handy.js)
+handyBuehne({ wurzel, kopf: wurzel.querySelector('.kopf'), buehne: wurzel.querySelector('.buehne-rahmen') });
 
 function toast(text) {
   eToast.textContent = t(text); eToast.hidden = false;
@@ -143,7 +149,14 @@ function blattFuerListe(offen) {
 }
 
 // ---------- Modell und Bühne ----------
+// Rinde: blasses Rosa-Beige wie frisches Hirngewebe, dunkelroter Furchengrund, nasser Film, feine Äderchen (Oberflächen-Zeichnung)
+// kuppe: Kämme heller, Kehlen dunkler · weich: das Gewebe trägt nur gut die Hälfte des Reliefs, der nasse Film das ganze · streu: Licht wandert um die Schattengrenze
+const RINDE_STOFF = { farbe: '#cfad9e', tal: '#4a1a1b', rauheit: 0.56, lack: 0.7, lackRau: 0.17, umgebung: 0.5, ader: 0.9, aderFarbe: '#5e1620', relief: 1, weit: 1, schimmer: '#4a170e', dunst: 0.35,
+  kuppe: 1, weich: 0.55, streu: '#8a2a18', zug: true };
 let B, P, M = {}, MAT = {}, punkte = {}, EBENE, REG = {};
+let KAPPEN = null, QUER_Z = 0;   // Schnittflächen (kern/kappen.js) und die Lage des Querschnitts (durch Hippocampus und Thalamus)
+// Farben der Schnittflächen: Rinde grau-rosa (graue Substanz), Marklager hell (weiße Substanz), Hirnkammern als Wasser
+const SCHNITT_FARBE = { rinde: '#c7a297', mark: '#f4ecdf', stamm: '#e3ccb6', kleinhirn: '#cfa193', kammern: '#b3d1e1' };
 let ZEIGER = null, SCHILD = null, ZELL_SCHILD = {}, WOLKE = null;   // Beschriftungen neben dem Modell (kern/zeiger.js)
 let G = {}, GES = {};   // gesunde Zwillinge (Meshes und Materialien) für den Vergleich
 const TEIL_KRANK = new THREE.Vector2(0, 0), TEIL_GESUND = new THREE.Vector2(0, 0);
@@ -157,25 +170,30 @@ const NICHTS = new Proxy(() => {}, { // Pfeilfunktion als Kern: sie hat keine fe
 function baue() {
   P = ladePaket('gehirn');
   const fein = !/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
-  B = new Buehne(eBuehne, { radius: 1.1, radiusHoch: 0.8, start: [1, 0.18, 0.55], beschreibung: 'Gehirn als 3D-Modell. Mit dem Finger drehen, mit zwei Fingern zoomen und verschieben.' });
+  B = new Buehne(eBuehne, { radius: 1.1, radiusHoch: 0.8, start: [1, 0.18, 0.55], licht: 'plastisch', beschreibung: 'Gehirn als 3D-Modell. Mit dem Finger drehen, mit zwei Fingern zoomen und verschieben.' });
   const stoffe = () => ({
-    rinde_l: gewebe({ farbe: '#d4a595', tal: '#5a2422', fein }), rinde_r: gewebe({ farbe: '#d4a595', tal: '#5a2422', fein }),
-    mark_l: gewebe({ farbe: '#f0e4d6', tal: '#8d7166', lack: 0.12, krank: '#cfc6bb', schwund: 0, fein }),
-    mark_r: gewebe({ farbe: '#f0e4d6', tal: '#8d7166', lack: 0.12, krank: '#cfc6bb', schwund: 0, fein }),
-    kammern: gewebe({ farbe: '#86bcd9', tal: '#4d7f9c', rauheit: 0.25, lack: 0.6, schwund: 0, korn: 0.2, fein }),
-    tief: gewebe({ farbe: '#d6a591', tal: '#6b3a36', schwund: 0.012, fein }),
-    kleinhirn: gewebe({ farbe: '#cf9584', tal: '#52211f', schwund: 0.012, fein }),
-    stamm: gewebe({ farbe: '#e3c6ae', tal: '#6f4d43', schwund: 0.008, fein }),
-    arterien: gewebe({ farbe: '#b92e28', rauheit: 0.32, lack: 0.6, aoKraft: 0, schwund: 0, glut: '#ff5a3c', korn: 0, fein }),
+    rinde_l: gewebe({ ...RINDE_STOFF, fein }), rinde_r: gewebe({ ...RINDE_STOFF, fein }),
+    mark_l: gewebe({ farbe: '#efe2d2', tal: '#8d7166', lack: 0.2, lackRau: 0.3, krank: '#cfc6bb', schwund: 0, korn: 0.6, relief: 0.35, fein }),
+    mark_r: gewebe({ farbe: '#efe2d2', tal: '#8d7166', lack: 0.2, lackRau: 0.3, krank: '#cfc6bb', schwund: 0, korn: 0.6, relief: 0.35, fein }),
+    kammern: gewebe({ farbe: '#86bcd9', tal: '#4d7f9c', rauheit: 0.25, lack: 0.6, lackRau: 0.2, schwund: 0, korn: 0.2, relief: 0.15, fein }),
+    tief: gewebe({ farbe: '#d6a591', tal: '#6b3a36', schwund: 0.012, lack: 0.5, lackRau: 0.24, relief: 0.45, schimmer: '#3a1009', kuppe: 0.5, streu: '#5a2414', fein }),
+    kleinhirn: gewebe({ farbe: '#c99484', tal: '#4a1c1b', schwund: 0.012, lack: 0.6, lackRau: 0.2, ader: 0.6, relief: 0.8, weit: 1, blatt: 1, schimmer: '#4a140c', kuppe: 0.7, weich: 0.6, streu: '#7a2416', fein }),
+    stamm: gewebe({ farbe: '#e0c4ac', tal: '#6f4d43', schwund: 0.008, lack: 0.5, lackRau: 0.24, ader: 0.35, relief: 0.6, weit: 1, schimmer: '#3a1009', kuppe: 0.6, weich: 0.7, streu: '#5a2414', fein }),
+    // Gefäße: aTief trägt die Dicke. Stämme satt dunkelrot, dünne Äste heller; Arterien pochen, Blutleiter nicht.
+    arterien: gewebe({ farbe: '#8f1b1f', duenn: '#bd3a33', tal: '#3d0a10', schnitt: '#7a181c', rauheit: 0.34, lack: 0.85, lackRau: 0.14, aoKraft: 0.8, schwund: 0, glut: '#ff5a3c',
+      korn: 0.5, relief: 0.2, rohr: true, schlag: 0.006, dunst: 0.75, fein }),
+    venen: gewebe({ farbe: '#3c4f8f', duenn: '#5a6fb0', tal: '#141a3a', schnitt: '#46599c', rauheit: 0.4, lack: 0.7, lackRau: 0.18, aoKraft: 0.8, schwund: 0,
+      korn: 0.5, relief: 0.2, rohr: true, dunst: 0.75, fein }),
   });
   MAT = stoffe(); GES = stoffe();
+  for (const S of [MAT, GES]) for (const stoff of Object.values(S)) tiefe(stoff, B.mitte, 0.95);   // was hinten liegt, tritt zurück
   const TON_TIEF = { hippocampus: '#d39a4e', mandelkern: '#b87578', thalamus: '#c9a898', mamillar: '#a9685d', streifen: '#b58d9a', balken: '#f1e7da', fornix: '#eadbc7', hypothalamus: '#c98e7b', sehbahn: '#e8d9b6' };
   for (const [name, t] of Object.entries(P.teile)) {
     const m = new THREE.Mesh(t.geometrie, MAT[name]);
     m.name = name;
     M[name] = m; REG[name] = t.regionen || [];
     B.wurzel.add(m);
-    if (name !== 'arterien') B.tippbar.push(m);
+    if (name !== 'arterien' && name !== 'venen') B.tippbar.push(m);
     // Gesunder Zwilling: dieselbe Form, eigenes Material ohne Schaden. Zu sehen nur im Vergleich, links der Trennlinie.
     const g = new THREE.Mesh(t.geometrie, GES[name]);
     g.name = name; g.visible = false;
@@ -203,10 +221,25 @@ function baue() {
     teileMaterial(pm, TEIL_KRANK);
     REG.rinde_l.forEach((r, i) => { pm.uniforms.uVerzug.value[i] = r === 'schlaefe_innen' ? 0.3 : 0.04; });
     const p = new THREE.Points(streuePunkte(M['rinde_' + s].geometry, 1100, 0.66, s === 'l' ? 11 : 29), pm);
+    pm.uniforms.uZug.value = p.geometry.attributes.aZug ? 1 : 0;
     p.visible = false; p.renderOrder = 3;
     punkte[s] = p; B.wurzel.add(p);
   }
   EBENE = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0.004);
+  // Echte Schnittflächen: jede Struktur bekommt auf der Schnittebene ihre Fläche. Reihenfolge = was obenauf liegt:
+  // Marklager (um 0,4 mm aufgeblasen, das schließt den Spalt zur Rinde; mehr stieße beim Schwund durch den gestauchten Streifen), darüber der Rindenstreifen, Stamm, Kleinhirn,
+  // die tiefen Kerne je Bereich in ihrer Farbe, zuletzt die Hirnkammern. Für Modell (M) und gesunden Zwilling (G).
+  KAPPEN = new Kappen(B, EBENE, B.lichtOrt);
+  const anker = P.kopf.anker || {};
+  QUER_Z = ((anker['tief:hippocampus'] || { mitte: [0, 0, 0] }).mitte[2] + (anker['tief:thalamus'] || { mitte: [0, 0, 0] }).mitte[2]) / 2;
+  for (const T of [M, G]) {
+    for (const s of ['l', 'r']) KAPPEN.dazu(T['mark_' + s], { farbe: SCHNITT_FARBE.mark, krank: '#cfc6bb', blaehen: 0.004 });
+    for (const s of ['l', 'r']) KAPPEN.dazu(T['rinde_' + s], { farbe: SCHNITT_FARBE.rinde, nachLage: true, mitten: P.teile['rinde_' + s].mitten, ton: true });
+    KAPPEN.dazu(T.stamm, { farbe: SCHNITT_FARBE.stamm, nachLage: true, mitten: P.teile.stamm.mitten });
+    KAPPEN.dazu(T.kleinhirn, { farbe: SCHNITT_FARBE.kleinhirn });
+    REG.tief.forEach((r, i) => KAPPEN.dazu(T.tief, { farbe: TON_TIEF[r] || '#d6a591', bereich: i }));
+    KAPPEN.dazu(T.kammern, { farbe: SCHNITT_FARBE.kammern });
+  }
   WOLKE = wolkeAus([M.rinde_l, M.rinde_r, M.kleinhirn, M.stamm]);   // Umriss des Gehirns: daneben stehen die Schilder
   ZEIGER = new Zeiger(eBuehne.parentElement, B, { wolke: () => (Z.zelle ? null : WOLKE), meide: () => (Z.zelle && ZELLE ? ZELLE.meide : []) });
   SCHILD = ZEIGER.schild(eEtikett);
@@ -217,6 +250,14 @@ function baue() {
   setzeModus('aussen');
   B.dreheSanft(true);
   eLaden.remove();
+  // Den Shader der Durchsicht im Hintergrund übersetzen: am schwachen Rechner stand das Bild sonst beim ersten Umschalten 2 s still.
+  // (Für den Schnitt geht das nicht vorab: three.js kennt die Schnittebene erst beim echten Zeichnen.)
+  setTimeout(() => {
+    if (!B.renderer || !B.renderer.compileAsync) return;
+    const probe = gewebe({ fein }); glas(probe, true);
+    const sz = new THREE.Scene(); sz.add(new THREE.Mesh(M.kammern.geometry, probe));
+    B.renderer.compileAsync(sz, B.kamera, B.szene).catch(() => {});
+  }, 900);
 }
 
 /** Die Eiweiß-Punkte sollen im Verhältnis zum Gehirn gleich groß bleiben, egal wie hoch die Bühne ist. */
@@ -226,8 +267,20 @@ function punktGroesse() {
 }
 
 function beiBild(dt, t) {
+  if (KAPPEN) KAPPEN.bild();   // Schnittflächen auf die Ebene legen
   const puls = 0.5 + 0.5 * Math.sin(t * 3.2);
   for (const m of Object.values(MAT)) m.userData.u.uPuls.value = puls;
+  // Herzschlag der Arterien: 66 Schläge je Minute, schneller Anstieg, langsames Abklingen. Ruht, wenn Bewegung reduziert sein soll.
+  const phase = (t * 1.1) % 1;
+  const schlag = B.laeuft.has('adern') ? Math.pow(Math.max(0, Math.sin(Math.PI * Math.pow(phase, 0.6))), 3) : 0;
+  MAT.arterien.userData.u.uSchlag.value = GES.arterien.userData.u.uSchlag.value = schlag;
+  // Der Puls zeichnet jedes Bild neu. Das lohnt nur, wenn die Grafikkarte ein Bild locker in einem Takt schafft (B.gpuMs ist die
+  // echte Zeichenzeit, siehe kern/buehne.js). Sonst bleibt er in dieser Ansicht aus, und das Modell zeichnet wieder nur bei Bedarf.
+  if (B.laeuft.has('adern') && ++PULS.bilder > 0) {
+    PULS.summe += B.gpuMs;
+    if (PULS.bilder === 12) { if (PULS.summe / 12 > 22) { PULS[Z.modus] = false; B.laeuft.delete('adern'); } PULS.bilder = 0; PULS.summe = 0; }
+  }
+
   if (Z.zelle && ZELLE) for (const [k, s] of Object.entries(ZELL_SCHILD)) { const an = !!ZELLE.stand[k]; if (an !== !!s.punkt) s.zeige(an ? ZELLE.anker[k] : null); }
   if (ZEIGER) ZEIGER.bild(dt);
 }
@@ -252,24 +305,53 @@ function setzeModus(modus, vonHand) {
   Z.modus = modus;
   if (vonHand) Z.autoModus = false;
   const v = Z.form && VERLAUF[Z.form];
+  // Schnitt längs: Ebene in der Mitte zwischen den Hälften. Schnitt quer: Ebene quer durch beide Hälften, von vorn gesehen.
+  // Führung, Bereiche und Zeitraffer meinen immer den Schnitt längs. Wer den Schnitt verlässt, beginnt beim nächsten Mal
+  // auch wieder längs: sonst stünde die Kamera seitlich vor einem Querschnitt.
+  if (modus !== 'schnitt' || !vonHand) Z.quer = false;
+  const quer = modus === 'schnitt' && Z.quer;
+  EBENE.normal.set(quer ? 0 : -1, 0, quer ? -1 : 0); EBENE.constant = quer ? QUER_Z : 0.004;
   for (const S of [MAT, GES]) {
     for (const s of ['l', 'r']) { glas(S['rinde_' + s], modus === 'durchsicht'); schnitt(S['rinde_' + s], modus === 'schnitt' ? EBENE : null); }
-    for (const n of ['mark_l', 'mark_r', 'kammern', 'tief', 'kleinhirn', 'stamm', 'arterien']) schnitt(S[n], modus === 'schnitt' ? EBENE : null);
+    for (const n of ['mark_l', 'mark_r', 'kammern', 'tief', 'kleinhirn', 'stamm', 'arterien', 'venen']) schnitt(S[n], modus === 'schnitt' ? EBENE : null);
     // Im Schnitt liegen Flächen frei, die sonst im Dunkeln sitzen: die eingerechnete Schattierung dort zurücknehmen
     for (const n of ['tief', 'kleinhirn', 'stamm', 'kammern']) S[n].userData.u.uAoKraft.value = modus === 'schnitt' ? 0.3 : 1;
   }
-  M.rinde_l.visible = modus !== 'schnitt';
-  M.mark_l.visible = modus === 'durchsicht' && !!(v && v.zeigeMark);
+  M.rinde_l.visible = modus !== 'schnitt' || quer;
+  M.mark_l.visible = quer || (modus === 'durchsicht' && !!(v && v.zeigeMark));
   M.mark_r.visible = modus === 'schnitt' || (modus === 'durchsicht' && !!(v && v.zeigeMark));
   M.tief.visible = M.kammern.visible = modus !== 'aussen';
   M.rinde_l.renderOrder = M.rinde_r.renderOrder = modus === 'durchsicht' ? 2 : 0;
-  M.arterien.visible = Z.gefaesse;
-  punkte.l.visible = !!(v && v.plaques) && modus !== 'schnitt';
-  punkte.r.visible = !!(v && v.plaques);
+  zeigeGefaesse();
+  punkte.l.visible = punkte.r.visible = !!(v && v.plaques);
+  for (const s of ['l', 'r']) punkte[s].material.uniforms.uEbene.value.set(EBENE.normal.x, EBENE.normal.y, EBENE.normal.z, modus === 'schnitt' ? EBENE.constant : 99);
+  KAPPEN.zeige(modus === 'schnitt');
+  eSchnittArt.hidden = modus !== 'schnitt' || Z.zelle;
+  [...eSchnittArt.children].forEach((k) => k.setAttribute('aria-pressed', String((k.dataset.schnitt === 'quer') === quer)));
   [...eModus.children].forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.modus === modus)));
   zwillinge();
+  zeigeLegende();
   B.bild();
 }
+/** Schnittrichtung wählen (längs oder quer): dreht die Schnittebene und fährt die Kamera vor die Schnittfläche. */
+function setzeQuer(an) {
+  Z.quer = !!an;
+  setzeModus('schnitt', true);
+  B.dreheSanft(false); eTipp.hidden = true;   // der Tipp läge sonst über der Legende
+  B.ansicht(Z.quer ? [0.2, 0.1, 1] : [1, 0.12, 0.25], 0.9);
+}
+
+/** Arterien und Blutleiter an oder aus. Solange sie zu sehen sind, pochen die Arterien (außer bei reduzierter Bewegung). */
+const RUHIG = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
+const PULS = { bilder: 0, summe: 0 };   // dazu je Ansicht false, sobald das Gerät den Puls dort nicht locker schafft
+function zeigeGefaesse() {
+  M.arterien.visible = Z.gefaesse;
+  if (M.venen) M.venen.visible = Z.gefaesse;
+  const an = Z.gefaesse && PULS[Z.modus] !== false && !(RUHIG && RUHIG.matches) && !document.hidden;
+  if (an && !B.laeuft.has('adern')) { PULS.bilder = -8; PULS.summe = 0; }   // die ersten Bilder zählen nicht (Shader wird übersetzt)
+  if (an) B.laeuft.add('adern'); else B.laeuft.delete('adern');
+}
+document.addEventListener('visibilitychange', () => { if (B && B.laeuft && M.arterien) { zeigeGefaesse(); } });
 
 // ---------- Vergleich gesund | erkrankt ----------
 /** Die gesunden Zwillinge zeigen dasselbe wie das Modell (Ansicht, Gefäße), aber nur im Vergleich. */
@@ -351,6 +433,7 @@ function zeigeWerkzeug() {
   kVergleich.hidden = !v || Z.zelle;
   kZelle.hidden = !(v && v.plaques) || Z.zelle;   // zurück geht es über „Zum Gehirn“ oben links
   kFarben.hidden = kAdern.hidden = Z.zelle;
+  eSchnittArt.hidden = Z.modus !== 'schnitt' || Z.zelle;
 }
 
 // ---------- Zeichnen des Zustands ----------
@@ -418,7 +501,10 @@ function zeichneGlut(m) {
 
 function zeigeLegende() {
   const v = Z.form && VERLAUF[Z.form];
-  if (!v) { eLegende.hidden = true; return; }
+  // Im Querschnitt sagt die Legende, was grau und was hell ist, auch ohne gewählte Form
+  const schnitt = Z.modus === 'schnitt' && Z.quer && !Z.zelle
+    ? el('span.leg.leg-paar', {}, el('i.leg-rinde'), el('span', {}, 'Rinde'), el('i.leg-mark'), el('span', {}, 'Marklager')) : null;
+  if (!v) { fuelle(eLegende, schnitt); eLegende.hidden = !schnitt; return; }
   const zeile = (klasse, text) => el('span.leg', {}, el('i.' + klasse), text);
   if (Z.zelle) {
     fuelle(eLegende, zeile('leg-plaque', 'Amyloid: zwischen den Zellen'), zeile('leg-tau', 'Tau: in der Zelle'), zeile('leg-tot', 'Zelle stirbt ab'));
@@ -426,7 +512,10 @@ function zeigeLegende() {
     return;
   }
   fuelle(eLegende, zeile('leg-krank', 'betroffen, schrumpft'), v.plaques ? zeile('leg-plaque', 'Amyloid (Symbol)') : null,
-    v.herde ? zeile('leg-herd', 'abgestorbener Herd') : null, Z.gefaesse ? zeile('leg-ader', 'Arterien') : null);
+    v.herde ? zeile('leg-herd', 'abgestorbener Herd') : null,
+    // Arterien und Venen in EINER Zeile: am kleinen Handy (360 x 640) deckte eine vierte Zeile das Gehirn zu
+    Z.gefaesse ? el('span.leg.leg-paar', {}, el('i.leg-ader'), el('span', {}, 'Arterien'), M.venen ? [el('i.leg-vene'), el('span', {}, 'Venen (Blutleiter)')] : null) : null,
+    schnitt);
   eLegende.hidden = false;
 }
 function phasenEtikett(phase) {
@@ -694,6 +783,7 @@ function zeigeHilfe() {
       el('li', {}, icon('lupe'), el('span', { text: 'Zoomen: zwei Finger auseinander oder zusammen, am Rechner das Mausrad. Du kannst bis ins Innere hineinfahren.' })),
       el('li', {}, icon('hand'), el('span', { text: 'Verschieben: mit zwei Fingern ziehen, am Rechner mit der rechten Maustaste.' })),
       el('li', {}, icon('wuerfel'), el('span', { text: 'Außen zeigt die Oberfläche. Durchsicht macht die Rinde gläsern und zeigt Hippocampus, Hirnkammern und Kerne. Schnitt öffnet das Gehirn in der Mitte.' })),
+      el('li', {}, icon('schere'), el('span', { text: 'Längs und Quer: Im Schnitt wählst du unter den Ansichtsknöpfen die Schnittrichtung. Längs zeigt die Fläche zwischen den Hirnhälften. Quer zeigt beide Hirnhälften im Querschnitt, mit grauer Rinde, hellem Marklager, Hirnkammern und Hippocampus.' })),
       el('li', {}, icon('play'), el('span', { text: 'Zeitraffer: Form wählen, dann abspielen oder den Monatsbalken ziehen. Grau und geschrumpft heißt: Hier sind Nervenzellen verloren gegangen.' })),
       el('li', {}, icon('tausch'), el('span', { text: 'Vergleich: Im Zeitraffer teilt der Knopf mit den zwei Pfeilen das Bild. Links siehst du das gesunde Gehirn, rechts den Stand im Verlauf. Den Griff kannst du ziehen.' })),
       el('li', {}, icon('lupePlus'), el('span', { text: 'Blick in die Zelle: Bei der Alzheimer-Krankheit und der Mischform zeigt ein Symbolbild, was zwischen und in den Nervenzellen geschieht. Es folgt dem Monatsbalken.' })),
@@ -726,13 +816,16 @@ function zeigeQuellen() {
   eModus.append(el('button.seg-kn', { type: 'button', 'data-modus': id, 'aria-pressed': 'false', onclick: () => setzeModus(id, true) }, icon(sym), el('span', { text }))));
 eReiter.append(reiterKnopf('formen', 'Formen', 'liste'), reiterKnopf('bereiche', 'Bereiche', 'karte'), reiterKnopf('fuehrung', 'Führung', 'hut'));
 const kFarben = knopf('rund', 'Bereiche einfärben', 'farben', null, () => setzeLandkarte(!Z.landkarte)); kFarben.dataset.w = 'farben'; kFarben.setAttribute('aria-pressed', 'false');
-const kAdern = knopf('rund', 'Blutgefäße zeigen', 'herz', null, () => { Z.gefaesse = !Z.gefaesse; M.arterien.visible = Z.gefaesse; zwillinge(); kAdern.setAttribute('aria-pressed', String(Z.gefaesse)); B.bild(); }); kAdern.setAttribute('aria-pressed', 'false');
+const kAdern = knopf('rund', 'Blutgefäße zeigen', 'herz', null, () => { Z.gefaesse = !Z.gefaesse; zeigeGefaesse(); zwillinge(); zeigeLegende(); kAdern.setAttribute('aria-pressed', String(Z.gefaesse)); B.bild(); }); kAdern.setAttribute('aria-pressed', 'false');
 const kMitte = knopf('rund', 'Ansicht zurücksetzen', 'sucher', null, () => {
   if (Z.zelle) return B.ansicht(ZELL_BLICK, 0.8, ZELL_ZIEL, ZELL_RADIUS);
+  if (Z.modus === 'schnitt' && Z.quer) return B.ansicht([0.2, 0.1, 1], 0.8);   // vor die Schnittfläche
   const v = Z.form && VERLAUF[Z.form]; B.ansicht(v ? v.blick : [1, 0.18, 0.55], 0.8);
 });
 const kVergleich = knopf('rund', 'Mit dem gesunden Gehirn vergleichen', 'tausch', null, () => setzeVergleich(!Z.vergleich)); kVergleich.setAttribute('aria-pressed', 'false'); kVergleich.hidden = true;
 const kZelle = knopf('rund', 'Blick in die Zelle', 'lupePlus', null, () => setzeZelle(!Z.zelle)); kZelle.setAttribute('aria-pressed', 'false'); kZelle.hidden = true;
+[['laengs', 'Längs'], ['quer', 'Quer']].forEach(([id, text]) =>
+  eSchnittArt.append(el('button.seg-kn', { type: 'button', 'data-schnitt': id, 'aria-pressed': String(id === 'laengs'), onclick: () => setzeQuer(id === 'quer') }, el('span', { text }))));
 eWerkzeug.append(kFarben, kAdern, kVergleich, kZelle, kMitte);
 setzeBlatt('mittel');
 setzeThema('tag');
@@ -749,7 +842,7 @@ requestAnimationFrame(() => setTimeout(() => {
     if (new URLSearchParams(location.search).get('form')) waehleForm(new URLSearchParams(location.search).get('form'));
   } catch (e) {
     console.warn('Kein 3D auf diesem Gerät:', e && e.message);
-    B = P = M = MAT = G = GES = punkte = REG = NICHTS; // ab hier laufen alle 3D-Aufrufe ins Leere
+    B = P = M = MAT = G = GES = punkte = REG = EBENE = KAPPEN = NICHTS; // ab hier laufen alle 3D-Aufrufe ins Leere
     eModus.hidden = eWerkzeug.hidden = eTipp.hidden = true;
     fuelle(eLaden.querySelector('.laden-zeile'), icon('warn'), 'Das 3D-Modell lässt sich auf diesem Gerät nicht anzeigen. Die Texte kannst du trotzdem lesen.');
     eLaden.classList.add('laden-fehler');

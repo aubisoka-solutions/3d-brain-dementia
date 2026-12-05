@@ -20,7 +20,8 @@ export class Buehne {
     this.brauchtBild = true;
     this.zeit = 0;
 
-    const r = (this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' }));
+    // stencil: die Schablone brauchen die Schnittflächen (kern/kappen.js)
+    const r = (this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, stencil: true, powerPreference: 'high-performance' }));
     r.setClearColor(0x000000, 0);
     r.outputColorSpace = THREE.SRGBColorSpace;
     r.toneMapping = THREE.NeutralToneMapping;
@@ -41,16 +42,20 @@ export class Buehne {
     this.kamera = new THREE.PerspectiveCamera(opt.blickwinkel || 30, 1, this.radius * 0.02, this.radius * 60);
     this.szene.add(this.kamera);
     // Hauptlicht hängt an der Kamera: die Glanzlichter wandern beim Drehen mit, das Modell bleibt immer plastisch
-    const haupt = new THREE.DirectionalLight(0xfff1e6, 2.0);
-    haupt.position.set(-1.5, 1.7, 0.9);
+    // opt.licht = 'plastisch': das Hauptlicht kommt mehr von der Seite, die Aufhellung ist schwächer. Windungen, Relief und
+    // Gefäße bekommen so eine Licht- und eine Schattenseite (Gewebe-Runde 03.12.2026). Ohne die Angabe bleibt das weiche Licht.
+    const plastisch = opt.licht === 'plastisch';
+    const haupt = new THREE.DirectionalLight(0xfff1e6, plastisch ? 2.25 : 2.0);
+    this.lichtOrt = plastisch ? [-2.1, 2.0, 0.45] : [-1.5, 1.7, 0.9];   // Platz des Hauptlichts an der Kamera, auch für Gewebe und Schnittflächen
+    haupt.position.set(...this.lichtOrt);
     this.kamera.add(haupt);
-    const fuell = new THREE.DirectionalLight(0xd9e6ff, 0.5);
+    const fuell = new THREE.DirectionalLight(0xd9e6ff, plastisch ? 0.34 : 0.5);
     fuell.position.set(1.6, -0.4, 0.5);
     this.kamera.add(fuell);
-    const kante = new THREE.DirectionalLight(0xffffff, 0.7); // Streiflicht von hinten oben: löst das Modell vom Grund
+    const kante = new THREE.DirectionalLight(0xffffff, plastisch ? 0.95 : 0.7); // Streiflicht von hinten oben: löst das Modell vom Grund
     kante.position.set(0.4, 1.2, -1.6);
     this.kamera.add(kante);
-    this.szene.add(new THREE.HemisphereLight(0xffffff, 0x7d6f69, 0.22));
+    this.szene.add(new THREE.HemisphereLight(0xffffff, 0x7d6f69, plastisch ? 0.16 : 0.22));
 
     this.wurzel = new THREE.Group();
     this.szene.add(this.wurzel);
@@ -78,8 +83,20 @@ export class Buehne {
     this.ansicht(opt.start || [1, 0.18, 0.55], 0);
     new ResizeObserver(() => this.groesse()).observe(huelle);
     this._uhr = performance.now();
+    // Ein Bild nach dem anderen: Das nächste wird erst gezeichnet, wenn die Grafikkarte das vorige fertig hat (Sync-Marke).
+    // Ohne das stauen sich an schwachen Rechnern die Bilder, bis Windows die Grafik zurücksetzt und die Bühne leer bleibt
+    // (D3D11 „device hung“, gemessen 03.12.2026, Falle 31). Nebenbei fällt die echte Zeichenzeit ab: gpuMs.
+    const gl = r.getContext();
+    const mitMarke = typeof gl.fenceSync === 'function';
+    this.gpuMs = 0;
+    let marke = null, markeAb = 0;
     const schleife = (jetzt) => {
       this._raf = requestAnimationFrame(schleife);
+      if (marke) {
+        if (gl.clientWaitSync(marke, 0, 0) === gl.TIMEOUT_EXPIRED && jetzt - markeAb < 5000) return;   // voriges Bild noch in Arbeit
+        gl.deleteSync(marke); marke = null;
+        this.gpuMs = Math.max(0, jetzt - markeAb);
+      }
       const dt = Math.min(0.1, (jetzt - this._uhr) / 1000);
       this._uhr = jetzt;
       this.zeit += dt;
@@ -89,7 +106,8 @@ export class Buehne {
         this.hoerer.bild.forEach((f) => f(dt, this.zeit));
         r.render(this.szene, this.kamera);
         this.brauchtBild = false;
-        this._tempo(dt);
+        if (mitMarke && !gl.isContextLost()) { marke = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0); gl.flush(); markeAb = performance.now(); }
+        this._tempo(Math.min(0.1, Math.max(dt, this.gpuMs / 1000)));
       } else this._lauf = 0;
     };
     this._raf = requestAnimationFrame(schleife);
@@ -148,7 +166,9 @@ export class Buehne {
   abstandFuer(r, rHoch) {
     const v = THREE.MathUtils.degToRad(this.kamera.fov) / 2;
     const h = Math.atan(Math.tan(v) * this.kamera.aspect);
-    return Math.max(r / Math.sin(h), (rHoch || r) / Math.sin(v)) * 1.06;
+    // Handy-Bühne (kern/handy.js): ganze Kugel auch in der Höhe, sonst stößt das Modell quer oben an und liegt unter den Knöpfen
+    const handy = this.huelle.closest && this.huelle.closest('.handy');
+    return Math.max(r / Math.sin(h), (handy ? Math.max(r, rHoch || r) : (rHoch || r)) / Math.sin(v)) * 1.06;
   }
 
   /** Kamerafahrt: Blickrichtung (vom Ziel zur Kamera), Ziel und Radius des Ausschnitts. */
@@ -157,6 +177,7 @@ export class Buehne {
     const d = this.abstandFuer(radius || this.radius, radius || this.radiusHoch);
     const pos = new THREE.Vector3(...richtung).normalize().multiplyScalar(d).add(z);
     if (!dauer) {
+      this.fahrt = null; this.laeuft.delete('fahrt');   // ein Sprung beendet eine laufende Fahrt, sonst fährt sie danach weiter an ihr altes Ziel
       this.kamera.position.copy(pos);
       this.steuerung.target.copy(z);
       this.steuerung.update();
